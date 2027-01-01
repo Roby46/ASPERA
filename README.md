@@ -30,7 +30,7 @@ Our findings show that:
 - [Experiments](#experiments)
   - [LLM Experiments](#llm-experiments)
   - [SOTA Experiments](#sota-experiments)
-  
+
 ## ASTRA: A Unified Protocol
 
 ASTRA (Assessment Suite for Time-series Reasoning and Anomaly Detection) formalizes TSAD as four distinct queries:
@@ -259,12 +259,26 @@ Experiments with newer models show substantial improvements, particularly for Lo
 
 ## Repository Structure
 
+The repository is organized as follows:
+
+  - The ASTRA folder contains the evaluation functions needed to compute the adjusted scores.
+  - The ASPERA folder contains the questionnaires in JSON format.
+    - ASPERA-10K.json: full-size benchmark (10.000 questionnaires, 40.000 queries)
+    - ASPERA-500.json: benchmark used in the paper (500 questionnaires, 2.000 queries)
+    - metadata.json: contains all configurations with their characteristics (domain, dataset, etc.)
+    - eligibility.json: for each query, this file maps all configurations in metadata.json that can be used for that specific query. this file can be used to generate new benchmarks if needed.
+  - Data contains the raw datasets from the primary data sources (TSB-AD and SHAD)
+  - detectors-questionnaire contains the script to run the experiment for traditional detectors. All the associated outputs will be saved in this folder
+  - llm-questionnaire contains the script to run the experiment for llms. this folder also contains the pre-computed chatts_descriptions. All the associated outputs will be saved in this folder.
+  - utils/detectors contains all necessary files to run the traditional detectors, including all implementations from TSB-AD
+  - utils/llms contains all necessary files to run the llms
+
+Please note that, in order to run the llm, a keys.env file with the API keys is required. 
+
 ## Experiments
 
 ### LLM Experiments
 
-#### `llm-questionnaire`
 
 ### SOTA Experiments
 
-#### `sota-questionnaire`
