@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3389,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656577",
+  "config_id": 4297000,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following patterns: \n\nFor Dimension 0: The signal starts from around 0.00 and ends at around 0.02, with an overall increasing trend. It shows a smooth curve with almost no noise.\n\nFor Dimension 1: Similar to Dimension 0, it starts from around 0.00 and ends at around 0.02, also with an overall increasing trend. It is smooth with almost no noise.\n\nFor Dimension 2: The signal starts and ends at around 0.00, with an overall steady trend. It is also smooth with almost no noise.\n\nFor Dimension 3: It starts from around 890.46 and ends at around 890.46, with an overall steady trend. It shows high frequency triangle periodic fluctuation with an amplitude of 192.3 between point 0 and point 1000, and very small noise.\n\nFor Dimension 4: The signal starts from around 0.00 and ends at around 0.00, with an overall steady trend. It has an upward spike with an amplitude of 32.71 between point 420 and point 422.\n\nFor Dimension 5: It starts and ends at around 0.00, with an overall steady trend. An upward spike with an amplitude of 220.86 occurred between point 420 and point 422.\n\nFor Dimension 6: The signal starts from around 0.00 and ends at around 0.00, with an overall steady trend. An upward convex with an amplitude of about 12.32 occurred between point 420 and point 440.\n\nFor Dimension 7: The signal starts and ends at around 713071.15, with an overall steady trend. It shows high frequency triangle periodic fluctuation with an amplitude of 1182140.9 between point 0 and point 1000, and very small noise.\n\nFor Dimension 8: It starts from around 0.04 and ends at around 0.27, with an overall increasing trend. The curve is smooth with almost no noise.\n\nFor Dimension 9: The signal starts and ends at around 0.78, with an overall steady trend. It has very small noise.\n\nIn terms of correlations: Dimensions 0, 1, 2, 8 have similar patterns. Dimensions 4, 5, 6 show similar patterns. Dimension 7 is different from others. All time series have very small noise.\n\nIn terms of local changes: A spike occurred in Dimension 4 and Dimension 5 around the same position, forming a spike pair with a 0.00 amplitude difference; an upward convex occurred in Dimension 6 around the same position as the spike, forming a co-occurring local change.",
+  "elapsed": 36.265522480010986,
+  "prompt_tokens": 991,
+  "completion_tokens": 619,
+  "total_tokens": 1610
+}

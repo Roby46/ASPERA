@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3840,
+  "task": "ad_explain_dimension",
+  "dataset": "1773603351",
+  "config_id": 4305644,
+  "dtype": "SHAD",
+  "series_length": 1045,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows a clear increasing trend from around 0.00 to 0.02, while Dimension 1 starts at approximately 0.01 and ends at around 0.03, also showing an increasing trend. Dimension 2 starts at around 117.95 and ends at around 105.74, with a decreasing trend. Dimension 3 shows an increasing trend from around 2.73 to 29.80. Dimension 4 starts at around 0.01 and ends at around 0.01, with a decreasing trend. Dimension 5 starts at around 0.60 and ends at around 0.60, with a decreasing trend. Dimension 6 remains steady around 0.00 throughout. Dimension 7 starts at around 0.01 and ends at around 0.01, with a decreasing trend. Dimension 8 shows an increasing trend from around 0.04 to 0.24. Dimension 9 starts at around 0.00 and ends at around 11743.97, with an increasing trend.\n\nAll dimensions show smooth, non-noisy behavior. No local characteristics are found in any of the dimensions. Dimension 2 and Dimension 4 have the largest overall amplitude changes. There is a high-frequency periodic fluctuation with an amplitude of about 0.0 in Dimension 1, but no periodic fluctuations in other dimensions.",
+  "elapsed": 19.606360912322998,
+  "prompt_tokens": 975,
+  "completion_tokens": 315,
+  "total_tokens": 1290
+}

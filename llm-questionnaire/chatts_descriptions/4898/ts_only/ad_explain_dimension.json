@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4898,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656174",
+  "config_id": 4306307,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal exhibits two distinct patterns: a steady upward trend with small noise in the first segment and a later phase with periodic fluctuations and larger noise. The initial segment shows a consistent increase from around 85995.79 to 1247024.00, with minimal variation (amplitude 0.00) and very low noise (standard deviation ~63.23). Later, starting from a point not specified, the trend changes to include periodic fluctuations with an amplitude of 1071028.30 and increased noise (standard deviation ~32341.34). No local characteristics are found in the signal.",
+  "elapsed": 9.497982263565063,
+  "prompt_tokens": 1048,
+  "completion_tokens": 143,
+  "total_tokens": 1191
+}

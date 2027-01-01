@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7043,
+  "task": "ad_explain_dimension",
+  "dataset": "1774764331",
+  "config_id": 4297091,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal shows a consistent decreasing trend in the early stages, followed by an increase. It starts with a decrease from point 0 to 250, then increases from point 250 to 749, and decreases again from point 749 to 999. No periodic fluctuations are observed, and the noise level is very low. The curve is overall smooth with almost no noise. No local characteristics are found.",
+  "elapsed": 6.590145587921143,
+  "prompt_tokens": 984,
+  "completion_tokens": 92,
+  "total_tokens": 1076
+}

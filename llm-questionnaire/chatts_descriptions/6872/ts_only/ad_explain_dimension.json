@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6872,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936575",
+  "config_id": 4297853,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 4, and Dimension 6 exhibit similar steady behaviors, while Dimension 1, Dimension 2, Dimension 5, Dimension 7, Dimension 8, and Dimension 9 show similar shake patterns. Here is the detailed description:\n\nFor the time series with similar steady behaviors:\n- Dimension 0: The time series starts from around 0.00 and ends at around 0.00, with an overall amplitude of 0.00. It remains steady throughout, showing no significant change.\n- Dimension 4: The time series starts from around 0.00 and ends at around 0.00, with an overall amplitude of 0.00. It remains steady throughout, showing no significant change.\n- Dimension 6: The time series starts from around 0.01 and ends at around 0.01, with an overall amplitude of 0.00. It remains steady throughout, showing no significant change.\n\nFor the time series with similar shake patterns:\n- Dimension 1: A shake with an amplitude of about 201988791.34 occurred between point 0 and point 1000.\n- Dimension 2: A shake with an amplitude of about 201988791.34 occurred between point 0 and point 1000.\n- Dimension 5: A shake with an amplitude of about 10.53 occurred between point 0 and point 1000.\n- Dimension 7: The time series starts from around 0.10 and ends at around 0.10, with an overall amplitude of 0.00. It remains steady throughout, showing no significant change.\n- Dimension 8: A shake with an amplitude of about 10.53 occurred between point 0 and point 1000.\n- Dimension 9: A shake with an amplitude of about 21.07 occurred between point 0 and point 1000.\n\nThese time series show distinct patterns: some are consistently steady, while others exhibit shakes with specific amplitudes across the entire range.",
+  "elapsed": 27.593459367752075,
+  "prompt_tokens": 1088,
+  "completion_tokens": 460,
+  "total_tokens": 1548
+}

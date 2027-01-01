@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1506,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343802",
+  "config_id": 4304657,
+  "dtype": "SHAD",
+  "series_length": 1033,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I observe the following: Dimension 0 shows a downward spike with an amplitude of 17818877.53 between point 344 and point 346, where the value rapidly falls from around 51955451.04 to around 34136574.64 and then quickly rises back to around 51955451.04, forming a downward spike; Dimension 1 shows a downward spike with an amplitude of 17818877.53 between point 344 and point 346, where the value rapidly falls from around 51955451.04 to around 34136574.64 and then quickly rises back to around 51955451.04, forming a downward spike; Dimension 2 shows a downward spike with an amplitude of 17818877.53 between point 344 and point 346, where the value rapidly falls from around 51955451.04 to around 34136574.64 and then quickly rises back to around 51955451.04, forming a downward spike; Dimension 4 shows an upward spike with an amplitude of 50022435.97 between point 344 and point 346, where the value rapidly rises from around 51955451.04 to around 34136574.64 and then quickly rises back to around 51955451.04, forming a downward spike; Dimension 6 shows 3 consecutive upward spikes with amplitudes ranging from 275054.89 to 334543.17 at point 376, point 420 and point 423, and 1 sudden increase with an amplitude of 134994.64 at point 752; Dimension 8 shows an upward spike with an amplitude of 52807420.33 between point 344 and point 346, where the value rapidly rises from around 51955451.04 to around 34136574.64 and then quickly rises back to around 51955451.04, forming a downward spike; Dimension 9 shows an upward spike with an amplitude of 6769917.80 between point 376 and point 378, where the value rapidly rises from around 95728.85 to around 6865647.50 and then quickly falls back to around 95728.85, forming a upward spike. These time series exhibit synchronized spike events at point 344 to point 346 and point 376 to point 378, indicating a possible correlation in their underlying mechanisms.",
+  "elapsed": 40.847456216812134,
+  "prompt_tokens": 1082,
+  "completion_tokens": 689,
+  "total_tokens": 1771
+}

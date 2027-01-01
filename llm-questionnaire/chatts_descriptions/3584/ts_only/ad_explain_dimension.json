@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3584,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270767",
+  "config_id": 4296046,
+  "dtype": "SHAD",
+  "series_length": 1021,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following: For Dimension 0, there is a slow rise starting from point 782, reaching a peak at point 825, followed by a rapid decline between point 825 and 829 back to around 5687.00. For Dimension 5, there are 5 consecutive upward spikes at different points. For Dimension 7, there are 3 consecutive upward spikes. For Dimension 8, there are 3 consecutive upward spikes. These patterns show that while some dimensions have a single spike, others have multiple or consecutive spikes, indicating varying levels of abrupt change across the time series.",
+  "elapsed": 9.375128984451294,
+  "prompt_tokens": 1004,
+  "completion_tokens": 140,
+  "total_tokens": 1144
+}

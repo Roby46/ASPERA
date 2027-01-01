@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9295,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656180",
+  "config_id": 4306410,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 4, and Dimension 7 exhibit notable local variations. In Dimension 0, there are 3 upward spikes with amplitudes ranging from 208398503.97 to 1327440306.52 at different positions; Dimension 4 shows 3 consecutive upward spikes at a later point; Dimension 7 has 2 consecutive upward spikes at an earlier point. The rest of the dimensions show no such local variations. Overall, the time series are mostly steady with only these localized spike events in specific dimensions.",
+  "elapsed": 8.70371699333191,
+  "prompt_tokens": 1030,
+  "completion_tokens": 129,
+  "total_tokens": 1159
+}

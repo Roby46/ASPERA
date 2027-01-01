@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5827,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656180",
+  "config_id": 4306405,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series for each of the 10 dimensions exhibits a similar trend pattern: starting from around 0.00, there is an initial increase until point 290, followed by a decrease until point 501, then an increase until point 770, and finally a decrease until reaching around 427681.17. In terms of local characteristics, an upward spike with an amplitude of 1020699.43 occurs between point 613 and point 615, and another upward spike with an amplitude of 1309557.37 occurs between point 744 and point 746. The noise standard deviation is approximately 79213.73, indicating a large noisy curve. All dimensions show similar behavior, with no significant differences in their trends or local characteristics.",
+  "elapsed": 12.124447107315063,
+  "prompt_tokens": 1084,
+  "completion_tokens": 188,
+  "total_tokens": 1272
+}

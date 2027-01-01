@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8243,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021351",
+  "config_id": 4298450,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 4, and Dimension 9 exhibit similar patterns, while Dimension 1, Dimension 2, Dimension 3, Dimension 5, Dimension 6, Dimension 7, Dimension 8 show distinct characteristics.\n\nFor Dimension 0: The signal starts at around 0.13 and remains constant throughout, with no variation in value.\n\nFor Dimension 1: Starting from around 0.82, the value slowly rises until point 494, reaching around 1.07, followed by a rapid decline between point 494 and point 497 back to around 0.95, forming a slow rise followed by rapid decline.\n\nFor Dimension 2: The signal starts at around 1874148.27, ends at around 23512227.34, with an overall amplitude of 21638079.07. It shows no periodic fluctuations, with local spikes at specific points.\n\nFor Dimension 3: The signal starts at around 128245617.97, ends at around 140990297.11, with an overall amplitude of 12744679.14. It shows no periodic fluctuations, with local spikes at specific points.\n\nFor Dimension 4: The signal starts at around 0.74 and ends at around 0.74, with no overall amplitude change, remaining steady throughout.\n\nFor Dimension 5: Starting from around 3.21, the value slowly declines until point 535, reaching a low point, then rapidly rises between point 535 and point 537 back to around 3.10, forming a slow decline followed by rapid rise.\n\nFor Dimension 6: The signal starts at around 80336.72, ends at around 80336.72, with an overall amplitude of 0.00. It shows no periodic fluctuations, with local spikes at specific points.\n\nFor Dimension 7: The signal starts at around 77004.80, ends at around 80964.27, with an overall amplitude of 3959.47. It shows no periodic fluctuations, with local spikes at specific points.\n\nFor Dimension 8: The signal starts at around 60074.67, ends at around 91613.87, with an overall amplitude of 31539.20. It shows no periodic fluctuations, with local spikes at specific points.\n\nThe key similarities are that Dimensions 0, 4, and 9 are steady with no periodic fluctuations, while Dimensions 1, 2, 3, 5, 6, 7, 8 have different local patterns and amplitudes. The key divergence is that Dimensions 0 and 4 are completely steady, while Dimensions 1, 2, 3, 5, 6, 7, 8 each have unique local changes or spikes.",
+  "elapsed": 39.114495038986206,
+  "prompt_tokens": 1120,
+  "completion_tokens": 663,
+  "total_tokens": 1783
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9419,
+  "task": "ad_explain_dimension",
+  "dataset": "1773603342",
+  "config_id": 4305313,
+  "dtype": "SHAD",
+  "series_length": 1042,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 2 shows distinct behavior compared to the others. Starting from around 0.00, it slowly rises until point 326, reaching a peak, then rapidly declines between point 326 and 327 back to around 0.01, forming a slow rise followed by rapid decline. Other dimensions (0, 1, 3, 4, 5, 6, 7, 8, 9) show no such pattern. In terms of correlations, most dimensions are weakly correlated except for Dimension 5 and 8 which show moderate correlation. Sudden changes are observed in Dimension 2, 5, 6, 8, and 9, while the rest have smooth trends. The time series are mostly in a low-volatility state except for Dimension 5 and 8 which have high volatility. No regime changes are observed, and no localized cross-dimensional behaviors are found.",
+  "elapsed": 12.735718727111816,
+  "prompt_tokens": 1030,
+  "completion_tokens": 200,
+  "total_tokens": 1230
+}

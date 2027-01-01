@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 149,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936575",
+  "config_id": 4297884,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 4, Dimension 6, Dimension 7, Dimension 8, and Dimension 9 show steady trends, while Dimension 2 and Dimension 3 exhibit increasing trends. All time series have very small noise standard deviations, around 0.00. No periodic fluctuations are observed in any of the time series. No local characteristics are found in any of the time series. The values for each time series start and end at approximately the same level, with no overall amplitude change.",
+  "elapsed": 7.726261377334595,
+  "prompt_tokens": 989,
+  "completion_tokens": 112,
+  "total_tokens": 1101
+}

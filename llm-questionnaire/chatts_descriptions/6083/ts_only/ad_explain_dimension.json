@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6083,
+  "task": "ad_explain_dimension",
+  "dataset": "1773603363",
+  "config_id": 4305745,
+  "dtype": "SHAD",
+  "series_length": 1041,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following: \n\nFor Dimension 0, the signal is steady with no variation. \n\nIn Dimension 1, there are two upward spikes: the first with an amplitude of 0.05 between point 244 and 246, and the second with an amplitude of 0.02 between point 371 and 373. \n\nDimension 2 shows an upward spike with an amplitude of 0.05 between point 696 and 698. \n\nDimension 3 has an upward spike with an amplitude of 515.41 between point 750 and 752. \n\nDimension 4 exhibits 5 upward spikes: one with an amplitude of 0.07 between point 73 and 75, one with 120083.09 between point 197 and 199, one with 163246.35 between point 473 and 475, one with 425090.44 between point 620 and 622, and one with 777132.52 between point 749 and 751. \n\nDimension 5 has an upward spike with an amplitude of 0.05 between point 696 and 698. \n\nDimension 6 shows 3 upward spikes: one with an amplitude of 125977.86 between point 73 and 75, one with 118776.62 between point 197 and 199, and one with 415202.80 between point 473 and 475. \n\nDimension 7 has an upward spike with an amplitude of 0.05 between point 696 and 698. \n\nDimension 8 has an upward spike with an amplitude of 0.04 between point 696 and 698. \n\nDimension 9 is steady with no variation. \n\nThe correlations between these dimensions are as follows: Dimensions 1, 2, 5, 6, 7, 8, and 9 are all increasing, but their rates of increase vary. Dimensions 1, 5, and 7 show more volatile behavior with upward spikes, while Dimensions 2, 6, 8, and 9 have more stable increases. Dimension 0 remains constant throughout.",
+  "elapsed": 32.445706844329834,
+  "prompt_tokens": 992,
+  "completion_tokens": 540,
+  "total_tokens": 1532
+}

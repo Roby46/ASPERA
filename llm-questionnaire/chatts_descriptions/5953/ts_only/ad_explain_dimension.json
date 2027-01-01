@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5953,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270767",
+  "config_id": 4295990,
+  "dtype": "SHAD",
+  "series_length": 1021,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward trend from around 0.04 to around 0.15, then continues increasing until reaching around 0.17, followed by a decrease back to around 0.14, and ends with a small downward spike and a final value of around 0.14. The overall amplitude of the signal is 0.12. The curve is smooth with almost no noise, showing very small standard deviation. No periodic fluctuations are observed. A downward spike with an amplitude of 0.10 occurs between points 865 and 867, with the value rapidly falling from around 0.15 to around 0.05 and then quickly rising back to around 0.15.",
+  "elapsed": 10.375503778457642,
+  "prompt_tokens": 1046,
+  "completion_tokens": 158,
+  "total_tokens": 1204
+}

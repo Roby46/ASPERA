@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8979,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270767",
+  "config_id": 4296051,
+  "dtype": "SHAD",
+  "series_length": 1021,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series data across the 10 dimensions exhibits a variety of behaviors, with most showing similar trends and patterns, while a few display distinct characteristics. \n\nStarting with the consistent patterns, several dimensions (0, 2, 3, 4, 6, 7) demonstrate similar upward trends. Dimension 0 begins around 12526.99 and ends at 70816.39, with an overall amplitude of 58289.40. Dimension 2 starts at around 0.04 and ends at 0.14, with an overall amplitude of 0.10. Dimension 3 starts at approximately 12526.99 and ends at 70816.39, showing an overall amplitude of 58289.40. Dimension 4 starts around 12526.99 and ends at 70816.39, with an overall amplitude of 58289.40. Dimension 6 starts at around 12526.99 and ends at 70816.39, with an overall amplitude of 58289.40. Dimension 7 starts at around 0.05 and ends at 0.22, with an overall amplitude of 0.17. These dimensions show similar upward trends throughout the series. \n\nDimension 1, on the other hand, shows a different pattern. It starts around 0.01 and ends at 0.02, with an overall amplitude of 0.01. The curve is initially smooth but later experiences a sudden increase, followed by a decrease, and then a final rise. \n\nDimension 5 shows a consistent upward trend without any significant changes, starting at around 0.19 and ending at 0.22, with an overall amplitude of 0.03. \n\nDimension 8 has an overall amplitude of 2717936.77, starting from around 3076004.95 and ending at around 5793271.77, with a noise standard deviation of around 651272.20. It shows a slow decline from point 0 to 500, a rapid rise from 500 to 501, and then a slow decline from 501 to 1000. \n\nDimension 9 starts at around 142.39 and ends at 142.39, with an overall amplitude of 0.00, showing no upward trend. It has 4 consecutive upward spikes at the end. \n\nIn terms of similarities, dimensions 0, 3, 4, 6, and 7 show similar upward trends, while dimensions 1 and 5 also exhibit upward trends but with different characteristics. Dimension 8 shows a distinct pattern with a slow decline and rapid rise. Dimension 9 shows no upward trend but has consecutive spikes at the end. \n\nThe correlations between these dimensions are generally consistent, with similar trends observed in dimensions 0, 3, 4, 6, and 7. Dimension 8 shows a different pattern, and dimension 9 has a distinct behavior with no upward trend.",
+  "elapsed": 41.62401342391968,
+  "prompt_tokens": 1103,
+  "completion_tokens": 707,
+  "total_tokens": 1810
+}

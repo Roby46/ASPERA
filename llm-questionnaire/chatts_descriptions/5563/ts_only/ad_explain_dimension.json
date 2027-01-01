@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5563,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021334",
+  "config_id": 4298207,
+  "dtype": "SHAD",
+  "series_length": 1029,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 3, Dimension 4, Dimension 8 share similar behaviors, while Dimension 1, Dimension 2, Dimension 5, Dimension 6, Dimension 7, Dimension 9 show different characteristics. \n\nFor the similar group (Dimension 0, Dimension 3, Dimension 4, Dimension 8): Starting from around 1.31, there is an increasing trend until point 292, followed by a decreasing trend until point 500, then another increase until point 749, and finally a decreasing trend until point 1000. The overall amplitude is -0.01. No periodic fluctuations are observed. Local characteristics include a rapid rise with an amplitude of 0.26 between point 551 and 556, forming a short peak followed by a slow decline until point 622. \n\nFor the different group (Dimension 1, Dimension 2, Dimension 5, Dimension 6, Dimension 7, Dimension 9): These time series exhibit distinct patterns. \n\n1. Dimension 1 shows a slow decline starting from around point 139, reaching a low point at point 300, followed by a slow rise back to around 667.52 by point 356, forming a wide downward spike. \n2. Dimension 2 has 5 consecutive upward spikes at specific points with amplitudes ranging from 266541.88 to 525287.30. \n3. Dimension 5 begins with a slow rise from point 0 to 366, peaks at 406.36, then rapidly declines between 366 and 368 back to around 16.80, forming a short peak. \n4. Dimension 6 starts with a slow rise from around 88711.39 to 209705.12 between point 0 and 212, forms an upward convex with amplitude about 170738.66, then rises to around 278430.93 between point 212 and 223, forms an upward convex with amplitude about 122644.94, and finally rises to around 761350.38 between point 515 and 572, forming an overall increasing trend. \n5. Dimension 7 shows a slow decline starting from point 356, reaching a low point at point 483, followed by a slow rise back to around 0.08 by point 528, forming a wide downward spike. \n6. Dimension 9 begins with a slow rise from point 0 to 265, peaks at point 265, then rapidly declines between 265 and 266 back to around 0.62, forming a short peak. \n\nIn terms of correlations and co-variation: No significant co-variation is observed among the different group time series. Localized cross-dimensional irregular behaviors: Dimension 0 and Dimension 8 both show a rapid rise and slow decline, but their timing and amplitudes differ.",
+  "elapsed": 40.821654081344604,
+  "prompt_tokens": 1007,
+  "completion_tokens": 692,
+  "total_tokens": 1699
+}

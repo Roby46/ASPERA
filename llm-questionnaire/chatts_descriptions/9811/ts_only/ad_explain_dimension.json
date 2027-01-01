@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9811,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087960",
+  "config_id": 4302367,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've identified the following patterns:\n\nFor Dimension 0: The signal is steady throughout, with a consistent value of around 0.13 from start to end, showing no amplitude change or local characteristics.\n\nFor Dimension 1: The signal starts around 146072225.39, rises to a peak around 180324522.39, then declines to around 116830204.13, forming an upward convex with an amplitude of about 65547570.67.\n\nFor Dimension 2: The signal starts around 0.07, rises to around 0.21 at point 238, forms an upward convex with an amplitude of about 0.13, then falls back to around 0.07, forming a wide upward spike.\n\nFor Dimension 3: The signal starts around 8055.47, rises to around 5188.27, forms an upward convex with an amplitude of about 51070753.50, then falls back to around 8055.47, forming a wide upward spike.\n\nFor Dimension 4: The signal starts around 0.00, ends around 0.00, with an overall amplitude of 0.00, showing no change throughout.\n\nFor Dimension 5: The signal starts around 1280136.48, ends around 632012.80, with an overall amplitude of -648123.68, forming an upward convex with an amplitude of about 65547570.67.\n\nFor Dimension 6: The signal starts around 145.42, ends around 145.42, with an overall amplitude of 0.00, forming a downward spike with an amplitude of 79.01 at point 46.\n\nFor Dimension 7: The signal starts around 6304484.88, ends around 3606346.47, with an overall amplitude of -2698138.40, forming an upward convex with an amplitude of about 65547570.67.\n\nFor Dimension 8: The signal starts around 0.00, ends around 0.00, with an overall amplitude of 0.00, showing no change throughout.\n\nFor Dimension 9: The signal starts around 0.01, ends around 0.01, with an overall amplitude of 0.00, forming an upward convex with an amplitude of about 65547570.67.\n\nAll dimensions show similar patterns, with the exception of Dimension 4 which remains constant. The signal is characterized by an initial rise, followed by a decline, forming an upward convex with an amplitude of about 65547570.67.",
+  "elapsed": 38.604336977005005,
+  "prompt_tokens": 1078,
+  "completion_tokens": 655,
+  "total_tokens": 1733
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3063,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087972",
+  "config_id": 4302566,
+  "dtype": "SHAD",
+  "series_length": 1021,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 3, Dimension 5, Dimension 6, Dimension 7 and Dimension 8 show consistent behavior: they are all steady, with no amplitude change, no periodic fluctuations, no local characteristics, no noise, and no abrupt changes. Dimension 1, Dimension 2, Dimension 4, Dimension 9 show similar behavior: they all start with a random noise pattern, then have a sudden decrease, followed by a slow rise and a sudden drop, and end with another sudden decrease. The values for these time series start around 597488.45, 394445.35, 579851.80, 19.61 respectively, and end around 529708.98, 529708.98, 614595.19, 19.61, with amplitudes of 516753.47, 378759.06, 39223.14, 378759.06 respectively.",
+  "elapsed": 15.783704996109009,
+  "prompt_tokens": 1037,
+  "completion_tokens": 251,
+  "total_tokens": 1288
+}

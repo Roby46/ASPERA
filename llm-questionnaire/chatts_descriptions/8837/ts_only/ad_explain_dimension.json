@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8837,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021360",
+  "config_id": 4298664,
+  "dtype": "SHAD",
+  "series_length": 1027,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 3, Dimension 4, Dimension 5, Dimension 6, Dimension 7, Dimension 8 and Dimension 9 all exhibit distinct and stable behaviors. Dimension 0: The value starts from around 0.00 and ends at around 0.00, with an overall amplitude of 0.00. The curve is overall smooth with almost no noise. Dimension 1: The value starts from around 45.87 and ends at around 45.87, with an overall amplitude of 5.13. The curve shows slow decline followed by rapid rise as a key local characteristic. Dimension 2: The value starts and ends at around 0.00, with an overall amplitude of 0.00. No local characteristics are found. Dimension 3: The value starts from around 21185.70 and ends at around 1089580.39, with an overall amplitude of 1068394.69. It shows wide upward spikes at specific points. Dimension 4: The value starts from around 0.04 and ends at around 0.35, with an overall amplitude of 0.31. It shows a slow rise followed by a rapid decline as a key local characteristic. Dimension 5: The value starts from around 23365.18 and ends at around 322400.32, with an overall amplitude of 299035.14. It shows wide upward spikes at specific points. Dimension 6: The value starts from around 0.04 and ends at around 0.35, with an overall amplitude of 0.31. It shows a slow rise followed by a rapid decline as a key local characteristic. Dimension 7: The value starts from around 88441.20 and ends at around 121804.50, with an overall amplitude of 33363.30. It shows a slow rise followed by rapid decline as a key local characteristic. Dimension 8: The value starts from around 0.35 and ends at around 0.13, with an overall amplitude of -0.22. It shows a slow rise followed by a rapid decline as a key local characteristic. Dimension 9: The value starts from around 0.27 and ends at around 0.13, with an overall amplitude of -0.22. It shows a slow rise followed by a rapid decline as a key local characteristic. All these time series have the same length of 1000 points.",
+  "elapsed": 34.54820466041565,
+  "prompt_tokens": 1033,
+  "completion_tokens": 584,
+  "total_tokens": 1617
+}

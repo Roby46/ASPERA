@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 647,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087951",
+  "config_id": 4302167,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with a stable baseline around 639142.65, then experiences a downward spike with an amplitude of 275636.72 between points 512 and 514. Later, between points 554 and 556, there is an upward spike with an amplitude of 376437.72. The value remains mostly around 639142.65 for the rest of the time, with minor fluctuations due to noise. The overall trend is steady with small noise, and there are two distinct spikes at different positions. The noise standard deviation is around 38570.45, indicating a noisy curve. (Note: The last part of the signal ends at point 1000, which is the end of the time series.)",
+  "elapsed": 11.806458711624146,
+  "prompt_tokens": 1129,
+  "completion_tokens": 181,
+  "total_tokens": 1310
+}

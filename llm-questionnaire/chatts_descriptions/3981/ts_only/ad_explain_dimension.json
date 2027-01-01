@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3981,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167475",
+  "config_id": 4298796,
+  "dtype": "SHAD",
+  "series_length": 1031,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The 10 time series exhibit distinct patterns across their 1000-length spans. Starting with Dimension 0: it begins at approximately 962.19 and ends at 841.88, showing an overall decreasing trend with periodic fluctuations (amplitude 127.6) and low-frequency noise (std dev 22.76). Dimension 1 mirrors this trend, starting at 8.00 and ending at 7.07, with identical periodic and noise characteristics. Dimension 2 starts at 0.83 and ends at 0.79, also decreasing, with similar periodicity and noise. Dimension 3 shows a steady trend with no overall change, starting and ending at 145.29, but has a single upward spike (amplitude 156.39) and a downward convex (amplitude ~92.26) later. Dimension 4 remains constant at ~0.00 with no trend or fluctuations. Dimension 5 starts at ~0.12 and ends at ~0.20, with a sudden increase (amplitude 0.04) between points 799-801. Dimension 6 starts at 0.18 and ends at 0.20, with a sudden decrease (amplitude 0.02) at points 799-801. Dimension 7 has an upward spike (amplitude 53.70) at points 766-768. Dimension 8 starts at ~4.93 and ends at ~29.02, with an upward spike (amplitude 57.48) at points 766-768. Dimension 9 starts at ~0.19 and ends at ~0.20, with a sudden increase (amplitude 0.02) at points 799-801.\n\nMost dimensions (0,1,2,5,6,8,9) exhibit similar trends and patterns, suggesting potential correlation in their underlying processes. However, Dimension 3 shows a steady trend with distinct local features, and Dimension 4 remains constant throughout. Sudden changes occur in several dimensions at specific intervals: Dimensions 5,6,8,9 have sudden increases at points 799-801, while Dimension 7 has an upward spike at points 766-768. The amplitudes of these changes vary, with the largest being the 57.48 spike in Dimension 8. The noise levels across dimensions are low (std dev ~0.00 for most), except for Dimensions 0 and 1 with std dev 22.76 and 22.81, respectively. These observations highlight both synchronized and localized behaviors across the time series.",
+  "elapsed": 35.57443070411682,
+  "prompt_tokens": 970,
+  "completion_tokens": 605,
+  "total_tokens": 1575
+}

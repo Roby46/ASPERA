@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4417,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343796",
+  "config_id": 4304481,
+  "dtype": "SHAD",
+  "series_length": 1039,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal is divided into 10 dimensions, each showing distinct patterns. \n\nStarting with Dimension 0: It begins at around 0.13 and ends at the same value, maintaining a steady overall trend with no amplitude change. It is smooth with almost no noise, having a standard deviation around 0.00.\n\nMoving to Dimension 1: It starts at around 125136900.19 and ends at around 125136900.19, also with a steady overall trend. It is smooth with a large noise standard deviation of around 18521232.47.\n\nDimension 2: It starts at around 0.04 and ends at around 0.21, with an overall increasing trend. It has a large noise standard deviation around 0.00.\n\nDimension 3: It starts at around 0.04 and ends at around 0.21, also with an overall increasing trend and a large noise standard deviation around 0.00.\n\nDimension 4: It starts at around 48187.86 and ends at around 76133.85, with an overall increasing trend. It has a large noise standard deviation around 6476.68.\n\nDimension 5: It starts at around 125136900.19 and ends at around 125136900.19, with a steady overall trend and large noise standard deviation around 18521232.47.\n\nDimension 6: It starts and ends at around 0.00, with an overall steady trend, no amplitude change, and very small noise standard deviation around 0.00.\n\nDimension 7: It starts and ends at around 37300.15, with an overall steady trend. It has large noise standard deviation around 18521232.47 and some upward spikes at specific points.\n\nDimension 8: It starts at around 1.07 and ends at around 0.93, with an overall increasing trend. It has large noise standard deviation around 0.41 and some upward spikes.\n\nDimension 9: It starts and ends at around 0.00, with an overall steady trend. It has some local phase changes, including a sudden increase and then decrease, and large noise standard deviation around 0.00.\n\nIn terms of correlations: Dimensions 0 and 2 show similar trends, both increasing. Dimensions 1 and 3 also show similar trends, both increasing. Dimensions 4 and 5 show similar trends, both with upward spikes. Dimensions 6, 7, 8, and 9 show different patterns. Synchronization patterns are not observed. Localized cross-dimensional behaviors include some dimensions showing sudden changes while others remain steady.",
+  "elapsed": 36.166234254837036,
+  "prompt_tokens": 1074,
+  "completion_tokens": 616,
+  "total_tokens": 1690
+}

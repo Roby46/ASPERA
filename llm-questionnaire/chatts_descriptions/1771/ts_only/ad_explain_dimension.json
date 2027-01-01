@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1771,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167478",
+  "config_id": 4298888,
+  "dtype": "SHAD",
+  "series_length": 1028,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, there are both similar and divergent patterns. For the similar patterns, let's take the local sudden decrease and downward spike as an example: Dimension 0 shows a sudden decrease, and Dimension 1, 2, 5, 6 also have sudden decreases, while Dimension 3 and 4 are different. For the divergent patterns, let's take the trend as an example: Dimensions 0 and 1 show an increasing trend, while Dimension 2 shows a decreasing trend. For the correlations, there is a correlation in the local sudden decrease: when Dimension 0 has a sudden decrease, Dimensions 1, 2, 5, 6 also have sudden decreases. For the lagged dependencies, there is a lagged dependency in the trend: the increasing trend in Dimension 1 leads to the increasing trend in Dimension 0 after a certain time. For the spikes, Dimension 4 has an upward spike, while Dimension 7 has a spike with a different amplitude. For the variance, Dimension 0 has a large noise standard deviation (around 0.00), while the others have a very small noise standard deviation (around 0.00). For the regime changes, there is a regime change where Dimensions 0 and 1 are in an increasing trend, while Dimensions 2 and 5 are in a decreasing trend. For the localized cross-dimensional irregular behavior, Dimension 8 has a single upward spike that does not occur in the other dimensions.",
+  "elapsed": 18.646658658981323,
+  "prompt_tokens": 1018,
+  "completion_tokens": 305,
+  "total_tokens": 1323
+}

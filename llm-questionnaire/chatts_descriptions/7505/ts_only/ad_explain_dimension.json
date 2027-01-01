@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7505,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021366",
+  "config_id": 4308099,
+  "dtype": "SHAD",
+  "series_length": 1027,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with a low frequency triangle wave (amplitude 0.1) and high frequency noise (standard deviation 0.01). The triangle wave's amplitude and frequency remain consistent throughout. The noise level is high but structured, not random. The signal ends as the triangle wave completes its cycle, maintaining the same amplitude and frequency. The noise level stays consistent, not decreasing or increasing. No local characteristics are present in the signal.\n\nAll dimensions show identical behavior. No correlation changes or lagged dependencies are observed. No spikes or abrupt changes are present. The variance within each dimension is consistent. No regime changes are observed. No localized cross-dimensional behaviors are present.",
+  "elapsed": 9.161931276321411,
+  "prompt_tokens": 1044,
+  "completion_tokens": 137,
+  "total_tokens": 1181
+}

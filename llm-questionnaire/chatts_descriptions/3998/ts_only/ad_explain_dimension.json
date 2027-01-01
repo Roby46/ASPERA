@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3998,
+  "task": "ad_explain_dimension",
+  "dataset": "1773429369",
+  "config_id": 4294424,
+  "dtype": "SHAD",
+  "series_length": 1027,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The length of the time series is 1000. All dimensions exhibit similar behavior. The time series starts from around 603942.95 and ends at around 581209.09, with an overall amplitude of -22733.86. The curve shows high frequency noise with a standard deviation around 76799.98, leading to a very noisy overall appearance. In terms of periodicity, no periodic fluctuations are observed. Locally, a rapid rise with an amplitude of 974348.13 occurred between point 630 and point 632, with the value rising from around 603942.95 to around 1578291.10, followed by a slow decline between point 632 and point 739 back to around 603942.95, forming a rapid rise followed by slow decline. In terms of local characteristics, an upward spike with an amplitude of 1315501.13 occurred between point 630 and point 632, and another upward spike with an amplitude of 154235.37 occurred between point 841 and point 843, and then a downward spike with an amplitude of 269319.62 occurred between point 890 and point 892, followed by a rise between point 892 and point 912 back to around 603942.95, forming a downward spike followed by rise. The mean values for each dimension are as follows: Dimension 0 has a mean of 13634562.48, Dimension 1 has a mean of 0.05, Dimension 2 has a mean of 0.01, Dimension 3 has a mean of 13634562.48, Dimension 4 has a mean of 0.01, Dimension 5 has a mean of 0.01, Dimension 6 has a mean of 0.01, Dimension 7 has a mean of 0.01, Dimension 8 has a mean of 13634562.48, Dimension 9 has a mean of 0.01.",
+  "elapsed": 30.516907930374146,
+  "prompt_tokens": 1145,
+  "completion_tokens": 513,
+  "total_tokens": 1658
+}

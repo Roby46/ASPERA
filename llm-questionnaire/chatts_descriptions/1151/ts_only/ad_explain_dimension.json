@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1151,
+  "task": "ad_explain_dimension",
+  "dataset": "1773603363",
+  "config_id": 4305849,
+  "dtype": "SHAD",
+  "series_length": 1041,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward spike between point 71 and 73, then a downward spike between point 393 and 396. Later, between point 631 and 633, there's a slow rise to a peak at 695, followed by a rapid decline. It ends with a sudden increase between point 791 and 792, and a final upward spike between point 917 and 919. The overall amplitude is 49142.13, starting around 0.00 and ending around 49142.13, with an overall increasing trend and large noise (standard deviation around 261.23). \n\nIn terms of local phase changes, there's an increase after a downward spike. The noise is significant, making the curve overall noisy. \n\nBetween dimensions, while some share similar local phase changes (spikes at 71-73, 393-396, 631-695, 791-792, 917-919), they differ in amplitude and timing. For instance, Dimension 0 and 4 have a large amplitude for the spike at 71-73 (up to 377232.91 and 399026.56 respectively), while Dimension 5 has a smaller amplitude (0.02-0.03). This suggests they are not perfectly synchronized in their local phase changes, indicating potential differences in their underlying processes.",
+  "elapsed": 20.61803674697876,
+  "prompt_tokens": 1045,
+  "completion_tokens": 339,
+  "total_tokens": 1384
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 938,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167475",
+  "config_id": 4298739,
+  "dtype": "SHAD",
+  "series_length": 1031,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've found the following: In terms of behavior, Dimension 0 shows a steady trend with a stable value around 0.13, no amplitude change, and no periodic fluctuations. Dimension 1 shows a steady trend with a stable value around 0.76, no amplitude change, and no periodic fluctuations. Dimension 2 shows a steady trend with a stable value around 18017058.46, no amplitude change, and no periodic fluctuations. Dimension 3 shows a steady trend with a stable value around 18017058.46, no amplitude change, and no periodic fluctuations. Dimension 4 shows a steady trend with a stable value around 0.00, no amplitude change, and no periodic fluctuations. Dimension 5 shows a steady trend with a stable value around 0.01, no amplitude change, and no periodic fluctuations. Dimension 6 shows a steady trend with a stable value around 78324.12, no amplitude change, and no periodic fluctuations. Dimension 7 shows a steady trend with a stable value around 0.00, no amplitude change, and no periodic fluctuations. Dimension 8 shows a steady trend with a stable value around 0.00, no amplitude change, and no periodic fluctuations. Dimension 9 shows a steady trend with a stable value around 0.00, no amplitude change, and no periodic fluctuations. All time series have no noise. No spikes or abrupt changes are observed in any of the time series. No variance or volatility changes are observed within each time series. No joint movement patterns or co-variation structures are observed. No regime changes affecting subsets of dimensions are observed. No localized cross-dimensional irregular or rare behaviors are observed.",
+  "elapsed": 22.661452293395996,
+  "prompt_tokens": 1090,
+  "completion_tokens": 371,
+  "total_tokens": 1461
+}

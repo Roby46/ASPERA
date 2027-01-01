@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4329,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343796",
+  "config_id": 4304548,
+  "dtype": "SHAD",
+  "series_length": 1039,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these 10 time series, there are 2 distinct patterns: the first 9 dimensions (0-8) exhibit consistent behavior, while Dimension 9 shows a different pattern. For the first 9 dimensions, the signal starts around 0.00 and ends around 4116.09, with an overall amplitude of 4116.09. It shows an increasing trend from around 0.00 to 4116.09, with a noisy curve (standard deviation around 157.56). Notably, 3 upward spikes are observed at different positions: a short peak at point 282, a slow rise followed by rapid decline between point 575-590, and a slow rise followed by rapid decline between point 790-812. Dimension 9 starts around 277.56 and ends around 457.81, with an overall amplitude of 180.25. It shows a stable trend from around 277.56 to 571.90, then a decrease to around 457.81, with a noisy curve (standard deviation around 49554.51). The 9 dimensions have similar trends but different amplitudes and local changes, while Dimension 9 is more stable overall with higher noise.",
+  "elapsed": 18.340818881988525,
+  "prompt_tokens": 1037,
+  "completion_tokens": 297,
+  "total_tokens": 1334
+}

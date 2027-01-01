@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4680,
+  "task": "ad_explain_dimension",
+  "dataset": "1774587733",
+  "config_id": 4301998,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 2 shows distinct behavior compared to the others. For the rest of the dimensions, the overall trend is steady with no periodic fluctuations, very small noise (standard deviation around 0.00), and no local characteristics. However, Dimension 2 starts from around 0.00 and ends at around 0.00, with an upward spike of amplitude 2.08 between point 23 and point 25, where the value rapidly rises from around 0.00 to around 2.08 and then quickly falls back to around 0.00, forming a single upward spike. This spike is a localized feature, while the other dimensions do not have such a spike. In terms of correlation, since the other dimensions have steady trends and no local characteristics, they do not show significant correlation with Dimension 2's spike. The rest of the dimensions exhibit synchronized behavior in terms of trend and local characteristics, while Dimension 2 diverges with its unique spike.",
+  "elapsed": 13.004490852355957,
+  "prompt_tokens": 982,
+  "completion_tokens": 210,
+  "total_tokens": 1192
+}

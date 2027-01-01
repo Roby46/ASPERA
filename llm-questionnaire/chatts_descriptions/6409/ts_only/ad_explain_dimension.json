@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6409,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167475",
+  "config_id": 4298761,
+  "dtype": "SHAD",
+  "series_length": 1031,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following: \n\nStarting with Dimension 0, the signal shows a slow rise from point 0 to 372, followed by a rapid decline between points 372 and 373 back to around 7.07, then a slow rise again until point 611, and finally a rapid decline between points 611 and 612 back to around 7.07, with an amplitude of about 1.84. \n\nFor Dimension 1, the signal starts from around 0.00 and ends at around 748095.93, with an overall amplitude of 748095.93. It shows an increasing trend with multiple local phase changes including sudden increases. \n\nIn Dimension 2, similar to Dimension 1, the signal starts from around 0.00 and ends at around 744262.03, with an overall amplitude of 744262.03, also showing an increasing trend with multiple local phase changes including sudden increases. \n\nDimension 3 exhibits a distinct pattern: starting from around 0.04, it increases to around 0.27 with an overall amplitude of 0.23, showing an increasing trend without periodic fluctuations. \n\nDimension 4 shows a steady trend overall, with a slow rise starting from point 0, reaching a peak at point 628, followed by a rapid decline between points 628 and 631 back to around 0.00, forming an upward convex with an amplitude of about 7.77. \n\nDimension 5 has an overall amplitude of 748095.93, starting from around 0.00 and ending at around 748095.93, with an increasing trend and local phase changes including sudden increases. \n\nDimension 6 starts from around 0.73 and ends at around 0.71, with an overall amplitude of 0.00, showing a decreasing trend with local phase changes including decrease after upward spike. \n\nDimension 7 starts from around 145.38 and ends at around 145.38, with an overall amplitude of 0.00, showing a steady trend with local phase changes including decrease after downward spike. \n\nDimension 8 starts from around 89077.91 and ends at around 89077.91, with an overall amplitude of 0.00, showing a steady trend with local phase changes including upward spike. \n\nDimension 9 shows a steady trend overall, starting and ending at around 0.00, with an overall amplitude of 0.00, no periodic fluctuations, and very small noise. \n\nComparing these dimensions, Dimensions 1, 2, 5, and 7 exhibit similar trends, while Dimension 0 shows a unique pattern. Dimensions 4 and 8 have distinct local phase changes. Dimension 9 shows a completely different behavior compared to the others.",
+  "elapsed": 38.617238998413086,
+  "prompt_tokens": 1041,
+  "completion_tokens": 656,
+  "total_tokens": 1697
+}

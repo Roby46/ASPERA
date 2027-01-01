@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3388,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270774",
+  "config_id": 4296369,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I did not find any obvious correlation in terms of amplitude and variation trend. Each time series shows distinct behavior: Dimension 0 starts around 0.05 and ends around 0.05 with overall amplitude 0.00, showing steady state; Dimension 1 starts around 840533.64 and ends around 833570.00 with overall amplitude -6963.63, showing decreasing trend; Dimension 2 starts around 0.01 and ends around 0.05 with overall amplitude 0.04, showing increasing trend; Dimension 3 starts around 100203.50 and ends around 123507.20, showing increasing trend; Dimension 4 starts around 6264.77 and ends around 1335302.15, showing increasing trend; Dimension 5 starts around 0.27 and ends around 0.40 with overall amplitude 0.13, showing increasing trend; Dimension 6 starts around 0.01 and ends around 0.05 with overall amplitude 0.04, showing increasing trend; Dimension 7 starts around 100203.50 and ends around 123507.20, showing increasing trend; Dimension 8 starts around 0.00 and ends around 0.00, showing increasing trend.",
+  "elapsed": 19.379000663757324,
+  "prompt_tokens": 1062,
+  "completion_tokens": 317,
+  "total_tokens": 1379
+}

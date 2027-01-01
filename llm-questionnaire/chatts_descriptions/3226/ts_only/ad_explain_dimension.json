@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3226,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936599",
+  "config_id": 4307881,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal exhibits a complex, multi-patterned behavior across its 10 dimensions. Initially, the signal shows a gradual increase in value, starting from around -0.05 and rising to approximately 0.33, with some dimensions experiencing an earlier onset of this increase. This is followed by a sharp decline, with the value dropping to around -0.05, indicating a rapid change in the signal's trend. Notably, there are two distinct upward spikes in the signal: the first, with an amplitude of about 0.15, occurs between points 550 and 552, and the second, with a larger amplitude of approximately 0.20, happens between points 750 and 752. These spikes are localized, meaning they do not affect the overall trend but rather introduce short-lived, high-amplitude deviations. The signal also shows significant variability, with some dimensions exhibiting higher noise levels, making their values more unstable compared to others. Additionally, there are periodic fluctuations observed in certain dimensions, with the frequency and amplitude varying across the different dimensions. These periodic fluctuations suggest that the signal is not entirely random but has underlying cyclical patterns. In terms of correlations, some dimensions show a strong positive correlation during the increasing phase, while others are more independent, indicating that the signal's behavior is not uniform across all dimensions. The rapid decline after the initial increase and the presence of localized spikes further highlight the non-uniform and dynamic nature of the signal. Overall, the signal is characterized by an initial gradual increase, a sharp decline, localized upward spikes, varying noise levels, and periodic fluctuations, with different dimensions exhibiting distinct patterns and correlations.",
+  "elapsed": 20.89772081375122,
+  "prompt_tokens": 1030,
+  "completion_tokens": 344,
+  "total_tokens": 1374
+}

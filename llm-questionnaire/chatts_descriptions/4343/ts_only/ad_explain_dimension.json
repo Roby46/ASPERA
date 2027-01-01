@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4343,
+  "task": "ad_explain_dimension",
+  "dataset": "1774844948",
+  "config_id": 4307024,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal shows a wide range of behaviors across different dimensions. In Dimension 0, the signal starts around 0.61 and ends around 0.63, with an overall amplitude of 0.01, showing low-frequency periodic fluctuations. Dimension 1, starting from around 38.22 and ending at around 38.22, also has an overall amplitude of 0.00, with similar low-frequency periodic fluctuations. Dimension 2 starts at around 2743617.09 and ends at around 2667706.29, with an overall amplitude of -75910.80, showing high-frequency periodic fluctuations. Dimension 3 starts from around 0.00 and ends at around 710116.40, with an overall amplitude of 710116.40, showing low-frequency periodic fluctuations. Dimension 4 starts and ends at around 0.00, with an overall amplitude of 0.00, showing low-frequency periodic fluctuations. Dimension 5 starts and ends at around 0.00, with no periodic fluctuations observed. Dimension 6 starts at around 0.01 and ends at around 0.04, with an overall amplitude of 0.03, showing low-frequency periodic fluctuations. Dimension 7 starts at around 0.01 and ends at around 0.02, with an overall amplitude of 0.02, showing low-frequency periodic fluctuations. Dimension 8 starts at around 2743617.09 and ends at around 2667706.29, with an overall amplitude of -75910.80, showing high-frequency periodic fluctuations. Dimension 9 starts at around 779163.93 and ends at around 705081.50, with an overall amplitude of 0.00, showing high-frequency periodic fluctuations. Among these, Dimensions 0, 1, 6, 7, 9 exhibit low-frequency periodic fluctuations, while Dimensions 2, 3, 4, 8 show high-frequency periodic fluctuations. The signal has very small noise with standard deviation around 0.03, making the curves overall smooth with almost no noise. Sudden upward spikes are observed in some dimensions, such as a spike with amplitude 1407692.62 in Dimension 0 between point 139 and point 141, and a spike with amplitude 1952524.70 in Dimension 2 between point 139 and point 141. Additionally, the signal shows a wide range of amplitude variations across different dimensions, with some dimensions starting and ending at similar values (e.g., Dimension 5 starts and ends at around 0.00) while others have significant overall amplitudes (e.g., Dimension 3 has an overall amplitude of 710116.40).",
+  "elapsed": 37.90902853012085,
+  "prompt_tokens": 1069,
+  "completion_tokens": 646,
+  "total_tokens": 1715
+}

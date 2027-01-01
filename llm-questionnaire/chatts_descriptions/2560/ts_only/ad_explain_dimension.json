@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2560,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343802",
+  "config_id": 4304669,
+  "dtype": "SHAD",
+  "series_length": 1033,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 4, Dimension 5, Dimension 6, Dimension 7, Dimension 8, Dimension 9 show similar behavior, while Dimension 3 shows different behavior. Here's the analysis:\n\nFor the similar behavior (Dimensions 0, 1, 4, 5, 6, 7, 8, 9): The time series starts with a slow rise, reaches a peak, then experiences a rapid decline, followed by a slow decline. The initial phase (from start to peak) is characterized by gradual increases, with the slope becoming steeper as the peak approaches. The peak marks the highest point of the series. The subsequent phase (from peak to end) begins with a rapid decrease, where the value drops sharply. This is followed by a slow decline, where the value continues to decrease at a gradually decreasing rate until it reaches the final value. The overall amplitude of the change is significant, with the series starting at around 0.11 (for Dimension 0) and ending at around 0.08, resulting in an overall amplitude of -0.04.\n\nFor the different behavior (Dimension 3): The time series starts from around 0.05 and ends at around 0.35, with an overall increasing trend. It shows a small amount of noise, with a standard deviation of around 0.00, indicating a smooth curve with almost no noise. No periodic fluctuations are observed, showing no seasonality. No local characteristics are found.",
+  "elapsed": 19.708027124404907,
+  "prompt_tokens": 1040,
+  "completion_tokens": 322,
+  "total_tokens": 1362
+}

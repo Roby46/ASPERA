@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1865,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656577",
+  "config_id": 4296955,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed distinct patterns: For Dimension 0, there's a smooth upward trend with no periodic fluctuations. Dimension 1 shows a downward convex pattern between points 200-300. Dimension 2 has a sudden spike at point 450. These patterns are isolated and do not overlap with others. The time series exhibit low correlation, with each showing independent behaviors. No synchronized periodicity or lagged dependencies are observed. Each dimension's irregularities are localized, and no cross-dimensional correlation is noted. The overall signal is characterized by minimal noise and independent, isolated events across dimensions.",
+  "elapsed": 8.73311161994934,
+  "prompt_tokens": 1130,
+  "completion_tokens": 128,
+  "total_tokens": 1258
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7155,
+  "task": "ad_explain_dimension",
+  "dataset": "1773768006",
+  "config_id": 4295929,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 3, Dimension 4, Dimension 5, Dimension 6, Dimension 7, Dimension 8, and Dimension 9 all exhibit steady behavior with no significant changes over time, maintaining a consistent value throughout. The only notable event is a single upward spike in Dimension 4 between points 533 and 537, where the value rises from around 91211.55 to 1045980.29 before quickly falling back to around 91211.55. All other dimensions show no such spikes or changes, and their values remain constant from start to end.",
+  "elapsed": 9.95625901222229,
+  "prompt_tokens": 1017,
+  "completion_tokens": 151,
+  "total_tokens": 1168
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9895,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656174",
+  "config_id": 4306311,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series exhibit a variety of dynamic patterns. Dimension 0 shows a smooth, consistent increase from 0.00 to 0.04 over the entire series, with no noise or fluctuations. Dimension 1, 2, 3, and 6 all display similar characteristics: starting around 130000, 6751761.67, 140.78, and 33360.68 respectively, each experiences a series of upward spikes at specific intervals (e.g., Dimension 1 spikes at points 42, 105, 148, etc.), with amplitudes ranging from 1100000 to over 3500000, followed by a return to baseline. These spikes are not isolated but occur in a repetitive pattern across the series. Dimension 4 and 5 remain extremely stable, showing no variation throughout. Dimension 7 starts around 0.78 and ends at 0.82, with a smooth, gradual increase and no significant noise or spikes. Dimension 8, similar to Dimensions 1 and 2, starts at around 130000 and experiences multiple upward spikes at specific intervals, with amplitudes ranging from 965426.23 to 2215572.62, followed by a return to baseline. Dimension 9 shows a sudden increase between points 650 and 660, with a small rise in amplitude followed by a return to baseline. \n\nThe most notable correlation is between Dimensions 1, 2, 3, and 6, as they all exhibit the same spike pattern at similar intervals. Dimension 8 mirrors the spike behavior of Dimensions 1 and 2. Dimension 9 shows a sudden increase, which is distinct from the other dimensions' patterns. The rest of the dimensions (4, 5, 7) are relatively stable with no significant fluctuations.",
+  "elapsed": 25.367125272750854,
+  "prompt_tokens": 1078,
+  "completion_tokens": 421,
+  "total_tokens": 1499
+}

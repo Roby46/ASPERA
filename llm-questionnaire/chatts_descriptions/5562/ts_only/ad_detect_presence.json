@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5562,
+  "task": "ad_detect_presence",
+  "dataset": "709_YAHOO_id_159_Telemetry_tr_500_1st_481",
+  "config_id": 6917481,
+  "dtype": "TSB-U",
+  "series_length": 1680,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "[Segment 1/2]\nThe time series begins around 0.51 and ends around 45.53, with an overall amplitude of 45.02. It shows an initial decreasing trend from the start until point 250, followed by an increasing trend from point 250 to point 500, then decreases again until point 750, and finally increases from point 750 to point 1000, forming a complex overall pattern of multiple trends. The time series exhibits high-frequency sin periodic fluctuations with an amplitude of 320.7 and a period of approximately 22.4 points. There are two notable upward spikes: one between points 484 and 486 with an amplitude of 202.06, and another between points 772 and 774 with an amplitude of 349.77. A significant shake occurs between points 754 and 798 with an amplitude of about 692.16. The time series starts around 0.51, ends around 45.53, and has an overall amplitude of 45.02. It shows high-frequency sin periodic fluctuations with an amplitude of 320.7 and a period of approximately 22.4 points. The overall trend is steady with local phase changes including sudden decreases and increases. There are two upward spikes, one between points 484-486 and another between points 772-774. A shake occurs between points 754-798. The time series has a large noise standard deviation of around 2.74, indicating a large noisy curve.\n\n[Segment 2/2]\nThe time series starts at around -18.97 and ends at around -273.46, with an overall amplitude of -254.49. It shows an increasing trend from the starting point to the ending point. The series exhibits high-frequency periodic fluctuations with an amplitude of 1106.9, each period being approximately 23.5 points, resulting in a very rapid oscillation. There are no local characteristics found.",
+  "elapsed": 26.123798847198486,
+  "prompt_tokens": 686,
+  "completion_tokens": 459,
+  "total_tokens": 1145
+}

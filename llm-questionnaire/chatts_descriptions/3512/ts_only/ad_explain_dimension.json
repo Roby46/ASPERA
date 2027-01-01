@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3512,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656174",
+  "config_id": 4306290,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following: All time series exhibit very similar behavior, starting from around 0.00 and ending at around 0.03, with an overall increasing trend. They show no periodic fluctuations, are overall smooth with almost no noise, and have very small local changes. The amplitude of the overall trend is 0.03. The time series are synchronized in their smoothness and trend, with no significant local changes or noise. The overall behavior is highly consistent across all dimensions, with no notable differences in their patterns.",
+  "elapsed": 8.124106168746948,
+  "prompt_tokens": 1141,
+  "completion_tokens": 116,
+  "total_tokens": 1257
+}

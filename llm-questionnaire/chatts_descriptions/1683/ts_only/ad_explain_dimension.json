@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1683,
+  "task": "ad_explain_dimension",
+  "dataset": "1773603342",
+  "config_id": 4305352,
+  "dtype": "SHAD",
+  "series_length": 1042,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal begins with a low frequency triangle pattern (amplitude ~1.43), followed by a wide downward spike (amplitude ~1.22) starting at the first peak. This is then followed by a sudden increase (amplitude ~0.31) at a later point. The noise level remains consistent at around 0.04 throughout, with no significant changes. The signal ends with a rapid decline and slow rise pattern, followed by a final downward spike. All dimensions exhibit similar behavior, with no notable differences in their patterns or amplitudes. The overall trend is steady with periodic fluctuations, and no significant lagged dependencies are observed. The noise level is consistent across all dimensions, and no localized cross-dimensional irregularities are found. The periodic fluctuations are in-phase across dimensions, indicating a synchronized periodic behavior.",
+  "elapsed": 11.17731261253357,
+  "prompt_tokens": 1085,
+  "completion_tokens": 170,
+  "total_tokens": 1255
+}

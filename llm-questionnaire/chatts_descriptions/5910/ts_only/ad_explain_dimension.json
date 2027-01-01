@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5910,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936581",
+  "config_id": 4297911,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an overall increasing trend, with local phase changes including a decrease after an upward spike. It begins around 11895487.22 and ends around 19620328.95, with an overall amplitude of 7724841.73. The noise is large, with a standard deviation of around 1141237.33, making the curve appear unstable. No periodic fluctuations are observed. An upward spike with an amplitude of 4092172.25 occurred between points 720 and 722, with the value rapidly rising from around 15739691.91 to around 20123550.93 and then quickly falling back to around 15934906.42. This forms a single upward spike, which is a localized characteristic. The signal is noisy, with large fluctuations due to the high standard deviation of the noise. (This description covers Dimension 1. Other dimensions are not mentioned as per the given context.)",
+  "elapsed": 15.09166955947876,
+  "prompt_tokens": 1120,
+  "completion_tokens": 239,
+  "total_tokens": 1359
+}

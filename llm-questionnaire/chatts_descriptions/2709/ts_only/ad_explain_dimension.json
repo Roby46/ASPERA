@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2709,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021375",
+  "config_id": 4308150,
+  "dtype": "SHAD",
+  "series_length": 1025,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, 2, 3, 4, 6, 7, and 8 exhibit similar patterns, while Dimension 1, 5, and 9 show different characteristics. Starting with Dimension 0: it begins around 87414.35 and ends around 1198917.35, showing an increasing trend with an overall amplitude of 1111503.00. Dimension 2: starts around 0.10 and ends around 0.13, increasing by 0.03. It shows wide upward spikes at two points. Dimension 3: starts around 0.01 and ends around 0.07, increasing by 0.06; shows a slow rise from point 502 to 626, forming an upward convex. Dimension 4: starts around 0.57 and ends around 0.33, decreasing by 0.24; shows wide upward spikes at two points. Dimension 6: starts around 0.00, ends around 0.00, increasing by 0.00; has continuous upward spikes at points 168, 170, 172, 176, 180, 183, 188. Dimension 7: starts around 0.04 and ends around 0.31, increasing by 0.27; shows a slow decline from point 502 to 626, forming a short trough. Dimension 8: starts and ends around 0.00, steady with 0.00 amplitude. Dimension 1: starts around 7.28 and ends around 7.28, steady with 0.00 amplitude; shows rapid rise and slow decline at points 124, 193, 251, 312, 371, 429, 487, 545, 603, 661, 719, 777, 835, 893, 951. Dimension 5: similar to Dimension 1, starts around 7.28 and ends around 7.28, steady with 0.00 amplitude; shows rapid rise and slow decline at points 124, 193, 251, 312, 371, 429, 487, 545, 603, 661, 719, 777, 835, 893, 951. Dimension 9: starts around 0.11 and ends around 0.19, increasing by 0.08; shows sudden increase at point 688, with amplitude 0.04.\n\nThe time series can be divided into two main groups: one where all series are similar (Dimension 0, 2, 3, 4, 6, 7, 8) and another where they are different (Dimension 1, 5, 9). Within the similar group, they share common patterns: an increasing trend (for Dimensions 0, 2, 3, 4, 7) or steady (for Dimensions 6, 8) with specific local changes; while in the different group, they have steady trends with rapid rises and slow declines.",
+  "elapsed": 44.62049436569214,
+  "prompt_tokens": 1007,
+  "completion_tokens": 761,
+  "total_tokens": 1768
+}

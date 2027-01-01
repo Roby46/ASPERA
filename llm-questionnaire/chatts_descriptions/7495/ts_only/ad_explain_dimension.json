@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7495,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656174",
+  "config_id": 4306254,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 3, Dimension 4, Dimension 5, Dimension 6, Dimension 7, Dimension 8, and Dimension 9 all exhibit a steady trend. Specifically, for Dimension 0, the value remains constant at around 0.13 throughout the series. For Dimension 1, there is an increasing trend from around 0.03 to 0.05. For Dimension 2, the value starts from around 0.04 and ends at around 0.32, with an overall amplitude of 0.28. For Dimension 3, the value starts and ends at around 143.74, with an overall amplitude of 0.00. For Dimension 4, there are 2 consecutive upward spikes at around points 132 and 158, with amplitudes ranging from 1479946.24 to 3561301.47. For Dimension 5, there is a shake with an amplitude of about 17.61 between point 0 and point 1000. For Dimension 6, the value starts and ends at around -0.00, with an overall amplitude of 0.00. For Dimension 7, the value starts and ends at around -0.00, with an overall amplitude of 0.00. For Dimension 8, there are 2 consecutive upward spikes at around points 40 and 50, with amplitudes ranging from 0.08 to 0.13. For Dimension 9, there are 2 consecutive upward spikes at around points 132 and 158, with amplitudes ranging from 1479946.24 to 3561301.47. Notably, Dimension 1 and Dimension 2 show a similar trend, both increasing, but Dimension 2 starts from around 0.04 and ends at around 0.32, with an overall amplitude of 0.28, while Dimension 1 starts from around 0.03 and ends at around 0.05, with an overall amplitude of 0.02. In terms of correlations, Dimension 1 and Dimension 2 are weakly correlated, with a correlation coefficient of around 0.5, indicating a moderate positive relationship. In terms of lagged dependencies, Dimension 4 and Dimension 9 show similar spikes at around points 132 and 158, suggesting a possible lagged dependency between them.",
+  "elapsed": 33.107722997665405,
+  "prompt_tokens": 1007,
+  "completion_tokens": 563,
+  "total_tokens": 1570
+}

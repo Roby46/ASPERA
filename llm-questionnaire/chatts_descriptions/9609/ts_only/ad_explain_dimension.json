@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9609,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936591",
+  "config_id": 4307798,
+  "dtype": "SHAD",
+  "series_length": 1028,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, I can identify the following patterns: Dimension 0 shows an upward spike with an amplitude of 0.03 between point 245 and 247, and an upward spike with an amplitude of 0.03 between point 788 and 790. Dimension 1 shows an upward spike with an amplitude of 0.01 between point 286 and 289. Dimension 2 shows an upward spike with an amplitude of 0.09 between point 104 and 106. Dimension 3 shows an upward spike with an amplitude of 0.02 between point 357 and 360, and a downward spike with an amplitude of 0.02 between point 689 and 691. Dimension 4 shows an upward spike with an amplitude of 0.05 between point 277 and 279, and an upward spike with an amplitude of 0.02 between point 557 and 559. Dimension 5 shows an upward spike with an amplitude of 0.02 between point 794 and 796. Dimension 6 shows an upward spike with an amplitude of 1655970.44 between point 255 and 257, and an upward spike with an amplitude of 2975636.19 between point 546 and 548. Dimension 7 shows an upward spike with an amplitude of 1329400.46 between point 255 and 257, and a downward spike with an amplitude of 1868804.52 between point 689 and 691. Dimension 8 shows an upward spike with an amplitude of 52490.31 between point 255 and 257, and an upward spike with an amplitude of 100359.83 between point 546 and 548. Dimension 9 shows an upward spike with an amplitude of 51407.68 between point 255 and 257, and an upward spike with an amplitude of 331229.29 between point 546 and 548. All these dimensions exhibit synchronized upward and downward spikes at the same points, indicating strong correlation in terms of spike timing. The amplitudes of the spikes vary across dimensions, but they are all within a range that suggests a proportional relationship.",
+  "elapsed": 33.069395542144775,
+  "prompt_tokens": 1043,
+  "completion_tokens": 556,
+  "total_tokens": 1599
+}

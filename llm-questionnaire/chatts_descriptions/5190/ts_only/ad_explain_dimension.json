@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5190,
+  "task": "ad_explain_dimension",
+  "dataset": "1774764358",
+  "config_id": 4297264,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 3, Dimension 4, Dimension 5, Dimension 6, Dimension 7, Dimension 8, and Dimension 9 all exhibit a steady trend. The value starts from around 0.00 and ends at around 0.01, with an overall amplitude of 0.01. No periodic fluctuations are observed in any of the time series. In terms of noise, Dimension 0 has a very small noise standard deviation (around 0.00), resulting in an overall smooth curve; Dimension 1 has an overall noise standard deviation of around 51.16, making the curve overall smooth with almost no noise; Dimension 2 shows a large noisy curve with a noise standard deviation of around 0.01; Dimension 3 has a large noisy curve with a noise standard deviation of around 0.00; Dimension 4 has an overall noise standard deviation of around 370572.10, leading to a large noisy curve; Dimension 5 has a very small noise standard deviation (around 0.00), resulting in an overall smooth curve; Dimension 6 has a very small noise standard deviation (around 0.00), resulting in an overall smooth curve; Dimension 7 has a very small noise standard deviation (around 0.00), resulting in an overall smooth curve; Dimension 8 has a very small noise standard deviation (around 0.00), resulting in an overall smooth curve; and Dimension 9 has an overall noise standard deviation of around 0.00, leading to an overall smooth curve. In terms of local changes, Dimension 5 shows a rapid rise with an amplitude of 16.27 between point 782 and point 787, followed by a slow decline between point 787 and point 801 back to around 0.00. No local characteristics are found in Dimension 0, Dimension 1, Dimension 2, Dimension 3, Dimension 4, Dimension 6, Dimension 7, Dimension 8, and Dimension 9.",
+  "elapsed": 27.16972780227661,
+  "prompt_tokens": 1008,
+  "completion_tokens": 454,
+  "total_tokens": 1462
+}

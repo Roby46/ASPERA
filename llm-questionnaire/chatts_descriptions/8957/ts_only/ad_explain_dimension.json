@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8957,
+  "task": "ad_explain_dimension",
+  "dataset": "1774132113",
+  "config_id": 4301697,
+  "dtype": "SHAD",
+  "series_length": 1019,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward convex shape, rising from around 0.10 to approximately 0.16 between the first and 287th points, followed by a further rise to about 0.15 between the 287th and 400th points, forming an upward convex. From the 400th point, it declines back to around 0.10 between the 400th and 518th points, creating a downward convex. After the 518th point, it rises again to around 0.15 between the 518th and 631st points, forming another upward convex. It then declines back to around 0.13 between the 631st and 750th points, creating another downward convex. From the 750th point, it rises to around 0.18 between the 750th and 845th points, forming an upward convex. Finally, it declines back to around 0.17 between the 845th and 999th points, forming a downward convex. The overall amplitude of the signal is 0.07.",
+  "elapsed": 16.12861394882202,
+  "prompt_tokens": 1045,
+  "completion_tokens": 260,
+  "total_tokens": 1305
+}

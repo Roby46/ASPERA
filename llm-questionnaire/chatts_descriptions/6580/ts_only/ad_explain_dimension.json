@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6580,
+  "task": "ad_explain_dimension",
+  "dataset": "1773768006",
+  "config_id": 4295923,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal begins with a slow rise from around 0.00 to approximately 259.80 between point 372 and point 379, followed by a rapid decline back to around 0.00 between point 379 and point 381, forming a slow rise followed by rapid decline. This pattern repeats again between point 477 and point 487, where it rises to around 284.97 before falling back to around 0.00, forming another slow rise followed by rapid decline. Additionally, there are 2 consecutive upward spikes at point 703 and point 707, with amplitudes ranging from 216.56 to 244.39, where the value rises from around 0.00 to approximately 216.56 and 244.40, then quickly falls back to around 0.00, forming 2 consecutive upward spikes.",
+  "elapsed": 13.505666494369507,
+  "prompt_tokens": 1023,
+  "completion_tokens": 213,
+  "total_tokens": 1236
+}

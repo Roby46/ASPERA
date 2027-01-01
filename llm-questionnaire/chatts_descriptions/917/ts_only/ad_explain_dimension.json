@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 917,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087951",
+  "config_id": 4302122,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, Dimension 0, 4, and 6 exhibit high-frequency periodic fluctuations with the same amplitude of 0.0. These dimensions start and end at the same value of 0.0, with no overall trend and no amplitude change. Dimension 1 shows a sin periodic fluctuation with an amplitude of 1.0, starting at around 1.37 and ending at around 2.25, with an overall amplitude of 0.89. Dimension 2 has a continuous increasing trend starting at around 0.05, ending at around 0.24, with no periodic fluctuations and an overall amplitude of 0.19. Dimension 3 shows increase after upward spikes with amplitudes ranging from 54113.97 to 1776854.65, starting at around 136.76 and ending at around 439800.39, with an overall amplitude of 439663.63. Dimension 5 starts at around 11832223.82, ends at around 6446960.93, with an overall amplitude of -5385262.89, showing sin periodic fluctuation with an amplitude of 5536532.9, no noise, and no local characteristics. Dimension 7 starts at around 0.74, ends at around 0.68, with an overall amplitude of -0.06, showing sin periodic fluctuation with an amplitude of 0.1, no noise, and a downward spike with an amplitude of 0.39 between point 152 and point 154. Dimension 8 starts at around 0.42, ends at around 0.75, with an overall amplitude of 0.33, showing sin periodic fluctuation with an amplitude of 1.0, no noise, and a slow rise followed by rapid decline forming a specific pattern. Dimension 9 starts at around 3575990.13, ends at around 3371253.36, with an overall amplitude of -204736.77, showing sin periodic fluctuation with an amplitude of 2083692.9, no noise, and a sudden decrease forming a specific pattern.",
+  "elapsed": 30.64033341407776,
+  "prompt_tokens": 1037,
+  "completion_tokens": 516,
+  "total_tokens": 1553
+}

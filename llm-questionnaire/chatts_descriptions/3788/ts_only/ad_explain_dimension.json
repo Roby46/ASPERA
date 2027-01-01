@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3788,
+  "task": "ad_explain_dimension",
+  "dataset": "1774587733",
+  "config_id": 4301956,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series for all dimensions exhibit highly consistent behavior. In Dimension 0, there is an upward spike with an amplitude of 0.00 between points 20 and 23. Similarly, Dimension 1 shows an upward spike with the same amplitude in the same range. Dimension 2 has an upward spike with an amplitude of 0.00 in the same interval. Dimension 3 also displays an upward spike with an amplitude of 0.00 in this range. Dimension 4 shows an upward spike with an amplitude of 0.00 in this range. Dimension 5 has an upward spike with an amplitude of 0.00 in this range. Dimension 6 exhibits an upward spike with an amplitude of 0.00 in this range. Dimension 7 shows an upward spike with an amplitude of 0.00 in this range. Dimension 8 has an upward spike with an amplitude of 0.00 in this range. Dimension 9 shows an upward spike with an amplitude of 0.00 in this range. These spikes are localized and occur simultaneously across all dimensions.",
+  "elapsed": 14.536185503005981,
+  "prompt_tokens": 977,
+  "completion_tokens": 232,
+  "total_tokens": 1209
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6562,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343804",
+  "config_id": 4304919,
+  "dtype": "SHAD",
+  "series_length": 1036,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal exhibits distinct patterns across dimensions. Dimension 0 shows a continuous increase from around 0.01 to 0.04, with no periodic fluctuations. Dimension 1 starts at ~0.01, rises slowly, peaks at point 480, then declines rapidly to ~0.01 by point 508, followed by a slow rise back to ~0.01 by point 697. Dimension 2 begins at 0.00, rises slowly to ~289.72 by point 480, then declines to ~0.00 by point 663, followed by a slow rise to ~329.97 by point 887. Dimension 3 starts at ~0.05, increases to ~0.29, with a slow decline from point 496 to 508. Dimension 4 begins at ~113226.88, rises slowly to ~565298.88 by point 351, then declines to ~127017.72 by point 370, followed by a slow rise to ~468292.88 by point 474. Dimension 5 starts at ~0.00, rises to ~0.00 by point 538, then declines to ~0.00 by point 663, followed by a slow rise to ~0.00 by point 887. Dimension 6 begins at ~0.01, rises slowly to ~0.03 by point 351, then declines to ~0.01 by point 370, followed by a slow rise to ~0.03 by point 474. Dimension 7 starts at ~0.01, rises slowly to ~0.03 by point 351, then declines to ~0.01 by point 370, followed by a slow rise to ~0.03 by point 474. Dimension 8 begins at ~0.00, rises to ~0.00 by point 538, then declines to ~0.00 by point 663, followed by a slow rise to ~0.00 by point 887. Dimension 9 starts at ~0.09, rises to ~0.09 by point 351, then declines to ~0.09 by point 370, followed by a slow rise to ~0.09 by point 474.\n\nAll dimensions exhibit similar patterns: a slow rise to a peak, followed by a rapid decline, then a slow rise again. The peaks occur at the same point for all dimensions, suggesting a synchronized event. However, the amplitude of the peaks varies across dimensions.",
+  "elapsed": 36.101441621780396,
+  "prompt_tokens": 988,
+  "completion_tokens": 613,
+  "total_tokens": 1601
+}

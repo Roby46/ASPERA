@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6017,
+  "task": "ad_explain_dimension",
+  "dataset": "1774026217",
+  "config_id": 4301269,
+  "dtype": "SHAD",
+  "series_length": 1030,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series of all dimensions exhibit a consistent pattern of steady behavior with two distinct local phase changes and a high-frequency periodic fluctuation. Each time series starts with an upward spike, followed by a downward spike later, and shows periodic fluctuations with an amplitude of 0.0 between point 0 and 1000. The key differences lie in the timing of the spikes: Dimension 0's spikes occur at different points compared to Dimension 1, with Dimension 1's spikes appearing earlier. All time series have low noise with a standard deviation around 0.00, making the curves smooth. The periodic fluctuations are high frequency, and the spikes are abrupt and localized within each time series.",
+  "elapsed": 9.486984491348267,
+  "prompt_tokens": 1006,
+  "completion_tokens": 143,
+  "total_tokens": 1149
+}

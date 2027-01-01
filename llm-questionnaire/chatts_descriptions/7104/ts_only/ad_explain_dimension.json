@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7104,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656174",
+  "config_id": 4306259,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've identified several key patterns. Dimension 0 shows a clear decreasing trend from around 0.12 to 0.09, with no periodic fluctuations and very low noise. Dimension 1 starts with a slow decline, followed by a rapid rise and then a slow decline again, with an overall increasing trend. Dimension 2 has a slow decline followed by a rapid rise and ends at a lower value than it started, maintaining a steady overall trend. Dimension 3 remains almost constant at around 0.00 with no noise or fluctuations. Dimension 4 starts with an upward spike, followed by a slow rise and decline, then a final rapid rise and decline, with an overall increasing trend. Dimension 5 has an overall increasing trend with a single upward spike, starting low and ending high. Dimension 6 shows a steady trend with no periodic fluctuations, starting and ending around 0.81. Dimension 7 has a steady trend with low-frequency periodic fluctuations and multiple downward spikes. Dimension 8 starts with a slow decline, followed by a rapid rise and then a slow decline, ending at a higher value than it started. Dimension 9 has an overall increasing trend with a single sudden increase and ends higher than it started.\n\nIn terms of similarities, Dimensions 0, 2, and 4 all show a start value lower than their end value, indicating an overall increasing trend. Dimensions 1, 8, and 9 also show increasing trends, but with different patterns (Dimension 1 has a slow decline followed by a rapid rise, Dimension 8 has a slow decline followed by a rapid rise and then a slow decline, and Dimension 9 has a sudden increase). Dimensions 5 and 6 have steady trends, with Dimension 5 having a single spike and Dimension 6 having no fluctuations. Dimensions 3 and 7 are steady but have different types of fluctuations (Dimension 3 has no fluctuations, while Dimension 7 has low-frequency periodic fluctuations and multiple downward spikes).",
+  "elapsed": 24.65052342414856,
+  "prompt_tokens": 951,
+  "completion_tokens": 411,
+  "total_tokens": 1362
+}

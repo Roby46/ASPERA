@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9650,
+  "task": "ad_explain_dimension",
+  "dataset": "1773429303",
+  "config_id": 4294104,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series in Dimension 0, 1, 2, 5, 8, 9 exhibit a consistent upward trend, starting from around 0.05 and ending at around 0.05 with an amplitude of 0.00, indicating a steady increase over time. In contrast, the time series in Dimension 3 shows a steady trend with an amplitude of 0.00, starting and ending at around 0.87. Dimension 4 shows an increase from around 1.54 to around 23.13 with an amplitude of 21.59. Dimension 6 shows an upward trend starting from around 97210.48 and ending at around 112017.46 with an amplitude of 14807.0, indicating an increase over time. Dimension 7 shows a steady trend with an amplitude of 0.00, starting and ending at around 0.00. Dimension 0 shows two upward spikes with amplitudes of 0.01 and 0.02, occurring at different positions. Dimension 2 shows a sudden increase with an amplitude of 0.83 between point 324 and 325. Dimension 5 shows an upward spike with an amplitude of 0.06 between point 254 and 256. Dimension 6 shows upward spikes with amplitudes ranging from 1286357.47 to 3593990.78 at different positions. Dimension 8 shows an upward spike with an amplitude of 1354914.98 between point 254 and 256, and another with an amplitude of 3405095.04 between point 744 and 746. Dimension 9 shows an upward spike with an amplitude of 2388257.65 between point 254 and 256. The time series in Dimension 0, 1, 2, 5, 8, 9 all exhibit upward spikes at similar positions, suggesting a potential correlation in terms of sudden changes. Dimension 6 shows upward spikes at different positions than the others, indicating a distinct pattern. The time series in Dimension 4 shows an overall increase from around 1.54 to around 23.13 with an amplitude of 21.59. The time series in Dimension 7 shows a steady trend with an amplitude of 0.00, starting and ending at around 0.00.",
+  "elapsed": 32.978792667388916,
+  "prompt_tokens": 1042,
+  "completion_tokens": 558,
+  "total_tokens": 1600
+}

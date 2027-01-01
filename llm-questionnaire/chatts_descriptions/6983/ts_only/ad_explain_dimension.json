@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6983,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087966",
+  "config_id": 4302485,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal exhibits a consistent and stable pattern across all dimensions. Each time series starts from a similar initial value and maintains a steady trend throughout, ending at the same value as it began. There are no periodic fluctuations, local characteristics, or noise to disrupt the smoothness of the curves. The amplitudes of all time series are 0.00, indicating no variation in value from start to finish. This uniformity suggests a perfectly steady state with no changes in any of the dimensions. All dimensions show identical behavior, with no correlations, divergences, or regime changes observed. The signal is characterized by a complete absence of dynamics, as each time series remains constant at its starting value throughout the entire duration.",
+  "elapsed": 9.721346139907837,
+  "prompt_tokens": 1034,
+  "completion_tokens": 145,
+  "total_tokens": 1179
+}

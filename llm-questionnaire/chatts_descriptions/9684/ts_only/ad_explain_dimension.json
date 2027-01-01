@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9684,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167478",
+  "config_id": 4298895,
+  "dtype": "SHAD",
+  "series_length": 1028,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal exhibits two distinct regimes: an initial decreasing phase from around 0.00 to approximately 0.00, followed by an increasing phase from around 0.00 to 0.00, with an overall amplitude of 0.00. No periodic fluctuations are observed, and the curve is overall smooth with almost no noise, indicating low variability. In terms of local characteristics, an upward spike with an amplitude of 1.01 occurred between point 262 and point 264, where the value rapidly rose from around 0.00 to around 1.01 and then quickly fell back to around 0.00, forming a single upward spike. The mean value of the entire time series is 0.00, and the minimum and maximum values are 0.00, which is consistent with the overall trend and smoothness of the curve.",
+  "elapsed": 12.168356657028198,
+  "prompt_tokens": 960,
+  "completion_tokens": 190,
+  "total_tokens": 1150
+}

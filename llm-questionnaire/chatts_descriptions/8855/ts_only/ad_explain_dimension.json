@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8855,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270774",
+  "config_id": 4296369,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with a steady trend in Dimension 0, while Dimension 1 begins with an upward slope followed by a decrease. In Dimension 2, the series starts with a slow rise, peaks, then declines. Dimension 3 shows an increasing trend from the start, with a late spike and shake. Dimension 4 starts with a slow rise, peaks, then declines, while Dimension 5 begins with a downward convex, peaks, then declines. Dimension 6 starts with a slow rise, peaks, then declines, and ends with a sudden increase. Dimension 7 starts with a slow rise, peaks, then declines, with a late upward spike. Dimension 8 starts with a slow rise, peaks, then declines, with late upward spikes. Dimension 9 starts with a slow rise, peaks, then declines, with late upward spikes.\n\nAll dimensions exhibit a peak-and-decline pattern, with some showing late spikes. Dimensions 0 and 2 start with steady trends, while others have initial increases. The late spikes in Dimensions 3, 4, 7, 8, and 9 occur at similar points, suggesting a synchronized event. The correlation between Dimensions 4 and 6 is strong, with both showing similar peak-and-decline patterns and late spikes. No significant lagged dependencies are observed between Dimensions 0 and 1. The signal shows high volatility in Dimensions 3, 4, 7, 8, and 9 due to the late spikes, while Dimensions 0, 1, and 2 have lower volatility with smoother trends.",
+  "elapsed": 19.511185884475708,
+  "prompt_tokens": 1062,
+  "completion_tokens": 320,
+  "total_tokens": 1382
+}

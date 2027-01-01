@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1336,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343802",
+  "config_id": 4304645,
+  "dtype": "SHAD",
+  "series_length": 1033,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an overall increasing trend from around 0.05 to 0.34, with small noise. A downward spike with amplitude 0.29 occurs between points 389 and 391, then the value slowly declines until point 417. From point 417, it rises back to around 0.23, forming a wide downward spike. The trend continues to increase, reaching 0.34 by the end. No periodic fluctuations are observed. The noise standard deviation is around 0.00, indicating a smooth curve. No local characteristics are found except for the wide downward spike mentioned. \n\nIn terms of correlation, all dimensions show similar trends, indicating a high correlation in their behavior. Synchronization is observed in the overall increasing trend, with all dimensions following the same general pattern. However, local characteristics such as the downward spike are also synchronized across dimensions. The noise levels across dimensions are consistent, with each having a standard deviation of around 0.00, contributing to the smoothness of the curves.",
+  "elapsed": 14.011534690856934,
+  "prompt_tokens": 1032,
+  "completion_tokens": 223,
+  "total_tokens": 1255
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1290,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021343",
+  "config_id": 4298251,
+  "dtype": "SHAD",
+  "series_length": 1025,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows distinct behavior compared to the others. Starting around 0.01, it slowly rises, peaks at point 526, then declines back to around 0.01 by point 675, forming an upward convex. The rest (Dimensions 1-9) have no similar pattern.\n\nFor Dimensions 1-9: All exhibit low-frequency periodic fluctuations with an amplitude of about 0.1, except Dimension 9 with 0.0. Their periods are approximately 200.3 points. No consistent phase relationship is observed, showing no correlation in their periodicity. No lagged dependencies or synchronization patterns are found across these dimensions. No spikes or abrupt changes are noted in any of them. The noise standard deviation is around 0.00, indicating very low volatility. No regime changes or localized cross-dimensional behaviors are observed.",
+  "elapsed": 11.926755666732788,
+  "prompt_tokens": 1029,
+  "completion_tokens": 186,
+  "total_tokens": 1215
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8148,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167481",
+  "config_id": 4308395,
+  "dtype": "SHAD",
+  "series_length": 1029,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, Dimension 0 shows distinct behavior compared to others. In Dimension 0, a sudden decrease with an amplitude of 23331371.73 occurred between point 122 and 126, where the value fell from around 36155480.35 to around 13018040.02, followed by a further decline between point 126 and 138 to around 18365971.18, forming a decrease after downward spike. This local phase change is not observed in other dimensions, which have no such sudden decreases. Other dimensions (1, 2, 3, 4, 5, 6, 7, 8, 9) have no such local phase changes. Additionally, while Dimension 0 shows this unique local behavior, other dimensions exhibit different characteristics: for example, Dimension 1, 4, and 5 have upward spikes, Dimension 2 has a continuous shake, and Dimension 8 has multiple upward spikes. These dimensions do not show the sudden decrease after downward spike seen in Dimension 0.",
+  "elapsed": 15.434573650360107,
+  "prompt_tokens": 1013,
+  "completion_tokens": 246,
+  "total_tokens": 1259
+}

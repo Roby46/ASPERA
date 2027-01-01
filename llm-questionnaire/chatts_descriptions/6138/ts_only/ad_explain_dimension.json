@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6138,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270776",
+  "config_id": 4296584,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal exhibits a consistent pattern across all dimensions, characterized by an overall increasing trend with distinct local features. Each dimension shows a similar baseline increase, starting from around 24010.00 and ending at around 92040.52, with some dimensions experiencing an overall amplitude of 68039.52. Notably, all dimensions experience a sudden upward spike between points 355 and 357, where the value rapidly rises from around 24010.00 to around 6842504.53, with amplitudes ranging from 6713674.21 to 6602494.53, and then quickly falling back to around 24010.00. Additionally, there are upward spikes at different points in various dimensions, such as Dimension 1 at point 615 and Dimension 8 at point 531. The noise standard deviation varies across dimensions, with some having very small noise (around 0.00) and others having larger noise (around 7422.33). Despite these variations, the overall trend remains increasing across all dimensions, with no significant lagged dependencies observed between them.",
+  "elapsed": 16.840076208114624,
+  "prompt_tokens": 1093,
+  "completion_tokens": 269,
+  "total_tokens": 1362
+}

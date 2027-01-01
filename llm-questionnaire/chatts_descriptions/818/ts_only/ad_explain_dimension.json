@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 818,
+  "task": "ad_explain_dimension",
+  "dataset": "1774764358",
+  "config_id": 4297300,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward spike between point 39 and 41, where the value rapidly rises from around 0.00 to approximately 0.03 and then quickly falls back to around 0.00, forming an upward spike. Following this spike, there is a slow rise from around 0.00 to approximately 0.03 between point 45 and point 53, forming a short peak with an amplitude of about 0.03. This peak is then followed by a slow decline between point 56 and point 75 back to around 0.00, forming a wide upward spike. The signal ends with a sudden increase in value between point 988 and point 990, where the value rises from around 0.00 to approximately 0.03, forming a sudden increase. Notably, there is no periodic fluctuation observed in the signal.",
+  "elapsed": 12.63716983795166,
+  "prompt_tokens": 1032,
+  "completion_tokens": 198,
+  "total_tokens": 1230
+}

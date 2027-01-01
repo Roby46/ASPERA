@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1193,
+  "task": "ad_explain_dimension",
+  "dataset": "1774587733",
+  "config_id": 4301902,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal shows high-frequency periodic fluctuation with a period of approximately 111.7 points (sinusoidal) and low-frequency periodic fluctuation with a period of approximately 287.1 points (triangle wave). The low-frequency triangle wave has an amplitude of 1.0 between point 0 and 1000, starting at around 3.17 and ending at around 3.47. The high-frequency sinusoidal fluctuation has an amplitude of 1.1 between point 0 and 1000, starting at around 3.17 and ending at around 3.47. The overall noise standard deviation is around 0.29, indicating a large noisy curve. The overall trend is steady, with local phase changes including sudden increases. There is a sudden increase with an amplitude of 0.69 between point 747 and 748, where the value rises from around 2.14 to around 3.28. The signal is characterized by a combination of periodic fluctuations, a steady overall trend, and significant noise.",
+  "elapsed": 14.551798820495605,
+  "prompt_tokens": 1038,
+  "completion_tokens": 232,
+  "total_tokens": 1270
+}

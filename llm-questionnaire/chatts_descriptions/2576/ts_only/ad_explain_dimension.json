@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2576,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936581",
+  "config_id": 4297916,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 5, Dimension 8, and Dimension 9 exhibit similar behaviors, while Dimension 3 and Dimension 4 show different patterns.\n\nFor Dimensions 0, 1, 2, 5, 8, and 9: These dimensions start with a slow rise, reach a peak around the 400s mark, and then experience a rapid decline. The peak values vary across dimensions, with Dimension 0 peaking at around 0.04, Dimension 1 at around 0.00, Dimension 2 at around 14307074.91, Dimension 5 at around 0.03, Dimension 8 at around 0.10, and Dimension 9 at around 0.79. After the rapid decline, these dimensions show a slow rise back to around their initial values, with Dimension 9 also featuring a slow decline back to around 0.81.\n\nFor Dimension 3: This dimension starts with a rapid rise, peaks at around 66.61, then experiences a slow decline back to around 0.00, forming a pattern of rapid rise followed by slow decline.\n\nFor Dimension 4: This dimension shows a different behavior, starting with a rapid rise, peaking at around 1619119.41, then experiencing a slow decline back to around 54519.48, forming a pattern of rapid rise followed by slow decline.\n\nThe similar behaviors among Dimensions 0, 1, 2, 5, 8, and 9 suggest a potential underlying correlation or common influencing factor, while the distinct patterns in Dimension 3 and Dimension 4 indicate separate dynamics or influences.",
+  "elapsed": 22.809242010116577,
+  "prompt_tokens": 1011,
+  "completion_tokens": 376,
+  "total_tokens": 1387
+}

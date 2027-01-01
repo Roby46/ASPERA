@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4298,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656577",
+  "config_id": 4297041,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, Dimension 4 shows a distinct behavior compared to the others. The rest of the dimensions (0, 1, 2, 3, 5, 6, 7, 8, 9) are mostly steady with very small noise. However, Dimension 4 exhibits a different pattern: it starts with a low baseline around 73262.29, then experiences a sharp upward spike with an amplitude of 16315779.05 between point 125 and 127, followed by a quick fall back to the original baseline. This spike is a single, isolated event in Dimension 4, while the other dimensions remain stable throughout the entire period.",
+  "elapsed": 10.1804358959198,
+  "prompt_tokens": 1005,
+  "completion_tokens": 153,
+  "total_tokens": 1158
+}

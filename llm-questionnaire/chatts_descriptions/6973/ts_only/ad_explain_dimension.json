@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6973,
+  "task": "ad_explain_dimension",
+  "dataset": "1774844969",
+  "config_id": 4307507,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows a consistent increasing trend from around 73337.66 to 875737.14, with no periodic fluctuations and very small noise. Dimension 1 has an overall decreasing trend from around 0.21 to 0.05, with large noise (standard deviation ~0.11) and no periodicity. Dimension 2 has a small upward spike with amplitude 89.57 between points 513 and 515. Dimension 3 starts with a downward spike, then has a delayed increase after a downward spike at around point 430, and ends with a slow rise followed by a rapid decline. Dimension 4 shows an increasing trend from around 47780.89 to 73577.78, with upward spikes at points 73, 127, 245, and 687. Dimension 5 remains steady around 0.00 with no noise or periodicity. Dimension 6 starts with a downward spike, then has a slow rise from around 0.00 to 0.03 between points 513 and 545, followed by a slow decline back to around 0.01. Dimension 7 is steady around 0.00 with no noise or fluctuations. Dimension 8 has an upward spike with amplitude 62215672.34 between points 49 and 51, and another between points 55 and 57, plus a final upward spike between points 970 and 972. Dimension 9 has an upward spike with amplitude 7.47 between points 513 and 515, and an upward spike with amplitude 2.17 starting at point 709.\n\nMost dimensions (0, 1, 2, 3, 4, 6, 8, 9) show local abrupt changes, while dimensions 5 and 7 remain steady with no noise or fluctuations. The spikes in Dimensions 2, 4, 6, 8, and 9 occur at different time points, with Dimension 2 and 4's spikes around point 513-515, Dimension 6's rise between 513-545, Dimension 8's spikes at 49-57 and 970-972, and Dimension 9's spike at 709.",
+  "elapsed": 32.03174376487732,
+  "prompt_tokens": 1041,
+  "completion_tokens": 538,
+  "total_tokens": 1579
+}

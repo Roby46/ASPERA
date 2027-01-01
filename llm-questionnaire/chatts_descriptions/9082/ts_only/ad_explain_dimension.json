@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9082,
+  "task": "ad_explain_dimension",
+  "dataset": "1774026192",
+  "config_id": 4301239,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward trend from around 546639.38 to around 739242.33, then a downward spike at point 590, followed by a decrease to around 727308.98, then an upward spike at point 832, then a decrease to around 516881.92. Dimension 0 shows an upward spike at point 590 and another at point 832, then a decrease. Dimension 1 shows a downward spike at point 590 and an upward spike at point 832. Dimension 2 shows a wide downward spike at point 590 and a wide upward spike at point 832. Dimension 3 shows an upward spike at point 590 and another at point 832, then a decrease. Dimension 4 shows an upward spike at point 590 and another at point 832. Dimension 5 shows a downward spike at point 590 and another at point 832. Dimension 6 shows a downward spike at point 590 and another at point 832. Dimension 7 shows a downward spike at point 590 and another at point 832. Dimension 8 shows a downward spike at point 590 and another at point 832. Dimension 9 shows an upward spike at point 590 and another at point 832, then a decrease. All dimensions show similar behavior, with each having 2 spikes at similar points and a decrease. The amplitude of the spikes in each dimension is consistent, with the first spike in Dimension 0 having an amplitude of 1343513.69, and the second spike having an amplitude of 2219386.44. The overall trend of the signal is decreasing, with the value starting at around 546639.38 and ending at around 516881.92, with an overall amplitude of -297577.46. The signal is highly volatile, with significant fluctuations due to the presence of multiple spikes and a decreasing trend.",
+  "elapsed": 28.608927726745605,
+  "prompt_tokens": 1086,
+  "completion_tokens": 477,
+  "total_tokens": 1563
+}

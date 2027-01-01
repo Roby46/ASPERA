@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 357,
+  "task": "ad_explain_dimension",
+  "dataset": "1774844969",
+  "config_id": 4307602,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following patterns: Dimension 0 shows a steady trend with no periodic fluctuations and very small noise, starting around 0.00 and ending around 0.01 with an overall amplitude of 0.01. Dimension 1 is steady with no periodic fluctuations and almost no noise, starting and ending around 0.00 with an amplitude of 0.00. Dimension 2 has a steady overall trend, no periodic fluctuations, and large noise, starting around 0.59 and ending around 1.79 with an amplitude of 1.20. Dimension 3 is steady with no periodic fluctuations and very small noise, starting around 0.04 and ending around 0.23 with an amplitude of 0.19. Dimension 4 is steady with no periodic fluctuations and almost no noise, starting and ending around 0.00 with an amplitude of 0.00. Dimension 5 has a steady overall trend, no periodic fluctuations, and large noise, starting around 0.00 and ending around 887282.28 with an amplitude of 0.00. Dimension 6 is steady with no periodic fluctuations and very small noise, starting around 0.04 and ending around 0.23 with an amplitude of 0.19. Dimension 7 shows an upward spike with an amplitude of 2.47 between point 30 and point 34. Dimension 8 has a steady overall trend with no periodic fluctuations and large noise, starting around 2685639.30 and ending around 4820346.30 with an amplitude of 0.00. Dimension 9 shows a slow rise starting from point 526, reaching a peak at point 530, followed by a rapid decline between point 530 and point 532 back to around 144.14, forming a slow rise followed by rapid decline. The time series are mostly independent in their behaviors, with no clear synchronized patterns or lagged dependencies observed.",
+  "elapsed": 26.82298493385315,
+  "prompt_tokens": 1009,
+  "completion_tokens": 451,
+  "total_tokens": 1460
+}

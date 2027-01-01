@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6082,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021343",
+  "config_id": 4298323,
+  "dtype": "SHAD",
+  "series_length": 1025,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts at around 2.89 and ends at around 2.93, with an overall amplitude of 0.00. It shows low-frequency periodic fluctuations with an amplitude of 1.3 and a period of approximately 207.6 points. The curve is overall smooth with almost no noise, having a standard deviation of around 0.13. There are no localized characteristics found. The signal maintains consistent amplitude and frequency throughout, indicating a stable low-frequency periodic pattern with no significant changes in its behavior. All dimensions exhibit similar periodic fluctuations and smoothness, with no notable differences in their amplitude or frequency. Sudden changes are minimal, and there are no significant lagged dependencies or co-variation structures observed between dimensions. The signal remains consistent across all dimensions, with no localized irregular behaviors identified.\n\nFor each pattern:\n- **Dimension 0**: Starts at around 2.89, ends at around 2.93, amplitude of 0.00, low-frequency periodic fluctuations (amplitude 1.3, period ~207.6 points), smooth curve with standard deviation ~0.13, no localized characteristics.\n- **Dimension 1**: Same as Dimension 0; starts and ends at the same values, same periodicity, smoothness, and no localized features.\n- **Dimensions 2-9**: Consistent with Dimensions 0-1; same amplitude, periodicity, smoothness, and no localized characteristics. No significant differences or variations observed between these dimensions.",
+  "elapsed": 19.198038339614868,
+  "prompt_tokens": 968,
+  "completion_tokens": 315,
+  "total_tokens": 1283
+}

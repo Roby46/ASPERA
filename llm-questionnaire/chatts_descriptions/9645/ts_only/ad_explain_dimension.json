@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9645,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087951",
+  "config_id": 4302188,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 4, Dimension 7, and Dimension 8 exhibit similar patterns, while Dimension 3, Dimension 5, Dimension 6, and Dimension 9 show different behaviors. Here's a detailed breakdown:\n\nFor the similar pattern group (Dimensions 0, 1, 2, 4, 7, 8): These time series start with values around 0.13 (for Dimension 0 and 1), 0.05 (for Dimension 2), 0.09 (for Dimension 4), 0.01 (for Dimension 7), and 0.01 (for Dimension 8). They then experience a sudden increase, with the highest value reaching 0.13 (for Dimension 0 and 1), 0.26 (for Dimension 2), 0.14 (for Dimension 4), 0.13 (for Dimension 7), and 0.04 (for Dimension 8). After this increase, they show a slow decline, eventually returning to around 0.13 (for Dimension 0 and 1), 0.24 (for Dimension 2), 0.12 (for Dimension 4), 0.02 (for Dimension 7), and 0.01 (for Dimension 8) by the end of the series.\n\nFor the different pattern group (Dimensions 3, 5, 6, 9): These time series start at around 2737626.49 (for Dimension 3), 120.18 (for Dimension 5), 714772.12 (for Dimension 6), and 701583.65 (for Dimension 9). They then experience a series of local changes, including upward spikes with amplitudes ranging from 48369.76 (for Dimension 6) to 1549196.16 (for Dimension 5), and a sudden decrease with an amplitude of 731379.46 (for Dimension 6). These changes occur at different positions within the series, with the highest value for Dimension 3 being around 3954590.34, the highest value for Dimension 5 being around 1888119.47, the highest value for Dimension 6 being around 1910749.01, and the highest value for Dimension 9 being around 1843790.04.\n\nIn terms of correlation: The similar pattern group shows high correlation due to their synchronized sudden increase and slow decline, while the different pattern group exhibits low correlation because of their distinct local changes and different starting points.\n\nIn terms of lagged dependencies: There is no clear lagged dependency between the similar pattern group and the different pattern group, as their local changes occur at different positions within the series.\n\nIn terms of regime changes: The similar pattern group experiences a single regime change (sudden increase followed by slow decline), while the different pattern group experiences multiple regime changes (upward spikes and sudden decreases at different positions).\n\nIn terms of localized cross-dimensional irregular behaviors: No such behaviors are observed, as each group's local changes are specific to its respective dimensions and do not affect the others.",
+  "elapsed": 42.091763496398926,
+  "prompt_tokens": 1060,
+  "completion_tokens": 718,
+  "total_tokens": 1778
+}

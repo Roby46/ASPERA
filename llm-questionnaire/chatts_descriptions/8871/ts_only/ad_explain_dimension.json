@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8871,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936591",
+  "config_id": 4307695,
+  "dtype": "SHAD",
+  "series_length": 1028,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward spike between point 159 and 161, then a downward spike between point 257 and 259. Later, there are upward spikes at point 505 to 507, point 641 to 643, and point 805 to 807. It ends with a downward spike between point 975 and 977. The signal shows periodic fluctuations with a low frequency and a wide upward spike. The amplitude of the periodic fluctuation is approximately 570171.3. The signal starts with a baseline around 12968.81, rises to around 1762645.16, then falls back to around 12968.81, forming an upward spike. The signal shows high-frequency noise with a standard deviation around 19310.17, making it overall noisy. The signal is smooth with almost no noise, showing no periodic fluctuations, starting from around 12968.81, rising to around 1762645.16, then falling back to around 12968.81, forming an upward spike. The signal is smooth with almost no noise, starting from around 12968.81, rising to around 1762645.16, then falling back to around 12968.81, forming an upward spike. The signal starts from around 12968.81, rises to around 1762645.16, then falls back to around 12968.81, forming an upward spike. The signal is smooth with almost no noise, starting from around 12968.81, rising to around 1762645.16, then falling back to around 12968.81, forming an upward spike. The signal is smooth with almost no noise, starting from around 12968.81, rising to around 1762645.16, then falling back to around 12968.81, forming an upward spike. The signal is smooth with almost no noise, starting from around 12968.81, rising to around 1762645.16, then falling back to around 12968.81, forming an upward spike.",
+  "elapsed": 32.61458110809326,
+  "prompt_tokens": 1070,
+  "completion_tokens": 547,
+  "total_tokens": 1617
+}

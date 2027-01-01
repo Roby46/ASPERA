@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3237,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270767",
+  "config_id": 4296083,
+  "dtype": "SHAD",
+  "series_length": 1021,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following: For Dimension 0, the overall trend is increasing. It starts around 0.05 and ends around 0.22 with an amplitude of 0.17. There is a sudden decrease between point 776 and 778 with an amplitude of 0.12, where the value falls from around 0.20 to 0.09 and then rises back. For Dimension 1, the overall trend is increasing. It starts around 17082.06 and ends around 614319.04 with an amplitude of 597236.97. There is a wide upward spike with an amplitude of 2598877.12 between point 764 and 766, and a final upward spike with an amplitude of 2283282.07 between point 834 and 836. For Dimension 2, the overall trend is increasing. It starts around 0.03 and ends around 0.14 with an amplitude of 0.11. There is a sudden decrease with an amplitude of 0.06 between point 776 and 778, where the value falls from around 0.20 to 0.14. For Dimension 3, the overall trend is increasing. It starts around 17082.06 and ends around 614319.04 with an amplitude of 597236.97. There is a wide upward spike with an amplitude of 2598877.12 between point 764 and 766, and a final upward spike with an amplitude of 2283282.07 between point 834 and 836. For Dimension 4, the overall trend is increasing. It starts around 17082.06 and ends around 614319.04 with an amplitude of 597236.97. There is a wide upward spike with an amplitude of 2598877.12 between point 764 and 766, and a final upward spike with an amplitude of 2283282.07 between point 834 and 836. For Dimension 5, there is a sudden increase with an amplitude of 0.05 between point 776 and 778. For Dimension 6, there is a sudden increase with an amplitude of 0.07 between point 776 and 778. For Dimension 7, there is a sudden increase with an amplitude of 1339.56 between point 776 and 778. For Dimension 8, there is a sudden increase with an amplitude of 0.04 between point 776 and 778. For Dimension 9, there is a sudden increase with an amplitude of 0.11 between point 776 and 778. All dimensions exhibit sudden increases with the same amplitude and timing, suggesting a synchronized response.",
+  "elapsed": 41.05289959907532,
+  "prompt_tokens": 1068,
+  "completion_tokens": 701,
+  "total_tokens": 1769
+}

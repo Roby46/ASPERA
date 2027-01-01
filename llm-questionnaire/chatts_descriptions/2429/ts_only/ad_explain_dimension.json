@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2429,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087951",
+  "config_id": 4302141,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, Dimension 0, Dimension 2, Dimension 3, Dimension 4, Dimension 5, Dimension 6, Dimension 8, Dimension 9 exhibit similar behaviors, while Dimension 1 and Dimension 7 show distinct patterns. Here's the detailed description:\n\nFor Dimensions 0, 2, 3, 4, 5, 6, 8, 9: The signal starts from around 86968.16 (Dimension 0), 10524655.06 (Dimension 2), 134.37 (Dimension 3), 2.01 (Dimension 4), 0.00 (Dimension 5), 6804739.59 (Dimension 6), 0.22 (Dimension 8), 82055.76 (Dimension 9) respectively. It then slowly declines, reaching a low point at around 82194.46 (Dimension 0), 3930619.18 (Dimension 2), 0.00 (Dimension 3), 0.71 (Dimension 4), 0.00 (Dimension 5), 1975550.32 (Dimension 6), 0.13 (Dimension 8), 0.00 (Dimension 9). After this low point, there is a slow rise back to around 1381981.38 (Dimension 0), 10524655.06 (Dimension 2), 439778.91 (Dimension 3), 1.61 (Dimension 4), 683622.55 (Dimension 5), 4039461.76 (Dimension 6), 1.06 (Dimension 8), 74551.47 (Dimension 9), forming a wide downward spike with an amplitude of about 1293786.95 (Dimension 0), 6584244.94 (Dimension 2), 873750.28 (Dimension 3), 1.30 (Dimension 4), 683622.55 (Dimension 5), 6584244.94 (Dimension 6), 0.93 (Dimension 8), 673750.28 (Dimension 9) and a slow decline phase following the rise. Additionally, there are 3 consecutive upward spikes in Dimension 0, 2 consecutive upward spikes in Dimension 6, and 2 consecutive upward spikes in Dimension 9, with amplitudes ranging from 446564.88 to 906438.06 (Dimension 0), 1530709.07 to 2772323.34 (Dimension 2), 1407049.84 to 1888119.47 (Dimension 3), 1.23 to 1.30 (Dimension 4), 131274.32 to 637114.80 (Dimension 5), 2772323.34 to 4866985.54 (Dimension 6), 456483.69 to 673750.28 (Dimension 9), occurring at different points in the signal.\n\nFor Dimension 1: The signal starts from around 0.05 and ends at around 0.27, with an overall increasing trend. No periodic fluctuations are observed, and the overall noise standard deviation is around 0.00.\n\nFor Dimension 7: It is similar to Dimension 1 in that it starts from around 0.05 and ends at around 0.27 with an overall increasing trend, no periodic fluctuations, and an overall noise standard deviation around 0.00. However, it has a different starting point compared to Dimension 1, and there are no specific local characteristics mentioned for Dimension 7.",
+  "elapsed": 53.316885471343994,
+  "prompt_tokens": 1102,
+  "completion_tokens": 919,
+  "total_tokens": 2021
+}

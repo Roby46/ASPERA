@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3371,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656183",
+  "config_id": 4306690,
+  "dtype": "SHAD",
+  "series_length": 1018,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward spike between point 40 and point 42, then shows a downward spike between point 119 and point 121, followed by another upward spike between point 169 and point 171, and so on. These spikes are repeated at intervals of approximately 200 points, with the amplitude of the spikes ranging from 419309.46 to 714101.53. The overall trend of the signal is steady, with a small noise standard deviation of around 67181.54, making the curve appear smooth. The signal ends with the last upward spike between point 968 and point 970, after which it falls back to the original steady level. The periodic nature of the spikes suggests a low-frequency, repeating pattern in the signal.",
+  "elapsed": 12.087254524230957,
+  "prompt_tokens": 1117,
+  "completion_tokens": 185,
+  "total_tokens": 1302
+}

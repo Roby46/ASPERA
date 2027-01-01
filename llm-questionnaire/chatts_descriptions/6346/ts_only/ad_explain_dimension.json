@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6346,
+  "task": "ad_explain_dimension",
+  "dataset": "1774132105",
+  "config_id": 4301568,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 3, Dimension 4, Dimension 6, Dimension 7, Dimension 8 show similar behavior, while Dimension 2, Dimension 5, Dimension 9 have differences. Here is the analysis:\n\nFor the similar group (Dimension 0, Dimension 1, Dimension 3, Dimension 4, Dimension 6, Dimension 7, Dimension 8): \n- In terms of behavior: All these dimensions show similar patterns, starting with an upward spike around point 13, followed by a slow decline between point 13 and point 24 back to around 0.06, then a slow rise between point 24 and point 35 back to around 0.06, forming a pattern of upward spike followed by slow decline and rise. Additionally, starting from point 569, there is a slow rise in all these dimensions until reaching a peak at point 611, followed by a rapid decline between point 611 and point 612 back to around 0.06, forming a pattern of slow rise followed by rapid decline. \n- In terms of local characteristics: Dimension 0 has 3 consecutive upward spikes at different positions; Dimension 3 has an upward spike with an amplitude of 4873231.21 between point 304 and point 306; Dimension 4 has 3 consecutive upward spikes at different positions; Dimension 6 has a downward spike with an amplitude of 773.20 between point 158 and point 161; Dimension 7 has 3 consecutive upward spikes at different positions; Dimension 8 has an upward spike with an amplitude of 333718.53 between point 738 and point 740.\n\nFor the different group (Dimension 2, Dimension 5, Dimension 9): \n- In terms of behavior: These dimensions have no similar patterns, starting from around 0.05, ending at around 0.29, with an overall amplitude of 0.23, showing an increasing trend. The mean value of this group is around 0.17, with a large standard deviation of 0.00, indicating large noise. The curve is overall smooth with almost no noise.",
+  "elapsed": 29.54933190345764,
+  "prompt_tokens": 1022,
+  "completion_tokens": 494,
+  "total_tokens": 1516
+}

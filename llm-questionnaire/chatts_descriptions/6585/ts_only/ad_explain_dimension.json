@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6585,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021375",
+  "config_id": 4308274,
+  "dtype": "SHAD",
+  "series_length": 1025,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 2, Dimension 4, Dimension 6, Dimension 7, Dimension 8 show similar behavior, while Dimension 1, Dimension 3, Dimension 5, Dimension 9 show different behavior. In terms of behavior, the similar ones first show a slow decline from around 8.01 to around 4.20, forming a short trough with an amplitude of 3.81, followed by a slow rise back to around 8.01, forming a wide downward spike; then they show a slow rise from around 8.01 to around 9.77, forming an upward convex with an amplitude of about 1.77; later, they show a slow decline from around 9.77 to around 6.33, forming a short trough with an amplitude of 3.44, followed by a slow rise back to around 8.01, forming a wide downward spike; finally, they show a slow decline from around 8.01 to around 4.20, forming a short trough with an amplitude of 3.81, followed by a slow rise back to around 8.01, forming a wide downward spike. The different ones show no periodic fluctuations, with a local spike of amplitude 0.89 between points 168 and 171, and no periodic fluctuations, starting from around 0.00, with a local spike of amplitude 0.89 between points 168 and 171, and no periodic fluctuations, starting from around 0.00, with a local spike of amplitude 0.89 between points 168 and 171, respectively.",
+  "elapsed": 22.373953342437744,
+  "prompt_tokens": 1041,
+  "completion_tokens": 370,
+  "total_tokens": 1411
+}

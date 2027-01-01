@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9619,
+  "task": "ad_explain_dimension",
+  "dataset": "1774764432",
+  "config_id": 4306993,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, 1, 4, 6, 7, 8 show synchronized patterns, while Dimension 2, 3, 5, 9 exhibit distinct characteristics. In the synchronized group: Dimension 0 shows a steady trend with no variation; Dimension 1 has a low-frequency sinusoidal fluctuation with an amplitude of 0.4 between point 0 and 1000; Dimension 4 has a slow decline starting from point 137 followed by a slow rise back to original level by point 229; Dimension 6 shows an upward spike with an amplitude of 78.13 between point 755 and 757; Dimension 7 has a steady trend with no noise; Dimension 8 shows an increase after upward spike starting from point 315. In the distinct group: Dimension 2 and 3 have 5 consecutive upward spikes at point 90, 92, 97, 102, 105; Dimension 5 shows a slow rise starting from point 759, reaching a peak at point 812, then a rapid decline between point 812 and 815 back to around 11.56; Dimension 9 shows 3 consecutive upward spikes at point 772, 776, 784 and a final upward spike at point 949-951. These differences indicate complex interactions and distinct dynamics across dimensions.",
+  "elapsed": 19.635559797286987,
+  "prompt_tokens": 1020,
+  "completion_tokens": 321,
+  "total_tokens": 1341
+}

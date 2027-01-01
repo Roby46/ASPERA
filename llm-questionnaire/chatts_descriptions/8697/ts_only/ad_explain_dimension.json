@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8697,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021375",
+  "config_id": 4308146,
+  "dtype": "SHAD",
+  "series_length": 1025,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series data shows distinct patterns across the dimensions, with most exhibiting a consistent overall increasing trend and no periodic fluctuations. Dimension 1 stands out with a notable local sudden increase between points 556 and 562, where the value rises from around 0.14 to 0.23, an amplitude of 0.09. This sudden change occurs within an otherwise smooth and consistent upward trend. In terms of noise, all dimensions have very small standard deviations, indicating minimal random variation. Dimension 4, however, exhibits significant local spikes, including upward spikes at various points (e.g., 450-452, 666-668, 940-942, 966-968) with amplitudes ranging from 139893.13 to 2041823.60, which are not present in the other dimensions. Despite these local features, the overall trends and noise levels are similar across most dimensions, with the exception of Dimension 4's large spikes.",
+  "elapsed": 14.426840543746948,
+  "prompt_tokens": 992,
+  "completion_tokens": 229,
+  "total_tokens": 1221
+}

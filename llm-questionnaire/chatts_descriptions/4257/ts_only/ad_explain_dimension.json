@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4257,
+  "task": "ad_explain_dimension",
+  "dataset": "1774844979",
+  "config_id": 4297482,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following: For Dimension 0, there are 2 consecutive upward spikes at around points 50-58 with amplitudes ranging from 1179079968.25 to 1998999654.38, where the value rises sharply from ~124302272.06 to ~2368702163.06 and ~1355621397.06 before quickly falling back to ~124302272.06. For Dimension 5, there are 5 consecutive upward spikes at around points 640-647 with amplitudes ranging from 0.91 to 1.74, where the value repeatedly rises sharply from ~0.00 to ~1.73, ~1.12, ~1.63, ~1.30, and ~0.91 before quickly falling back to ~0.00. In Dimension 8, there is 1 upward spike with an amplitude of 118891.04 between points 660 and 662, where the value rises from ~11293.52 to ~130184.56 and quickly falls back, followed by another upward spike with an amplitude of 169545.18 between points 697 and 699, where the value rises from ~11293.52 to ~180838.70 and quickly falls back. These are the main characteristics of the time series.",
+  "elapsed": 22.74264144897461,
+  "prompt_tokens": 1111,
+  "completion_tokens": 370,
+  "total_tokens": 1481
+}

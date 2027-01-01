@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 597,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021366",
+  "config_id": 4308103,
+  "dtype": "SHAD",
+  "series_length": 1027,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 3, Dimension 4, Dimension 5, Dimension 8, and Dimension 9 exhibit steady behavior with no significant changes, while Dimension 2 shows a distinct pattern. Dimension 2 starts with a slow rise from point 0 to 287, reaching a peak at point 287, followed by a rapid decline between point 287 and 289 back to around 0.37, forming a slow rise followed by rapid decline. This pattern is unique to Dimension 2, while the other dimensions maintain a steady state throughout. The time series show high similarity in their steady behavior, with no notable correlation changes or lagged dependencies observed. Dimension 2's unique pattern stands out as the only one with a clear directional change, while the rest remain consistent.",
+  "elapsed": 11.457194805145264,
+  "prompt_tokens": 996,
+  "completion_tokens": 178,
+  "total_tokens": 1174
+}

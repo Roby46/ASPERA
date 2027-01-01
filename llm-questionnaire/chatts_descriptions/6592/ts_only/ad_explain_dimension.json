@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6592,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936591",
+  "config_id": 4307793,
+  "dtype": "SHAD",
+  "series_length": 1028,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows a consistent increasing trend, while Dimensions 1, 2, 4, 5, 6, and 8 exhibit multiple upward spikes at different time points. Dimension 3 maintains a steady trend with high-frequency fluctuations. Dimension 7 and 9 have no periodic fluctuations.\n\nThe time series are mostly independent in their trends and fluctuations, with Dimension 0's trend being the only consistent one. The upward spikes in Dimensions 1, 2, 4, 5, 6, and 8 occur at different time points, indicating no synchronization. Dimension 3's high-frequency fluctuations are not aligned with the spikes in other dimensions. No regime changes are observed across the time series.",
+  "elapsed": 9.998816013336182,
+  "prompt_tokens": 1040,
+  "completion_tokens": 151,
+  "total_tokens": 1191
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7468,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656183",
+  "config_id": 4306670,
+  "dtype": "SHAD",
+  "series_length": 1018,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, I observe the following: \n\nFor Dimension 0: The signal starts around 12801746.19 and ends around 12801746.19, with an overall amplitude of 0.00. There is a shake with an amplitude of about 2950444.73 between point 0 and point 1000. \n\nFor Dimension 1: The signal starts around 12801746.19 and ends around 12801746.19, with an overall amplitude of 0.00. It also exhibits a shake with an amplitude of about 2950444.73 between point 0 and point 1000. \n\nFor Dimension 2: The signal remains steady throughout, starting and ending around 0.00 with an overall amplitude of 0.00.\n\nFor Dimension 3: The signal starts around 1911.67 and ends around 21300.42, with an overall amplitude of 21108.75. It shows a shake with an amplitude of about 2950444.73 between point 0 and point 1000. \n\nFor Dimension 4: The signal starts around 0.00 and ends around 0.00, with an overall amplitude of 0.00. It shows 2 consecutive upward spikes at a certain point, with amplitudes ranging from 107.16 to 204.50.\n\nFor Dimension 5: The signal starts around 0.05 and ends around 0.23, with an overall amplitude of 0.18. It shows an increasing trend with a sudden decrease between point 503 and point 504.\n\nFor Dimension 6: The signal starts around 0.00 and ends around 749704.51, with an overall amplitude of 749704.51. It shows 2 consecutive upward spikes at a certain point, with amplitudes ranging from 107.16 to 204.50.\n\nFor Dimension 7: The signal remains steady throughout, starting and ending around 0.00 with an overall amplitude of 0.00.\n\nFor Dimension 8: The signal starts around 0.00 and ends around 3686.40, with an overall amplitude of 3686.40. It shows 2 consecutive upward spikes at a certain point, with amplitudes ranging from 107.16 to 204.50.\n\nFor Dimension 9: The signal starts around 12801746.19 and ends around 12801746.19, with an overall amplitude of 0.00. It also exhibits a shake with an amplitude of about 2950444.73 between point 0 and point 1000.\n\nIn terms of correlations: Dimensions 0, 1, 3, 4, 6, 8, and 9 have similar patterns, with shakes and spikes at similar positions. Dimensions 2 and 7 remain steady throughout. \n\nIn terms of lagged dependencies: No obvious lagged dependencies are observed between these dimensions. \n\nIn terms of regime changes: No regime changes are observed across these dimensions. \n\nIn terms of localized cross-dimensional irregular behaviors: No such behaviors are observed. \n\nIn terms of variance: The variance of Dimension 2 and 7 is very low, while the variance of other dimensions is high due to shakes and spikes.",
+  "elapsed": 46.942848205566406,
+  "prompt_tokens": 1120,
+  "completion_tokens": 804,
+  "total_tokens": 1924
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 60,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343804",
+  "config_id": 4304831,
+  "dtype": "SHAD",
+  "series_length": 1036,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward trend from around 0.05 to approximately 0.17, followed by a downward convex with an amplitude of about 0.11. It then rises again to around 0.29, forms a wide downward spike with an amplitude of 0.11, and ends at around 0.29 with an overall amplitude of 0.24.\n\nIn Dimension 0, there is an upward spike with an amplitude of 29935460.13 between point 513 and point 515, and another upward spike with an amplitude of 36416502.31 between point 609 and point 611. Additionally, there are 5 consecutive downward spikes at points 753, 755, 759, 763, and 765 with amplitudes ranging from 4838141.81 to 6536626.71.\n\nIn Dimension 1, there is an upward spike with an amplitude of 0.17 between point 481 and point 483.\n\nIn Dimension 2, there is a rapid rise with an amplitude of 761429.69 between point 504 and point 505, followed by a slow decline back to around 99615.04 between point 505 and point 546.\n\nIn Dimension 4, there are 3 consecutive upward spikes at points 302, 388, and 546 with amplitudes ranging from 6385138.78 to 19114242.95.\n\nIn Dimension 5, there is an upward spike with an amplitude of 583.83 between point 481 and point 483.\n\nIn Dimension 7, there is an upward spike with an amplitude of 0.17 between point 549 and point 551.\n\nIn Dimension 8, there is a slow rise starting from point 0, reaching a peak at point 496, followed by a rapid decline between point 496 and point 498 back to around 11.63, forming a slow rise followed by rapid decline.\n\nIn Dimension 9, there are 2 upward spikes with amplitudes ranging from 13647349.53 to 15461854.37 at point 27 and point 447, and 1 downward spike with an amplitude of 4650804.81 at point 757.\n\nAll dimensions exhibit a similar trend in their behavior: an initial upward movement, followed by a downward convex, then an upward rise, and ending at around 0.29. However, there are localized differences, such as spikes in different dimensions at specific points. The signal is characterized by these synchronized trends with localized anomalies in different dimensions at various points.",
+  "elapsed": 39.27676033973694,
+  "prompt_tokens": 1075,
+  "completion_tokens": 663,
+  "total_tokens": 1738
+}

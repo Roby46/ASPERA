@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8819,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936591",
+  "config_id": 4307721,
+  "dtype": "SHAD",
+  "series_length": 1028,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows a distinct behavior compared to the others. The signal starts at around 0.00, ends at around 0.00, with an overall amplitude of 0.00. It exhibits a slow rise from point 530 to 585, reaching a peak, then a rapid decline between 585 and 586 back to around 0.00, forming a slow rise followed by rapid decline. Other dimensions (1, 2, 3, 4, 5, 6, 7, 8, 9) have different characteristics: Dimension 1 shows an increasing trend with some local changes; Dimension 2 has low frequency periodic fluctuations and local spikes; Dimension 3 has a wide upward spike and a slow rise followed by decline; Dimension 4 has upward spikes at specific points; Dimension 5 shows a slow rise followed by decline; Dimension 6 has a slow rise then decline; Dimension 7 has an upward spike at a specific point; Dimension 8 has a sudden increase; Dimension 9 has an upward spike at a specific point. These dimensions show no consistent correlation in their patterns.",
+  "elapsed": 15.43529748916626,
+  "prompt_tokens": 1062,
+  "completion_tokens": 248,
+  "total_tokens": 1310
+}

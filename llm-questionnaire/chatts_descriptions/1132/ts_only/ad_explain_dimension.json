@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1132,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167478",
+  "config_id": 4298921,
+  "dtype": "SHAD",
+  "series_length": 1028,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward spike (amplitude 0.03) between points 218-220, then decreases from point 220-347. From point 347, it shows a slow rise until point 505, followed by a rapid decline between 505-507. Afterward, it continues rising until point 999, with a final spike (amplitude 0.03) between 989-991.\n\nAll dimensions exhibit similar patterns: upward spike at 218-220, decrease until 347, slow rise until 505, rapid decline at 505-507, then rise until 999 with a final spike. Synchronized periodic fluctuations (period ~201.6 points, amplitude ~1.0) are present across all dimensions. Correlations are strong during stable periods (0-218, 347-505) and during spikes (218-220, 505-507, 989-991). No lagged dependencies observed; all dimensions follow identical trends and fluctuations. No localized cross-dimensional behaviors; all dimensions move in unison throughout the entire time series.\n\nVariance is low during stable periods, moderate during fluctuations, and high during spikes. Joint movement is perfectly synchronized with no phase differences.",
+  "elapsed": 18.804716110229492,
+  "prompt_tokens": 1053,
+  "completion_tokens": 306,
+  "total_tokens": 1359
+}

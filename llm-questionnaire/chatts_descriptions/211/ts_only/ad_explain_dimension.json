@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 211,
+  "task": "ad_explain_dimension",
+  "dataset": "1774764369",
+  "config_id": 4306775,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 4, 5, 6, 7, and 8 exhibit distinct behaviors compared to the others. First, let's analyze each dimension's behavior:\n\nDimension 0 shows a steady overall trend with a single upward convex from point 97 to 130, then a downward spike from point 923 to 925, and ends at the same value as it started.\nDimension 1 shows a steady overall trend with a single upward spike from point 318 to 320, then a downward spike from point 697 to 699, and ends at the same value as it started.\nDimension 2 shows a steady overall trend with a single upward convex from point 97 to 130, then a downward spike from point 923 to 925, and ends at the same value as it started.\nDimension 3 shows a steady overall trend with a single upward convex from point 97 to 130, then a downward spike from point 923 to 925, and ends at the same value as it started.\nDimension 4 shows an overall increasing trend with a single upward spike from point 97 to 130, no downward spike, and ends higher than it started.\nDimension 5 shows a steady overall trend with no local characteristics, no upward convex, no downward spike, and ends at the same value as it started.\nDimension 6 shows a steady overall trend with a single upward convex from point 97 to 130, then a downward spike from point 923 to 925, and ends at the same value as it started.\nDimension 7 shows an overall increasing trend with an upward spike from point 475 to 477, and ends higher than it started.\nDimension 8 shows an overall increasing trend with no local characteristics, no upward convex, no downward spike, and ends higher than it started.\nDimension 9 shows a steady overall trend with no local characteristics, no upward convex, no downward spike, and ends at the same value as it started.\n\nIn terms of similarities, Dimensions 0, 1, 2, 3, and 6 share a steady overall trend, a single upward convex, a downward spike, and end at the same value as they started. Dimensions 4 and 8 both show an overall increasing trend, but no local characteristics, and end higher than they started. Dimension 5 and 9 are similar in showing a steady overall trend with no local characteristics and ending at the same value as they started. Dimension 7 shows an upward trend with a different local characteristic (upward spike) compared to the others.",
+  "elapsed": 33.00298833847046,
+  "prompt_tokens": 1052,
+  "completion_tokens": 568,
+  "total_tokens": 1620
+}

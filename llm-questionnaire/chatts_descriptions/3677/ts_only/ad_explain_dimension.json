@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3677,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936599",
+  "config_id": 4307967,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, Dimension 0, Dimension 1, Dimension 3, Dimension 4, Dimension 5, Dimension 6, Dimension 7, Dimension 8, Dimension 9 exhibit similar behavior: They start from around 0.05, 10602623.33, 0.05, 0.05, 4176.30, 531080.33, 1046.30, 0.00, 0.00, 531080.33 respectively, show an initial slow decline, followed by a rapid rise between point 332-351 and 304-322 and 345-347 and 339-341 and 336-338 and 339-341 and 335-337 and 338-340 and 339-341, reaching a peak at point 342, then a slow decline back to around 0.31, 14061342.80, 0.32, 0.05, 1247281.33, 676778.31, 1295.53, 26.55, 676778.31, 676778.31 respectively, with an overall amplitude of 0.27, 4183840.52, 0.27, 0.37, 1185570.76, 863087.89, 253.23, 26.55, 863087.89, 863087.89. No periodic fluctuations are observed, showing no periodic fluctuation. The noise standard deviation is around 0.00, very small compared to the overall change of the curve, so the curve is overall smooth with almost no noise. No local characteristics are found in these dimensions.",
+  "elapsed": 28.94344139099121,
+  "prompt_tokens": 1117,
+  "completion_tokens": 486,
+  "total_tokens": 1603
+}

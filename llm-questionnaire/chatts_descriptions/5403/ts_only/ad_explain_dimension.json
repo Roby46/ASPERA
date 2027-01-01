@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5403,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343802",
+  "config_id": 4304694,
+  "dtype": "SHAD",
+  "series_length": 1033,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows a unique behavior. It starts at around 0.05, ends at around 0.09, with an overall amplitude of 0.04. There is a sudden increase with an amplitude of 0.13 between point 565 and point 572, and a shake with an amplitude of about 0.17 between point 791 and point 812. Additionally, there are 3 consecutive upward spikes at point 766, point 770, and point 772 with amplitudes ranging from 0.11 to 0.16, and 2 consecutive upward spikes at point 797 and point 800 with amplitudes ranging from 0.15 to 0.20. In contrast, Dimension 1 starts at around 0.04, ends at around 0.32, with an overall amplitude of 0.28, showing an increasing trend with local phase changes including sudden increase. Dimension 2 has a larger overall amplitude of 147772.85, starting from around 106737.93 and ending at around 437016.31, with an upward spike at point 326 and a downward spike at point 746. Dimension 3 shows a different pattern, starting from around 0.00, ending at around 14.93, with an overall amplitude of 14.93, showing an increasing trend. Dimension 4 has an overall amplitude of 0.00, starting and ending at around 0.00, with no periodic fluctuations and very small noise. Dimension 5 starts from around 854725.80 and ends at around 801429.18, with an overall amplitude of -53430.97, showing an increasing trend with local phase changes including upward spikes. Dimension 6 starts at around 0.01, ends at around 0.02, with an overall amplitude of 0.01, showing an increasing trend with local phase changes including a sudden increase. Dimension 7 has a larger overall amplitude of 343253.33, starting from around 0.00 and ending at around 343253.33, with an increasing trend and local phase changes including upward spikes. Dimension 8 shows a different behavior, starting at around 0.05, ending at around 0.09, with an overall amplitude of 0.04, and having a sudden increase with an amplitude of 0.13 between point 565 and point 572. Dimension 9 starts from around 106737.93 and ends at around 437016.31, with an overall amplitude of 147772.85, showing an increasing trend with local phase changes including upward spikes. These dimensions show different behaviors: some have overall increasing trends with local phase changes, others have sudden increases or spikes, and some have very small amplitudes with no periodic fluctuations. The time series do not seem to have any significant lagged dependencies or synchronization patterns, as each dimension shows its own distinct behavior.",
+  "elapsed": 42.045533895492554,
+  "prompt_tokens": 1056,
+  "completion_tokens": 716,
+  "total_tokens": 1772
+}

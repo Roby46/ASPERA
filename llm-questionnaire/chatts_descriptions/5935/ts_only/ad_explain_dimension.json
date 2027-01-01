@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5935,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656573",
+  "config_id": 4296775,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 2, Dimension 3, Dimension 5, Dimension 7 show distinct behaviors compared to the others. For the rest, values are approximately 0.00 (Dimension 4, 8, 9) with no amplitude. \n\nStarting from the initial point, Dimension 0 exhibits a downward spike with an amplitude of 10677954.35 between point 1 and 10, then a further decline between point 93 and 135 with an amplitude of about 10724633.21, followed by a slow rise between point 135 and 150 back to around 32644862.17, forming a downward spike followed by a slow rise. Dimension 2 shows a slow rise starting from point 780, reaching a peak at point 888, then a rapid decline between point 888 and 891 back to around -0.00, forming a slow rise followed by rapid decline. Dimension 3 starts with an upward spike of amplitude 89136120.37 between point 280 and 282, then another upward spike of amplitude 21495333.27 between point 404 and 406, forming two consecutive upward spikes. Dimension 5 starts with an upward spike of amplitude 1132606.18 between point 1 and 4, then a further rise between point 93 and 95 to around 99699.90, forming an upward spike followed by rise. Dimension 7 shows two upward spikes: one with amplitude 350727.68 between point 300 and 302, and another with amplitude 474636.15 between point 776 and 780, forming two consecutive upward spikes. \n\nIn terms of similarities, the downward spike in Dimension 0 and the upward spike in Dimension 5 both occur early in the series. Dimension 2 and 7 both show rise-then-decline patterns, with Dimension 2's being wide and Dimension 7's being narrow. Dimension 3 and 5 both have consecutive upward spikes, with Dimension 3's being larger. \n\nNo cross-dimensional correlations are observed in terms of synchronized behavior or lagged dependencies. Each dimension's behavior is independent of the others.",
+  "elapsed": 31.62542486190796,
+  "prompt_tokens": 1062,
+  "completion_tokens": 533,
+  "total_tokens": 1595
+}

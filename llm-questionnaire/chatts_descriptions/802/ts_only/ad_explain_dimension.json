@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 802,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021366",
+  "config_id": 4308126,
+  "dtype": "SHAD",
+  "series_length": 1027,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an upward trend from point 0 to 500, reaching around 0.26, followed by a downward trend from point 500 to 1000, ending at around 0.05. It shows low-frequency periodic fluctuations with an amplitude of 0.0 between point 0 and 1000, no noise, and no local characteristics. The overall amplitude is 0.22, and the curve is smooth with almost no noise.\n\nAll dimensions exhibit similar behavior to Dimension 1, with no significant local characteristics and smooth curves. They maintain consistent periodic fluctuations and trends, showing high correlation throughout the time series.",
+  "elapsed": 9.374428749084473,
+  "prompt_tokens": 1023,
+  "completion_tokens": 141,
+  "total_tokens": 1164
+}

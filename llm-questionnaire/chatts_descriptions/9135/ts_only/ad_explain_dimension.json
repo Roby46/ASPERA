@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9135,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656573",
+  "config_id": 4296803,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Dimension 0 shows an initial increase from around 0.00 to 0.01, followed by a decrease back to around 0.00, then an increase to approximately 0.01, and finally a decrease to around 0.00; this pattern repeats multiple times. Dimension 1 starts with a slow rise from around 1.02 to 1.34, followed by a rapid decline to 0.92, then a slow rise to 1.06, and this cycle repeats; it also shows high-frequency periodic fluctuations. Dimension 2 begins with a decrease from around 36328336.40 to 29971892.77, followed by an increase to 33459573.55, then a decrease to 29797893.15, and this cycle repeats; it exhibits high-frequency periodic fluctuations. Dimension 3 starts with a slow rise to a peak at around 12.5% of the series length, followed by a rapid decline to around 0.06, then a slow rise to around 0.13 by 37.5% of the series length, and this cycle repeats; it shows low-frequency periodic fluctuations. Dimension 4 starts with a slow rise to a peak at around 12.5% of the series length, followed by a rapid decline to around 0.01, then a slow rise to around 0.02 by 37.5% of the series length, and this cycle repeats; it exhibits low-frequency periodic fluctuations. Dimension 5 begins with a slow rise from around 0.00 to 0.56 between 50% and 75% of the series length, forms an upward convex with an amplitude of about 0.36, then slowly declines back to 0.00 between 75% and 100% of the series length. Dimension 6 starts with a value around 0.00, remains steady with no change, and ends at around 0.00. Dimension 7 starts with a value around 0.08, remains steady with no change, and ends at around 0.08. Dimension 8 begins with a value around 0.01, remains steady with no change, and ends at around 0.01. Dimension 9 starts with a value around 0.00, remains steady with no change, and ends at around 0.00.\n\nAll dimensions except Dimension 5 show steady behavior. Dimension 5 shows a unique pattern of an upward convex from 50% to 75% of the series length. Dimensions 0, 1, 2, 3, and 4 show periodic fluctuations with different amplitudes and frequencies. Dimension 5 does not show periodic fluctuations, and Dimensions 6, 7, 8, and 9 remain steady throughout.",
+  "elapsed": 37.48877215385437,
+  "prompt_tokens": 982,
+  "completion_tokens": 635,
+  "total_tokens": 1617
+}

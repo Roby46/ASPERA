@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1320,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021334",
+  "config_id": 4298185,
+  "dtype": "SHAD",
+  "series_length": 1029,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I can identify the following patterns: \n\nFor Dimension 0: The time series starts around 0.00 and ends around 0.02, with an overall amplitude of 0.01. It shows a slow rise from approximately 0.00 to around 0.01 between point 0 and point 300, followed by a rapid decline between point 300 and point 304 back to around 0.00. From point 304 to point 698, it slowly rises again to around 0.02, and then rapidly declines between point 698 and point 700 back to around 0.00, forming a slow rise followed by rapid decline pattern.\n\nFor Dimension 1: The time series starts around 26430994.77 and ends around 32951388.95, with an overall amplitude of 6520394.18. It shows a slow rise from around 25731843.71 to around 34342895.97 between point 1 and point 371, forming an upward convex. Then, it rapidly declines between point 371 and point 376 back to around 23064752.96, forming a downward spike. \n\nFor Dimension 2: The time series starts around 0.04 and ends around 0.04, with an overall amplitude of 0.00. It shows an upward spike between point 334 and point 336 with an amplitude of 0.03, rising from around 0.04 to around 0.07 and then falling back to around 0.04.\n\nFor Dimension 5: The time series starts around 0.74 and ends around 0.80, with an overall amplitude of 0.06. It shows an upward spike between point 334 and point 336 with an amplitude of 0.12, rising from around 0.74 to around 0.86 and then falling back to around 0.74.\n\nFor Dimension 6: The time series starts around 0.01 and ends around 0.04, with an overall amplitude of 0.03. It shows an upward spike between point 334 and point 336 with an amplitude of 0.06, rising from around 0.01 to around 0.07 and then falling back to around 0.01.\n\nFor Dimension 8: The time series starts around 0.19 and ends around 0.19, with an overall amplitude of 0.00. It shows a downward spike between point 334 and point 336 with an amplitude of 0.02, falling from around 0.19 to around 0.17 and then quickly rising back to around 0.19.\n\nFor Dimension 9: The time series starts around 0.86 and ends around 0.51, with an overall amplitude of -0.35. It shows an upward spike between point 334 and point 336 with an amplitude of 1.34, rising from around 0.86 to around 2.20 and then falling back to around 0.86.\n\nThese time series are mostly synchronized in their spike patterns, with all showing upward spikes at around the same position. However, the amplitudes of the spikes vary across dimensions, with Dimension 9 having the largest amplitude.",
+  "elapsed": 46.57833170890808,
+  "prompt_tokens": 982,
+  "completion_tokens": 798,
+  "total_tokens": 1780
+}

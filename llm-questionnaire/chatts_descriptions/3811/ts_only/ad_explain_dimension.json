@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3811,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270767",
+  "config_id": 4296008,
+  "dtype": "SHAD",
+  "series_length": 1021,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following: For Dimension 0, the value starts around 1.14 and ends around 1.45, showing high-frequency sin periodic fluctuation with an amplitude of 0.3 between point 0 and 1000; For Dimension 1, the value starts around 0.30 and ends around -0.01, with a sin periodic fluctuation of amplitude 0.0 between point 0 and 1000; For Dimension 2, the value starts around -0.00 and ends around 0.03, with a sin periodic fluctuation of amplitude 0.0 between point 0 and 1000; For Dimension 3, the value starts around 0.93 and ends around 0.93, with a sin periodic fluctuation of amplitude 0.0 between point 0 and 1000; For Dimension 4, there are 3 consecutive upward spikes with amplitudes from 66.02 to 259.26 at different points; For Dimension 5, the value starts around 0.05 and ends around 0.23, with a sin periodic fluctuation of amplitude 0.0 between point 0 and 1000; For Dimension 6, there are 2 consecutive upward spikes with amplitudes from 20.68 to 33.95 at different points; For Dimension 7, there are 3 consecutive upward spikes with amplitudes from 283.58 to 808.90 at different points; For Dimension 8, the value starts around 0.02 and ends around 0.02, with a sin periodic fluctuation of amplitude 0.0 between point 0 and 1000; For Dimension 9, there is an upward spike with an amplitude of 42859029.82 at different points. These time series do not seem to have much correlation in terms of their behaviors.",
+  "elapsed": 26.50480341911316,
+  "prompt_tokens": 968,
+  "completion_tokens": 442,
+  "total_tokens": 1410
+}

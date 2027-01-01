@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6621,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656180",
+  "config_id": 4306478,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I did not find any significant correlation in terms of amplitude or trend. The values of each time series are all around 0.02, with no significant difference between them. The amplitudes of these time series are all around 0.0, showing no periodic fluctuation. Each time series starts from around 0.02 and ends at around 0.02, with no significant change in trend. There are no local characteristics found in these time series. All the time series have very small noise, with standard deviations around 0.00, making the curves overall smooth with almost no noise. No spike or abrupt change is observed in any of these time series.",
+  "elapsed": 9.917301893234253,
+  "prompt_tokens": 1151,
+  "completion_tokens": 146,
+  "total_tokens": 1297
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4446,
+  "task": "ad_explain_dimension",
+  "dataset": "1774844969",
+  "config_id": 4307497,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've identified several distinct patterns. For Dimension 0, the signal starts at around 273397.25 and ends at approximately 532710.60, showing a decreasing trend with periodic fluctuations of amplitude 444751.9. In contrast, Dimension 2 starts at around 0.00 and ends at approximately 402078.40, with an overall increasing trend and a smaller periodic fluctuation amplitude of 281008.7. Dimension 3 shows a smooth increasing trend from around 0.11 to 0.18, with a local sudden increase of 0.06 between points 706 and 708. Dimension 4 starts at around 0.17 and ends at approximately 0.18, with a smooth increasing trend and a local sudden increase of 0.03 between points 706 and 708. Both Dimension 3 and Dimension 4 have very small noise (standard deviation around 0.00). Dimension 5 starts at around 0.59 and ends at approximately 0.77, with a smooth increasing trend and a local sudden increase of 0.07 between points 706 and 708. It also has a larger noise standard deviation (around 0.03) compared to Dimensions 3 and 4. Dimension 6 starts at around 0.00 and ends at approximately 0.00, with an increasing trend and a local sudden increase of 10.32 between points 500 and 509. Dimension 7 starts at around 0.00 and ends at approximately 16481.05, with an increasing trend and a local sudden increase of 3310614.29 between points 500 and 509. Dimension 8 shows a smooth increasing trend from around 273397.25 to approximately 532710.60, with a local sudden increase of 169197.89 between points 706 and 708. Dimension 9 starts and ends at around 0.00, with no trend and no periodic fluctuations. All dimensions exhibit a sudden increase of 0.07, 0.06, 0.03, 10.32, 3310614.29, 169197.89, 0.00 respectively, and these sudden increases occur between the same points. Dimensions 0, 2, 3, 4, 5, 6, 7, 8 have similar trends and sudden increases, while Dimension 9 has no trend and no periodic fluctuations.",
+  "elapsed": 35.78719687461853,
+  "prompt_tokens": 1054,
+  "completion_tokens": 614,
+  "total_tokens": 1668
+}

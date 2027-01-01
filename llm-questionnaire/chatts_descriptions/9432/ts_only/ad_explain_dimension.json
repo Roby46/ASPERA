@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9432,
+  "task": "ad_explain_dimension",
+  "dataset": "1774764331",
+  "config_id": 4297133,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal exhibits two distinct regimes. Initially, from the start until approximately the 500th point, it shows a slow rise, starting at around 16549.13 and ending at approximately 120914.07. This first phase is characterized by a gradual and steady increase. Following this, from the 500th point to the end, the signal continues to rise more rapidly, ending at around 222905.35. Notably, the overall amplitude of the signal is 206356.24, indicating a significant increase over the entire length. The first rise is more gradual, while the second rise is steeper. There are no periodic fluctuations observed, and the curve is overall smooth with almost no noise, suggesting a consistent and stable upward trend throughout.",
+  "elapsed": 11.429153680801392,
+  "prompt_tokens": 1041,
+  "completion_tokens": 177,
+  "total_tokens": 1218
+}

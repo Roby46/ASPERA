@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 5529,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656174",
+  "config_id": 4306363,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, 1, 2, 4, 5, 6, 7, 8, and 9 all exhibit an overall increasing trend, starting from around 0.12 and ending at around 0.19. However, there are significant differences in their patterns: Dimension 0 shows no periodic fluctuations, while Dimension 1 has a low-frequency periodic fluctuation with an amplitude of 113722.0 and a period of approximately 131.7 points. Additionally, Dimension 5 has an upward spike with an amplitude of 0.07 between points 985 and 987, Dimension 6 has a downward spike with an amplitude of 47372372.63 between points 349 and 351, and Dimension 9 has a wide upward spike with an amplitude of 1136611.80 between points 130 and 132.",
+  "elapsed": 13.652931451797485,
+  "prompt_tokens": 1082,
+  "completion_tokens": 215,
+  "total_tokens": 1297
+}

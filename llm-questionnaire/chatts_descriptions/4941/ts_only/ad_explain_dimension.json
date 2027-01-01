@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4941,
+  "task": "ad_explain_dimension",
+  "dataset": "1774764331",
+  "config_id": 4297222,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal begins with a low amplitude (around 0.00) and a baseline value near 0.00. It then shows a series of upward spikes with increasing amplitude over time, reaching a maximum of around 40795315.16 at the end. These spikes are characterized by a rapid rise from the baseline to a peak value and then a quick fall back to the baseline. The frequency of these spikes increases towards the end of the series, with the final spikes being the most frequent and having the highest amplitude. There is no periodic fluctuation observed in the signal. The overall trend is increasing due to the cumulative effect of the spikes. The noise in the signal is very small (standard deviation around 1510.35), making the spikes stand out clearly. No local characteristics are found in this time series. The curve is generally smooth with almost no noise, except for the distinct upward spikes. The signal is divided into two segments: from the start to around point 497, there are fewer and smaller spikes, and from around point 497 to the end, there are more frequent and larger spikes. This indicates a change in the behavior of the signal over time, with the characteristics of the spikes becoming more pronounced in the latter part.",
+  "elapsed": 17.023836135864258,
+  "prompt_tokens": 1009,
+  "completion_tokens": 267,
+  "total_tokens": 1276
+}

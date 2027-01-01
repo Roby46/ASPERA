@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6747,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656577",
+  "config_id": 4297051,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 3, Dimension 4, Dimension 5, Dimension 6, Dimension 7, Dimension 8, Dimension 9 all exhibit a similar behavior: From point 0 to 1000, there is a decreasing trend with a large amplitude, but with local phase changes including 3 consecutive upward spikes. Each spike occurs in a specific pattern: the first spike appears between point 0 and 100, the second between point 100 and 200, and the third between point 200 and 300. Additionally, the time series show high-frequency periodic fluctuations with an amplitude of 316306.2 (for Dimension 1), 2456136.25 (for Dimension 2), 102910.3 (for Dimension 3), 2488175.9 (for Dimension 4), 0.00 (for Dimension 5), 692114.9 (for Dimension 6), 745434.5 (for Dimension 7), 102910.3 (for Dimension 8), 615412.5 (for Dimension 9). Each of these fluctuations has a period of approximately 20.0 points.",
+  "elapsed": 18.495941162109375,
+  "prompt_tokens": 1099,
+  "completion_tokens": 299,
+  "total_tokens": 1398
+}

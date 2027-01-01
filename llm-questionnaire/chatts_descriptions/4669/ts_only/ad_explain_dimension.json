@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4669,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270767",
+  "config_id": 4296091,
+  "dtype": "SHAD",
+  "series_length": 1021,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've identified several distinct patterns:\n\nFor Dimensions 0, 2, 3, 4, 6, and 8: These show similar behavior with 3 distinct patterns. First, a slow rise starting from point 200, peaking at point 250. Second, a rapid decline between point 250 and 251 back to around 1035.12. Third, a slow decline from point 251 to 300. Additionally, there are 3 consecutive upward spikes at points 714, 716, and 720 with amplitudes from 4302629.94 to 6111531.60, and a final upward spike at point 819 with an amplitude of 4951141.15.\n\nFor Dimension 1: This has 2 distinct patterns. First, an increase starting from point 200, reaching a peak at point 725, then a decrease back to around 0.22 by point 750. Second, a downward spike between point 781 and 783 with an amplitude of 0.07.\n\nFor Dimension 5: This shows 3 patterns. First, a slow rise starting from point 200, reaching a peak at point 250, then a rapid decline back to around 1035.12 between point 250 and 251. Second, 4 consecutive upward spikes at points 714, 716, 720, and 722 with amplitudes from 4302629.94 to 6111531.60. Third, a final upward spike at point 819 with an amplitude of 4951141.15.\n\nFor Dimension 7: This has 2 patterns. First, an increase starting from point 200, reaching a peak at point 725, then a decrease back to around 0.22 by point 750. Second, a downward spike between point 781 and 783 with an amplitude of 0.07.\n\nFor Dimension 9: This shows 2 patterns. First, an increase starting from point 200, reaching a peak at point 725, then a decrease back to around 0.22 by point 750. Second, a downward spike between point 781 and 783 with an amplitude of 0.07.\n\nIn terms of similarities, Dimensions 0, 2, 3, 4, 6, and 8 all show the same 3 patterns. Dimensions 1, 5, 7, and 9 all show the same 2 patterns. The 3 patterns in Dimensions 0, 2, 3, 4, 6, and 8 are different from the 2 patterns in Dimensions 1, 5, 7, and 9. All dimensions show the same patterns at the same time points.",
+  "elapsed": 39.95850110054016,
+  "prompt_tokens": 1115,
+  "completion_tokens": 683,
+  "total_tokens": 1798
+}

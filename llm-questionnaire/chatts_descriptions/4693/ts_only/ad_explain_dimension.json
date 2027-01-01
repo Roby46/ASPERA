@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4693,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936599",
+  "config_id": 4307882,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I did not find any time series that exhibits a sudden decrease with an amplitude of 0.01 between point 0 and point 1000.",
+  "elapsed": 3.6308236122131348,
+  "prompt_tokens": 1032,
+  "completion_tokens": 39,
+  "total_tokens": 1071
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9911,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656577",
+  "config_id": 4297044,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 4, Dimension 5, Dimension 6, Dimension 7, Dimension 8, and Dimension 9 show distinct behaviors. Dimension 0 starts around 0.03 and ends around 0.04 with overall steady trend, small amplitude spikes at specific positions, and low frequency periodic fluctuations. Dimension 1 has an overall increasing trend from around 17066.83 to 255386.55 with no periodic fluctuations, very small noise, and a large amplitude of 238319.72. Dimension 2 starts and ends at around 0.00 with no amplitude, no trend, no periodicity, and almost no noise. Dimension 4 shows an increasing trend from around 0.00 to 0.00, with no periodic fluctuations, very small noise, and a single upward spike between points 433 and 435. Dimension 5 starts around 0.74 and ends around 0.69 with no periodic fluctuations, large noise, and an overall decreasing trend. Dimension 6 starts around 0.00, ends around 0.32, has no periodic fluctuations, large noise, and a single upward convex between points 433 and 450. Dimension 7 has an increasing trend from around 0.68 to 0.82, no periodic fluctuations, large noise, and a downward spike between points 433 and 435. Dimension 8 starts around 0.00, ends around 37662.92, has no periodic fluctuations, large noise, and an upward spike between points 433 and 435. Dimension 9 starts around 0.00, ends around 10238.24, has no periodic fluctuations, large noise, and upward spikes at specific positions. These dimensions show varying trends, periodicity, noise levels, and localized spikes, with some dimensions (like Dimension 0, 4, 6, 7, 8, 9) having similar spike positions but different amplitudes or characteristics.",
+  "elapsed": 27.966594219207764,
+  "prompt_tokens": 1009,
+  "completion_tokens": 470,
+  "total_tokens": 1479
+}

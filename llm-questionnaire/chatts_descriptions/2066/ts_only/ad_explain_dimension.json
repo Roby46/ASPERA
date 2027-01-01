@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2066,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021375",
+  "config_id": 4308176,
+  "dtype": "SHAD",
+  "series_length": 1025,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 6 share similar patterns, while Dimension 3, Dimension 4, Dimension 5, Dimension 7, Dimension 8, Dimension 9 show different behaviors. Here is the detailed description:\n\nFor Dimension 0, Dimension 1, Dimension 2, and Dimension 6: The signal starts with a slow rise, followed by a rapid decline. This pattern begins at the beginning of the series, where the value slowly increases until point 266. Then, there is a rapid decline between point 266 and point 267 back to around 403417.02. After this decline, the value rises again, this time more rapidly, until point 486. The overall trend is steady, but there are local phase changes including increase after upward spike.\n\nFor Dimension 3, Dimension 4, Dimension 5: These time series show a different pattern. Dimension 3 starts from around 0.04 and ends at around 0.29, with an overall increasing trend. Dimension 4 starts at around 0.92 and ends at around 0.92, with an overall steady trend and no periodic fluctuations. Dimension 5 has a similar pattern to Dimension 3, starting from around 0.04 and ending at around 0.29 with an overall increasing trend.\n\nFor Dimension 7: The signal starts from around 103446.49 and ends at around 97075.98. It shows an overall steady trend with an amplitude of 1.30. There are multiple upward spikes at different points, with amplitudes ranging from 167976.95 to 685424.37.\n\nFor Dimension 8 and Dimension 9: These time series have a different pattern. Dimension 8 starts from around 0.81 and ends at around 0.83, with an overall increasing trend. Dimension 9 starts from around 579273.70 and ends at around 692665.43, with an overall steady trend and a noisy curve.\n\nIn terms of similarities and divergences, Dimension 0, 1, 2, and 6 share a similar pattern of slow rise followed by rapid decline, while Dimension 3, 4, 5 have an increasing trend. Dimension 7 has a steady trend with upward spikes. Dimension 8 and 9 have their own distinct patterns.",
+  "elapsed": 32.412577390670776,
+  "prompt_tokens": 1104,
+  "completion_tokens": 543,
+  "total_tokens": 1647
+}

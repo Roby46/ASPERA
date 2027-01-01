@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2473,
+  "task": "ad_explain_dimension",
+  "dataset": "1774764358",
+  "config_id": 4297376,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows distinct behavior compared to others. Starting from around 0.00, it slowly rises until point 494, reaching a peak, then rapidly declines back to around 0.00 by point 499, forming an upward convex shape. This upward convex pattern is unique to Dimension 0, while other dimensions (1-9) do not exhibit similar behavior. The other dimensions have relatively stable trends or different patterns. No significant correlation is observed between Dimension 0 and other dimensions in terms of amplitude or trend.",
+  "elapsed": 7.940770626068115,
+  "prompt_tokens": 976,
+  "completion_tokens": 118,
+  "total_tokens": 1094
+}

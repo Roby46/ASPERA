@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8849,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656174",
+  "config_id": 4306213,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I did not find any time series that exhibit a trend with a sudden increase followed by a slow decline.",
+  "elapsed": 3.0056464672088623,
+  "prompt_tokens": 1065,
+  "completion_tokens": 27,
+  "total_tokens": 1092
+}

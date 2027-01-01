@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 549,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343796",
+  "config_id": 4304570,
+  "dtype": "SHAD",
+  "series_length": 1039,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Dimension 0 shows a slow rise from point 0 to 449, reaching a peak, followed by a rapid decline between 449-450 back to around 240.55, forming a slow rise followed by rapid decline; an upward spike with amplitude 273.02 occurs between 578-580; a sudden increase with amplitude 206.28 happens between 795-797; and a shake with amplitude ~137.98 occurs between 946-1000. Dimension 1 has an upward spike with amplitude 608902.02 between 22-24, another with amplitude 520479.72 between 468-470, and a final spike with amplitude 1152931.11 between 751-753. Dimension 2 has an upward spike with amplitude 0.05 between 286-288. Dimension 3 has an upward spike with amplitude 1118411.98 between 286-288 and a slow rise followed by rapid decline between 526-573. Dimension 4 shows a shake with amplitude 0.00 between 795-807. Dimension 5 has an upward convex with amplitude 3.08 between 230-398, a shake with amplitude 1.17 between 578-593, and a slow rise followed by rapid decline between 795-797. Dimension 6 starts with an upward spike (amplitude 0.08) between 22-24, then a slow rise to a peak at 300, followed by a slow decline back to baseline by 348. Dimension 7 shows a sudden increase with amplitude 0.02 between 22-24. Dimension 8 has a sudden increase with amplitude 0.02 between 22-24. Dimension 9 has a sudden increase with amplitude 0.08 between 22-24.\n\nAll dimensions except 0 and 4 exhibit sudden changes at 22-24. Dimensions 1, 2, 3, 5, 6, 7, 8, 9 show synchronized sudden changes at this point, while Dimension 0 and 4 have no sudden changes here. Dimension 0 has three distinct local changes: a peak-trough decline, a spike, and a shake, while Dimension 4 shows a single shake. Dimension 5 has a large upward convex, a shake, and a rise-decline. Dimension 6 has a single upward spike followed by a slow decline. Dimension 7 and 8 have a single sudden increase. Dimension 9 has a single sudden increase. The amplitude ranges vary across dimensions: 0.02 (Dimensions 1, 7, 8), 0.05 (Dimension 2), 1118411.98 (Dimension 3), 3.08 (Dimension 5), 0.08 (Dimension 6), 0.08 (Dimension 9).",
+  "elapsed": 41.0661244392395,
+  "prompt_tokens": 998,
+  "completion_tokens": 703,
+  "total_tokens": 1701
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8375,
+  "task": "ad_explain_dimension",
+  "dataset": "1774132113",
+  "config_id": 4301659,
+  "dtype": "SHAD",
+  "series_length": 1019,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows a distinct behavior compared to the others. Starting from around 31932945.09, it experiences a decrease with an amplitude of about 4449279.38, reaching a low point at approximately 27826068.98. This is followed by a further rise to around 31932945.09. In contrast, the rest of the dimensions (1-9) exhibit no such decrease followed by an increase pattern. Dimension 0 also shows a downward spike with an amplitude of 21238467.65 between points 783 and 785, which is not observed in the other dimensions. The other dimensions show a wide downward spike with an amplitude of about 0.03 between points 124 and 188, but this is not followed by a further rise to the initial level as seen in Dimension 0. Additionally, Dimension 0 displays a decrease after a downward spike with an amplitude of 23053567.32 between points 761 and 763, which is not observed in the other dimensions. The other dimensions (1-9) do not show a decrease followed by a further rise to the initial level, and no other dimensions exhibit a decrease after a downward spike.",
+  "elapsed": 18.26801586151123,
+  "prompt_tokens": 1011,
+  "completion_tokens": 298,
+  "total_tokens": 1309
+}

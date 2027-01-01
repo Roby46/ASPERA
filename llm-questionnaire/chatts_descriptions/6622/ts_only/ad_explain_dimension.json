@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6622,
+  "task": "ad_explain_dimension",
+  "dataset": "1773429303",
+  "config_id": 4294072,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 5, and Dimension 6 exhibit similar behavior. They all show an overall steady trend with some local amplitude changes. Dimension 3, Dimension 4, Dimension 7, Dimension 8, and Dimension 9 display different characteristics. \n\nStarting from the beginning, Dimension 0 has a steady overall trend with a small local amplitude of about 0.02. It starts and ends around 0.63, with an overall amplitude of 0.00. Dimension 1 is steady overall, starting around 0.10 and ending around 0.10, with a small amplitude of about 0.03. Dimension 2 starts around 0.01, ends around 0.01, with an overall amplitude of 0.00. Dimension 5 starts around 0.05, ends around 0.28, with an overall amplitude of 0.23. Dimension 6 starts around 0.53, ends around 0.53, with an overall amplitude of 0.00.\n\nIn terms of local changes, Dimension 0 shows an upward spike between points 290 and 311. Dimension 1 has a downward spike between points 290 and 311. Dimension 2 shows a slow rise starting at point 290, reaching a peak at point 321, then a rapid decline between 321 and 323 back to around 0.01. Dimension 5 has a downward spike between points 290 and 311. Dimension 6 shows an upward spike between points 290 and 311.\n\nFor the other dimensions, Dimension 3 has an upward spike between points 290 and 311. Dimension 4 shows an upward spike between points 290 and 311. Dimension 7 has an upward spike between points 290 and 311. Dimension 8 has an upward spike between points 290 and 311. Dimension 9 shows an upward spike between points 290 and 311.\n\nAll dimensions show high frequency periodic fluctuations with very small amplitudes compared to the overall amplitude of the local changes. The local changes in all dimensions occur at the same time points, with the same amplitude. The signal is overall smooth with almost no noise. \n\nIn terms of local changes, all dimensions show an upward spike with an amplitude of about 0.07, occurring between points 290 and 311. The periodic fluctuations are high frequency, with very small amplitudes compared to the local changes. The signal is smooth with almost no noise, so the local changes are the main features. \n\nThe key similarity across all dimensions is the presence of an upward spike with the same amplitude (0.07) occurring at the same time points (290-311), while the periodic fluctuations are high frequency with small amplitudes. The key difference is that Dimensions 0, 1, 2, 5, and 6 have a steady overall trend, while Dimensions 3, 4, 7, 8, and 9 have an increasing overall trend.",
+  "elapsed": 41.14676332473755,
+  "prompt_tokens": 1051,
+  "completion_tokens": 698,
+  "total_tokens": 1749
+}

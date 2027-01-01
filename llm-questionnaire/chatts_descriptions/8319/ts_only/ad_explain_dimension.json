@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 8319,
+  "task": "ad_explain_dimension",
+  "dataset": "1774844969",
+  "config_id": 4307535,
+  "dtype": "SHAD",
+  "series_length": 1020,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 4, Dimension 7, Dimension 8, Dimension 9 show steady behavior with no significant changes. Dimension 2 and Dimension 3, Dimension 5, Dimension 6 show sin periodic fluctuation: \n\nFor Dimension 2: The amplitude of the periodic fluctuation is 1.8 between point 0 and point 1000. Each fluctuation period is approximately 25.6 points, thus the overall fluctuation is high frequency. \n\nFor Dimension 3: The amplitude of the periodic fluctuation is 155990.3 between point 0 and point 1000. Each fluctuation period is approximately 211.6 points, thus the overall fluctuation is low frequency.\n\nFor Dimension 5: The amplitude of the periodic fluctuation is 177903.2 between point 0 and point 1000. Each fluctuation period is approximately 210.3 points, thus the overall fluctuation is low frequency.\n\nIn terms of correlation and synchronization: All the dimensions with periodic fluctuations show high correlation with each other, as they share the same periodic pattern. \n\nIn terms of spikes and abrupt changes: Dimension 3 has 1 upward spike between point 0 and point 1000; Dimension 5 has 1 upward spike between point 0 and point 1000; Dimension 6 has 1 upward spike between point 0 and point 1000. These spikes are not synchronized with each other.\n\nIn terms of variance: The variance of the periodic fluctuation in Dimension 2 is large, while the variance of the periodic fluctuation in Dimension 3 and Dimension 5 is small. \n\nIn terms of regime changes: No regime changes are observed across the dimensions. \n\nIn terms of localized cross-dimensional behaviors: No such behaviors are observed.",
+  "elapsed": 24.039226531982422,
+  "prompt_tokens": 1007,
+  "completion_tokens": 400,
+  "total_tokens": 1407
+}

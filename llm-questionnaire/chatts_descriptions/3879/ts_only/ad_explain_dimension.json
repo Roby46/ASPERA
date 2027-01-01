@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3879,
+  "task": "ad_explain_dimension",
+  "dataset": "1774132105",
+  "config_id": 4301453,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series exhibit distinct patterns across dimensions. In Dimension 0, there are 3 consecutive upward spikes at 10-12, 15-17, and 25-27, with amplitudes 0.03-0.06; a downward spike at 159-161 (amplitude 0.10); and 2 continuous upward spikes at 638-640 (amplitude 0.04) and 913-917 (amplitude 0.09). In Dimension 1, there is a downward spike at 159-161 (amplitude 7.14). In Dimension 2, there are 2 continuous upward spikes at 468-470 (amplitude 4117787.35) and 715-720 (amplitude 15740772.01). In Dimension 3, there are 3 consecutive upward spikes at 13-15, 18-20, and 25-27 (amplitudes 0.03-0.06). In Dimension 4, there is an upward spike at 468-470 (amplitude 76736397.61) and a downward spike at 715-720 (amplitude 15740772.01). In Dimension 5, there is a downward spike at 159-161 (amplitude 0.07). In Dimension 7, there is a sudden increase at 563-569 (amplitude 0.04). In Dimension 8, there is an upward spike at 620-622 (amplitude 45382930.07). In Dimension 9, there is a downward spike at 159-161 (amplitude 5644115.97). Notably, the downward spikes at 159-161 are synchronized across Dimensions 1, 5, 8, and 9. The upward spikes at 468-470 are synchronized between Dimensions 2 and 4, and those at 715-720 are synchronized between Dimensions 2 and 4. Additionally, a sudden increase occurs in Dimension 7, and there are continuous upward spikes in Dimensions 0 and 3. The time series show a mix of synchronized and independent local changes, with some dimensions exhibiting high-frequency continuous spikes while others have isolated events.",
+  "elapsed": 34.16793346405029,
+  "prompt_tokens": 1065,
+  "completion_tokens": 577,
+  "total_tokens": 1642
+}

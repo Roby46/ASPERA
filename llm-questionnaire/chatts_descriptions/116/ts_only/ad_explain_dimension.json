@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 116,
+  "task": "ad_explain_dimension",
+  "dataset": "1773768006",
+  "config_id": 4295935,
+  "dtype": "SHAD",
+  "series_length": 1026,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 6, Dimension 7, Dimension 8, and Dimension 9 all show no periodic fluctuations; they are non-periodic. Dimension 4 and Dimension 5 exhibit no periodic fluctuations as well. All the given time series are non-periodic.",
+  "elapsed": 5.401459217071533,
+  "prompt_tokens": 1011,
+  "completion_tokens": 70,
+  "total_tokens": 1081
+}

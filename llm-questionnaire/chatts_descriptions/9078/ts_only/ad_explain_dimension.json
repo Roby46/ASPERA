@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9078,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167484",
+  "config_id": 4308497,
+  "dtype": "SHAD",
+  "series_length": 1031,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, 1, 8, and 9 show very different patterns from Dimension 2, 4, 5, 6, and 7. Specifically: \n\nFor Dimension 0: The signal starts around 0.75 and ends around 0.75, with an overall amplitude of 0.00. No local characteristics are found, showing no periodic fluctuation.\n\nFor Dimension 1: The signal starts around 0.00 and ends around 0.00, with an overall amplitude of 0.00. No local characteristics are found, showing no periodic fluctuation.\n\nFor Dimension 2: The signal starts around 0.01 and ends around 0.08, with an overall amplitude of 0.07. It shows an increasing trend from point 0 to 500, with some variation in slope, followed by a stable trend from point 500 to 1000. No periodic fluctuations are observed, and the noise standard deviation is around 0.00, making the curve smooth with almost no noise.\n\nFor Dimension 4: The signal starts around 7110531.31 and ends around 6413274.75, with an overall amplitude of -697256.56. It shows a decreasing trend with some variation in slope. No periodic fluctuations are observed, and the noise standard deviation is around 611526.36, indicating a large noisy curve.\n\nFor Dimension 5: The signal starts around 1.85 and ends around 1.90, with an overall amplitude of 0.05. It shows a decreasing trend from point 0 to 249, followed by an increasing trend from point 249 to 493, then a decreasing trend again from 493 to 744, and finally an increasing trend from 744 to 999. No periodic fluctuations are observed, and the noise standard deviation is around 0.07, indicating a large noisy curve.\n\nFor Dimension 6: The signal starts around 4718689.60 and ends around 4718689.60, with an overall amplitude of 0.00. It shows a decreasing trend from point 0 to 491, followed by an increasing trend from 491 to 999. No periodic fluctuations are observed, and the noise standard deviation is around 578751.63, indicating a large noisy curve. There is also an upward spike with an amplitude of 32334889.32 between point 419 and 421, and another with an amplitude of 2590637.30 between point 663 and 665.\n\nFor Dimension 7: The signal starts around 12.23 and ends around 12.23, with an overall amplitude of 0.00. It shows an increasing trend from point 0 to 999. No periodic fluctuations are observed, and the noise standard deviation is around 5.10, indicating a large noisy curve.\n\nThese dimensions exhibit distinct behaviors, with no clear correlation in their trends or fluctuations.",
+  "elapsed": 41.864635705947876,
+  "prompt_tokens": 1057,
+  "completion_tokens": 714,
+  "total_tokens": 1771
+}

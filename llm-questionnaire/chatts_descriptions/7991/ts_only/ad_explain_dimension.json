@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7991,
+  "task": "ad_explain_dimension",
+  "dataset": "1774844948",
+  "config_id": 4307111,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 2, Dimension 4, Dimension 6, Dimension 7, Dimension 8 show similar behaviors, while Dimension 3 and Dimension 5 exhibit distinct characteristics. \n\nStarting with the similar ones: Dimension 0 shows a decreasing trend from around 0.12 to 0.09, with no periodic fluctuations and minimal noise. Dimension 1 starts around 0.61 and ends at 0.61, with small amplitude fluctuations (0.00) and noise standard deviation around 0.02. Dimension 2 begins around 33707777.95 and ends at 32644157.52, with large noise (standard deviation ~3497123.09) and no periodicity. Dimension 4 starts at ~1001.66 and ends at ~1001.66, with a downward convex around points 747-775 and a large upward spike at 350-355. Dimension 6 decreases from ~0.11 to ~0.19, with a sudden increase at 753-760. Dimension 7 starts at ~582679.11 and ends at ~582679.11, with upward spikes at 131-133, 289-301, 396-398, 528-530, 710-712, and a sudden increase at 748-750. Dimension 8 starts at 0.00, ends at 0.00, with an upward spike at 401-403.\n\nDiverging ones: Dimension 3 is steady at 0.00 with no amplitude. Dimension 5 starts and ends at ~0.00, with upward spikes at 380-382, 450-452, 679-681, and 857-859, and an upward spike at 933-935.\n\nIn terms of correlation: most similar dimensions (0,1,2,4,6,7) are weakly correlated, as they have different trends and fluctuations. Diverging dimensions (3,5) are not correlated with others. Synchronized patterns: Dimension 0 and 6 both decrease then increase; Dimension 4 and 7 both have downward convex and upward spikes. Localized cross-behaviors: Dimension 8's upward spike at 401-403 coincides with Dimension 5's upward spike at 450-452.",
+  "elapsed": 35.23755478858948,
+  "prompt_tokens": 1053,
+  "completion_tokens": 598,
+  "total_tokens": 1651
+}

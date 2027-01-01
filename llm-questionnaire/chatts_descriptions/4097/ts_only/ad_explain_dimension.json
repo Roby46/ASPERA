@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4097,
+  "task": "ad_explain_dimension",
+  "dataset": "1773429369",
+  "config_id": 4294507,
+  "dtype": "SHAD",
+  "series_length": 1027,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The time series exhibit distinct patterns. Dimension 0 shows a steady trend with small-amplitude periodic fluctuations and noise, while Dimension 1 starts at 7.63, ends at 6.93, with overall amplitude -0.70 and low-frequency periodicity. Dimension 2 has a steady trend, small noise, and a sudden upward spike. Dimension 3 starts and ends around 90,500, with periodic spikes and a large upward spike. Dimension 4 is monotonically increasing with no periodicity and high noise. Dimension 5 starts at 0.00, ends at 418,599.19, with no periodicity and a single large upward spike. Dimension 6 starts at 0.00, ends at 2.37, with high-frequency periodicity and a continuous upward spike. Dimension 7 is steady with no amplitude. Dimension 8 starts and ends around 90,500, with periodic spikes and a large upward spike. Dimension 9 is steady with a single upward spike.\n\nAll dimensions except 7 and 9 show periodic fluctuations. Dimensions 3, 5, 6, 8 have higher amplitudes in their fluctuations. Dimension 6 shows a continuous upward spike. Dimension 9 has a single large spike. The time series are mostly independent, with no consistent lagged dependencies observed.",
+  "elapsed": 17.899787664413452,
+  "prompt_tokens": 1034,
+  "completion_tokens": 291,
+  "total_tokens": 1325
+}

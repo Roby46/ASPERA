@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6293,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343804",
+  "config_id": 4304773,
+  "dtype": "SHAD",
+  "series_length": 1036,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 1, Dimension 4, Dimension 5, Dimension 6, Dimension 7, and Dimension 8 exhibit a consistent pattern: they start with a small amplitude, then increase over time, followed by a period of stabilization. In contrast, Dimension 2 shows a different behavior: it starts with a small amplitude, increases, and then decreases. These time series are generally smooth with almost no noise. Dimension 3, however, stands out by starting with an upward trend, then experiencing a slow rise to a peak, followed by a rapid decline back to the initial value, and finally concluding with a slow rise to a new peak.\n\nIn terms of local characteristics, Dimension 0 and Dimension 1 both show a shake with an amplitude of about 0.39 occurring between points 482 and 514. Dimension 3 exhibits two distinct upward spikes, one with an amplitude of 691440.76 between points 549 and 551, and another with an amplitude of 4951781.83 between points 608 and 610. Dimension 6 shows an upward spike with an amplitude of 0.16 between points 597 and 599. Dimension 9 has several upward spikes with amplitudes ranging from 678538.79 to 2754460.87 at various points throughout the series.\n\nThe time series are mostly smooth, with only minor fluctuations observed in specific localized regions as described above.",
+  "elapsed": 20.472289562225342,
+  "prompt_tokens": 1010,
+  "completion_tokens": 335,
+  "total_tokens": 1345
+}

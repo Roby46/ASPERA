@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 4241,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087951",
+  "config_id": 4302133,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've observed the following: All time series show no periodic fluctuations, maintaining steady states with no amplitude changes. Dimensions 0, 3, and 6 are consistently steady at 0.00, 0.00, and 0.00 respectively, with no noise or variations. Dimensions 1, 2, 4, 5, 7, 8, and 9 exhibit no amplitude changes, remaining at 0.01, 89122.02, 1.91, 0.02, 328112.27, 3290559.23, 0.01, and 89122.02 respectively, with no noise or fluctuations. All time series show no local characteristics, no noise, and no abrupt changes. No correlations or dependencies are observed between any time series, and no regime changes are detected. Each time series behaves independently and consistently without any interactions or variations throughout.",
+  "elapsed": 13.88598084449768,
+  "prompt_tokens": 1044,
+  "completion_tokens": 220,
+  "total_tokens": 1264
+}

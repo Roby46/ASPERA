@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2328,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021334",
+  "config_id": 4298069,
+  "dtype": "SHAD",
+  "series_length": 1029,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I did not find any common observable behavior. All time series show no periodic fluctuations, no local characteristics, and overall smoothness with almost no noise.",
+  "elapsed": 3.5540835857391357,
+  "prompt_tokens": 1102,
+  "completion_tokens": 36,
+  "total_tokens": 1138
+}

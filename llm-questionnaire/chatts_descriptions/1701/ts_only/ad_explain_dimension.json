@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1701,
+  "task": "ad_explain_dimension",
+  "dataset": "1774132105",
+  "config_id": 4301569,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows distinct behavior compared to others. Starting from around 0.01, it increases to approximately 0.03, with an overall amplitude of 0.03. No periodic fluctuations are observed, and the curve is smooth with almost no noise (standard deviation around 0.00). In contrast, Dimensions 1, 2, 3, and 5 have more dynamic patterns: Dimension 1 shows a shake with an amplitude of about 0.07 between points 120 and 150; Dimension 2 has a downward spike with an amplitude of 35.19 between points 158 and 162; Dimension 3 has an upward spike with an amplitude of 1.98 between points 158 and 160; and Dimension 5 shows a shake with an amplitude of about 0.01 between points 289 and 313. These local features are not present in Dimension 0. Additionally, Dimension 0 maintains a consistent upward trend without the local spikes or shakes observed in other dimensions.",
+  "elapsed": 14.949039697647095,
+  "prompt_tokens": 1040,
+  "completion_tokens": 238,
+  "total_tokens": 1278
+}

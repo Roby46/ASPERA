@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2380,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656169",
+  "config_id": 4306168,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've identified the following patterns:\n\nFor Dimension 0: The signal starts around 793.19 and ends around 793.19, with an overall amplitude of -210.86. It shows a shake with an amplitude of about 174.85 between point 0 and point 1000.\n\nFor Dimension 2: The signal starts around 793.19 and ends around 793.19, with an overall amplitude of -210.86. It shows a shake with an amplitude of about 174.85 between point 0 and point 1000.\n\nFor Dimension 4: The signal starts around 0.04 and ends around 0.28, with an overall amplitude of 0.24. It shows an increasing trend with some variation in slope.\n\nFor Dimension 5: The signal starts around 0.70 and ends around 0.74, with an overall amplitude of 0.04. It shows a slow rise followed by a rapid decline.\n\nFor Dimension 6: The signal starts around 619402.20 and ends around 619402.20, with an overall amplitude of 0.00. It shows periodic fluctuations with an amplitude of up to 1169413.3 and a period of approximately 207.2 points.\n\nFor Dimension 7: The signal starts around 619402.20 and ends around 619402.20, with an overall amplitude of 0.00. It shows periodic fluctuations with an amplitude of up to 1169413.3 and a period of approximately 207.2 points.\n\nFor Dimension 8: The signal starts around 619402.20 and ends around 619402.20, with an overall amplitude of 0.00. It shows periodic fluctuations with an amplitude of up to 1169413.3 and a period of approximately 207.2 points.\n\nFor Dimension 9: The signal starts around 619402.20 and ends around 619402.20, with an overall amplitude of 0.00. It shows periodic fluctuations with an amplitude of up to 1169413.3 and a period of approximately 207.2 points.\n\nThe time series in Dimensions 0, 2, 6, 7, 8, and 9 all exhibit similar periodic fluctuation patterns with an amplitude of up to 1169413.3 and a period of approximately 207.2 points, indicating a high level of correlation in their periodic behavior. Dimension 4 shows a clear increasing trend, while Dimension 5 displays a slow rise followed by a rapid decline, making it distinct from the others in terms of trend. No lagged dependencies or synchronization patterns are observed between these time series.",
+  "elapsed": 39.08698534965515,
+  "prompt_tokens": 1067,
+  "completion_tokens": 665,
+  "total_tokens": 1732
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7707,
+  "task": "ad_explain_dimension",
+  "dataset": "1774936575",
+  "config_id": 4297805,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, there are two distinct types of patterns: those showing consistent periodic fluctuations and those that do not. The former includes Dimension 2, 4, 6, 7, 8, which all exhibit periodic fluctuations with consistent amplitude (ranging from 110.47 to 134.36) and period (ranging from 177.9 to 182.1 points). These dimensions also show similar trends: starting with a slow rise from around 17.75 to around 27.55, followed by a slow decline back to around 17.75, then rising to around 32.97, followed by a slow decline back to around 27.55, and finally rising to around 37.60, with some noise (standard deviation around 2.56 to 3.35) and local changes like upward spikes. The latter includes Dimension 0, 1, 3, 5, which do not show periodic fluctuations. These dimensions have smooth, non-fluctuating trends: Dimension 0 decreases from around 0.12 to 0.10, Dimension 1 increases from around 0.03 to 0.04, Dimension 3 starts and ends around 0.74 with an overall steady trend, and Dimension 5 decreases from around 0.04 to 0.03. All dimensions show no periodic fluctuations.",
+  "elapsed": 19.229986667633057,
+  "prompt_tokens": 1080,
+  "completion_tokens": 314,
+  "total_tokens": 1394
+}

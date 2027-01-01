@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 3552,
+  "task": "ad_explain_dimension",
+  "dataset": "1773429369",
+  "config_id": 4294385,
+  "dtype": "SHAD",
+  "series_length": 1027,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 2, Dimension 3, Dimension 4, Dimension 5 share similar behaviors, while Dimension 6, Dimension 7, Dimension 8, Dimension 9 are different. The similar time series (Dimension 0, Dimension 2, Dimension 3, Dimension 4, Dimension 5) start with an initial value around 191336742.84, 59323.50, 694552.86, 6359092.01, 59323.50 respectively, and end at around 153459871.17, 407006.02, 676520.92, 5661196.31, 407006.02, with an overall amplitude of -37876871.67, 417832.52, -27052.13, -697995.69, 417832.52; they show an overall steady trend with local phase changes including increase after upward spike and decrease after upward spike; they have low-frequency periodic fluctuations with amplitudes ranging from 111036.5 to 158968.7, and each period is approximately 331.3 points, leading to low frequency; they are characterized by large noise with standard deviations around 21257295.29 (Dimension 0), 209662.76 (Dimension 2), 340819.71 (Dimension 3), 347611.82 (Dimension 4), 209662.76 (Dimension 5); they exhibit distinct local changes: an upward spike (amplitude 277171927.09) between point 564 and 566, and an upward spike (amplitude 4418619.61) between point 712 and 714 in Dimension 0; an upward spike (amplitude 2737947.22) between point 712 and 714 in Dimension 2; continuous upward spikes (amplitudes 1094301.41 to 1413923.66) at points 298, 301, 303, 308, 311, 316, 320, 326, 330, 335, 339 in Dimension 3; an upward spike (amplitude 43012535.32) between point 564 and 566, and an upward spike (amplitude 4418619.61) between point 712 and 714 in Dimension 4; an increase after upward spike (amplitude 1427999.22) between point 564 and 566, and a decrease after upward spike (amplitude 1427999.22) between point 712 and 714 in Dimension 5. The different time series (Dimension 6, Dimension 7, Dimension 8, Dimension 9) start from around 0.01, 0.00, 0.00, 0.30 respectively, and end at around 0.01, 0.00, 0.00, 0.41 respectively, with an overall amplitude of 0.00, 0.00, 0.00, 0.11; they show an overall steady trend; they have no periodic fluctuations; they are characterized by large noise with standard deviations around 0.00 (Dimension 6), 0.00 (Dimension 7), 0.00 (Dimension 8), 0.05 (Dimension 9); they exhibit distinct local changes: in Dimension 6, an upward spike (amplitude 0.14) between point 17 and 19, and a slow rise followed by rapid decline (amplitude 0.06) between point 627 and 657; in Dimension 9, an upward spike (amplitude 6.60) between point 664 and 666, and an upward spike (amplitude 0.53) between point 745 and 747.",
+  "elapsed": 60.59544014930725,
+  "prompt_tokens": 1100,
+  "completion_tokens": 1039,
+  "total_tokens": 2139
+}

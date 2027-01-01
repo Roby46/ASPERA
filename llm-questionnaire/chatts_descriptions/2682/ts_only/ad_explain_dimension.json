@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2682,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343804",
+  "config_id": 4304875,
+  "dtype": "SHAD",
+  "series_length": 1036,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an initial value around 6860501.30 and ends at around 6199576.09. It shows an overall decreasing trend with periodic fluctuations (amplitude ~4578732.3, period ~350.5 points). Localized upward spikes include an 85% amplitude spike at ~500 points (from ~6479062.14 to ~13364925.33), and another ~188% amplitude spike at ~620 points (from ~6186517.33 to ~25961790.12). The noise standard deviation is ~907734.23, indicating large noisy fluctuations. The signal has low-frequency periodicity, and no lagged dependencies observed; all dimensions show similar periodic and spike patterns. The noise is high, making the curve very noisy. All dimensions have similar overall trends, periodicity, and spike positions, but each has its own local characteristics.",
+  "elapsed": 14.739716529846191,
+  "prompt_tokens": 1126,
+  "completion_tokens": 233,
+  "total_tokens": 1359
+}

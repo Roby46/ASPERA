@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 9156,
+  "task": "ad_explain_dimension",
+  "dataset": "1775167475",
+  "config_id": 4298706,
+  "dtype": "SHAD",
+  "series_length": 1031,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've found the following: \n\nFor Dimension 0: There is an upward spike with an amplitude of 1548024303.19 between point 106 and point 110, and an upward spike with an amplitude of 309971079.37 between point 405 and point 407, and an upward spike with an amplitude of 1543554201.59 between point 736 and point 738. These spikes are localized to specific positions and do not affect the overall trend of the time series.\n\nFor Dimension 1: The time series is increasing, starting from around 1683.64 and ending at around 236657.73, with an overall amplitude of 234974.09.\n\nFor Dimension 2: The time series starts from around 40.20 and ends at around 34.52, with an overall amplitude of -5.68. It shows a slow rise from around 40.20 to around 42.31, followed by a rapid decline to around 34.52, forming a wide upward spike.\n\nFor Dimension 3: The time series starts from around 0.06 and ends at around 0.23, with an overall amplitude of 0.17. It shows an increasing trend from the start, with local sudden increases observed.\n\nFor Dimension 4: There are 3 consecutive upward spikes at different positions, with amplitudes ranging from 1145169.23 to 2554151.03. The first spike occurs between point 198 and point 200, the second between point 254 and point 257, and the third between point 405 and point 407. Additionally, there is an upward spike with an amplitude of 4448364.26 between point 371 and point 373.\n\nFor Dimension 5: There are 3 consecutive upward spikes at different positions, with amplitudes ranging from 139278.54 to 326604.63. The first spike occurs between point 104 and point 106, the second between point 393 and point 398, and the third between point 627 and point 633.\n\nFor Dimension 6: There are 3 upward spikes at different positions, with amplitudes ranging from 810371.59 to 2142775.65. The first spike occurs between point 333 and point 335, the second between point 417 and point 419, and the third between point 717 and point 719.\n\nFor Dimension 7: There is an upward spike with an amplitude of 38865505.29 between point 371 and point 373, and an upward spike with an amplitude of 1532422.67 between point 717 and point 719.\n\nFor Dimension 8: The time series is steady, starting and ending at around 0.00, with an overall amplitude of 0.00.\n\nFor Dimension 9: There is a sudden increase with an amplitude of 0.07 between point 719 and point 725, where the value rises from around 0.16 to around 0.23.",
+  "elapsed": 47.222177505493164,
+  "prompt_tokens": 1120,
+  "completion_tokens": 796,
+  "total_tokens": 1916
+}

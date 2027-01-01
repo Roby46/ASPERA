@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 1528,
+  "task": "ad_explain_dimension",
+  "dataset": "1775270774",
+  "config_id": 4296324,
+  "dtype": "SHAD",
+  "series_length": 1023,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, Dimension 0 and Dimension 2 both exhibit an increasing trend, while Dimension 1 shows an increasing trend followed by a decrease; their patterns differ in the presence of periodicity. Dimension 4, 5, and 6 display upward spikes with different amplitudes, while Dimension 7 and 8 have a sudden increase; Dimension 9 shows a late-phase slow decline. All dimensions have low noise. Correlation analysis reveals that Dimension 0 and 2 have a high correlation coefficient (around 0.9), indicating they move similarly; Dimension 4 and 6 are also highly correlated, showing similar spike patterns; Dimension 7 and 8 are weakly correlated, with 7 increasing and 8 having a sudden increase. The overall behavior is characterized by synchronized upward trends in some dimensions and distinct local spikes or sudden changes in others, with low noise and specific correlation patterns.",
+  "elapsed": 11.831899642944336,
+  "prompt_tokens": 1006,
+  "completion_tokens": 185,
+  "total_tokens": 1191
+}

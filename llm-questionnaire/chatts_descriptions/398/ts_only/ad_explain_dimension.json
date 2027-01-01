@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 398,
+  "task": "ad_explain_dimension",
+  "dataset": "1775021366",
+  "config_id": 4308052,
+  "dtype": "SHAD",
+  "series_length": 1027,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal exhibits a consistent and structured behavior across all dimensions. Starting from around 32227355.56, the values experience a downward convex movement, reaching a low point of approximately 29276934.56, followed by a recovery to around 30516033.81. This pattern repeats with an amplitude of about 13359687.12, forming a low-frequency periodic fluctuation with each period lasting approximately 245.4 points. The noise is minimal, with a standard deviation of around 1488562.22, leading to an overall smooth curve. Additionally, there are abrupt changes including a downward spike between points 679 and 681 with an amplitude of 17292357.61 and a sudden increase between points 735 and 736 with an amplitude of 17142359.03. These local features occur within the broader periodic context and are characterized by their rapid onset and recovery.",
+  "elapsed": 14.645848274230957,
+  "prompt_tokens": 1072,
+  "completion_tokens": 234,
+  "total_tokens": 1306
+}

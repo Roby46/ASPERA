@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6921,
+  "task": "ad_explain_dimension",
+  "dataset": "1774026217",
+  "config_id": 4301297,
+  "dtype": "SHAD",
+  "series_length": 1030,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The signal starts with an initial value around 0.00, shows an overall increasing trend, and ends at around 125150.61, with an overall amplitude of 125150.61. It has low-frequency periodic fluctuations with an amplitude of 137336.6 between point 0 and 1000, a period of approximately 249.8 points. The curve is noisy with a standard deviation of around 11860.30, indicating a large noisy curve. There are specific local changes: an upward spike with an amplitude of 343752.04 between point 275 and 277, another with 279620.85 between point 449 and 451, and a final upward spike with 180791.80 between point 771 and 773. These spikes are sudden and localized, while the rest of the signal follows the periodic trend with noise. The signal is characterized by a combination of long-term growth, regular periodic cycles, and intermittent sharp spikes. \n\nFor each dimension:\n- Dimension 0: The signal starts around 0.00, ends around 125150.61, with low-frequency periodic fluctuations (amplitude 137336.6) and a large noisy curve (std ~11860.30). It has three upward spikes at specific points.\n- Dimension 1: Starts around 0.00, ends at 125150.61, same periodic and noise characteristics as Dimension 0, with the same three upward spikes.\n- Dimension 2: Same as Dimension 0 and 1.\n- Dimension 3: Same as others.\n- Dimension 4: Same as others.\n- Dimension 5: Same as others.\n- Dimension 6: Starts around 0.00, ends at 0.00, no periodic fluctuations, smooth curve (std ~0.00), with a single upward spike between points 285-287.\n- Dimension 7: Starts around 0.00, ends at 0.00, no periodic fluctuations, smooth curve (std ~0.00), with a single upward spike between points 285-287.\n- Dimension 8: Starts around 0.00, ends at 0.00, no periodic fluctuations, smooth curve (std ~0.00), with a single upward spike between points 285-287.\n- Dimension 9: Starts around 3237706.15, ends around 3237706.15, no periodic fluctuations, very large noise (std ~812726.08), with a downward spike between points 560-562.\n\nSimilarities: All dimensions (0-8) have the same overall behavior (start, end, trend, periodicity, noise, spikes). Dimension 9 is similar in trend and noise but has a different spike. Correlations: All dimensions except Dimension 9 have the same periodic and spike characteristics. Synchronized: Dimensions 0-8 have synchronized spikes at the same points. Localized: Dimension 9's spike is at different points.",
+  "elapsed": 42.092676639556885,
+  "prompt_tokens": 1119,
+  "completion_tokens": 720,
+  "total_tokens": 1839
+}

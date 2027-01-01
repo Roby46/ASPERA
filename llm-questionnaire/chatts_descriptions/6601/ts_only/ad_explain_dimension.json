@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6601,
+  "task": "ad_explain_dimension",
+  "dataset": "1774844948",
+  "config_id": 4307137,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I can identify the following patterns: Dimension 0 shows a slow rise from around 0.03 to 0.05 between point 0 and 115, followed by a slow decline between point 115 and 212 back to around 0.03; Dimension 2 shows an increase from around 0.18 to 0.21 between point 0 and 1000; Dimension 3 shows a slow decline starting from point 0, reaching a low point at point 336, followed by a rapid rise between point 336 and 337 back to around 0.80; Dimension 4 shows an upward spike with an amplitude of 2320040.15 between point 133 and 135; Dimension 5 shows an increase from around 0.04 to 0.26 between point 0 and 1000; Dimension 6 shows an upward spike with an amplitude of 3.00 between point 371 and 373, and another upward spike with an amplitude of 2.83 between point 459 and 461; Dimension 7 shows an increase from around 0.60 to 0.73 between point 0 and 1000; Dimension 8 shows an upward spike with an amplitude of 180.30 between point 393 and 395; Dimension 9 shows an upward spike with an amplitude of 284858.54 between point 710 and 712, and another upward spike with an amplitude of 399619.47 between point 960 and 962. The time series exhibit different types of spikes, with some dimensions showing upward spikes at specific points. The correlation between these spikes varies: for example, the spike in Dimension 0 is followed by a decline, while the spike in Dimension 4 is isolated. Dimension 6 and 8 show spikes with different amplitudes, and Dimension 9 has spikes at later points compared to the others. The overall trend of the time series is increasing, but with varying rates of change and local fluctuations.",
+  "elapsed": 29.127060651779175,
+  "prompt_tokens": 991,
+  "completion_tokens": 486,
+  "total_tokens": 1477
+}

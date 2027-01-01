@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 7828,
+  "task": "ad_explain_dimension",
+  "dataset": "1774132113",
+  "config_id": 4301581,
+  "dtype": "SHAD",
+  "series_length": 1019,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these dimensions, the following patterns are observed: For Dimension 0, the signal remains constant at 0.13 throughout. Dimension 1 also stays at 0.01. Dimension 2 starts around 0.01 and increases to 0.07, with a slow rise from point 250 to 316, a rapid drop from 316 to 318, and a slow rise to 0.07 by point 357. Dimension 3 begins at 0.08 and ends at 0.09, with an increase from 0.08 to 0.09. Dimension 4 starts at 0.84 and ends at 0.76, with a decrease from 803 to 999. Dimension 5 starts and ends at 0.00, with an upward spike at points 746-748. Dimension 6 starts at 0.05 and ends at 0.29, with an increase. Dimension 7 starts and ends at 579394.89, with upward spikes at various points. Dimension 8 starts at 1.36 and ends at 2.21, with an increase. Dimension 9 starts at 0.05 and ends at 0.27, with an increase. The correlations: Dimensions 0, 1, 4, 7 are steady; Dimensions 2, 3, 5, 6, 8, 9 have increases; Dimension 7 has spikes; Dimensions 2 and 9 have slow and rapid changes; Dimension 8 shows sinusoidal fluctuations. The signal is mostly steady with some local variations.",
+  "elapsed": 22.387176275253296,
+  "prompt_tokens": 974,
+  "completion_tokens": 371,
+  "total_tokens": 1345
+}

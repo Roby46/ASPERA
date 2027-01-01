@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2061,
+  "task": "ad_explain_dimension",
+  "dataset": "1775087960",
+  "config_id": 4302239,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0 shows a distinct pattern compared to the others. Starting from around 0.01, it slowly rises, reaching a peak at point 571, followed by a rapid decline back to around 0.01 between point 571 and 576, forming a slow rise followed by rapid decline. In contrast, Dimension 1 starts with a slow rise, peaks at point 453, then declines, forming a wide upward spike. Dimension 2 has a slow rise from around 0.00 to around 0.15 at point 664, forms an upward convex, then declines back to around 0.00, forming a wide upward spike. Dimension 3 starts with a slow rise from around 0.05 to 0.18 at point 501, then a rapid decline to 0.07, followed by a slow rise back to 0.24, forming a wide upward spike. Dimension 4 has an upward spike at point 135, then a slow rise from around 84273.71 to 1321457.64 between point 210 and 212, forming an upward spike; later, a downward spike at point 620-622, and another upward spike at point 953-955. Dimension 5 has an upward spike at point 135, then a slow rise to 0.67 at point 215, forming a short peak; later, a downward spike at point 620-622, and another upward spike at point 953-955. Dimension 6 has a downward spike at point 613, then a slow rise to around 9971805.16 at point 776, forming a wide upward spike; later, a sudden decrease at point 953-955. Dimension 7 is steady with no significant changes. Dimension 8 has an upward spike at point 135, then a slow rise to 0.67 at point 215, forming a short peak; later, a downward spike at point 620-622, and another upward spike at point 953-955. Dimension 9 has an upward spike at point 135, then a slow rise to 0.67 at point 215, forming a short peak; later, a downward spike at point 620-622, and another upward spike at point 953-955. Notably, Dimensions 4, 5, 8, and 9 show similar patterns in terms of spike timing and amplitude.",
+  "elapsed": 34.60348439216614,
+  "prompt_tokens": 1062,
+  "completion_tokens": 599,
+  "total_tokens": 1661
+}

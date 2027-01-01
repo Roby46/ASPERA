@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6011,
+  "task": "ad_explain_dimension",
+  "dataset": "1774132105",
+  "config_id": 4301481,
+  "dtype": "SHAD",
+  "series_length": 1022,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, I've identified the following patterns: \n\nFor Dimension 0: The signal starts around 0.50 and ends around 0.84, with an overall amplitude of 0.35. It shows a slow rise from around 0.50 to around 0.84 over the first 500 points, followed by a rapid decline between points 500 and 502 back to around 0.53, then a slow rise again to around 0.84 by point 1000. It also has a shake with an amplitude of about 0.34 between points 133 and 153. \n\nFor Dimension 1: The signal starts around 0.49 and ends around 0.88, with an overall amplitude of 0.39. It shows an upward spike with an amplitude of 220.74 between points 157 and 159. \n\nFor Dimension 2: The signal starts around 0.01 and ends around 0.04, with an overall amplitude of 0.03. It shows an increasing trend from around 0.01 to 0.04. \n\nFor Dimension 3: The signal starts around 77829.20 and ends around 189781.21, with an overall amplitude of 111952.01. It shows an upward spike with an amplitude of 2942703.99 between points 223 and 225. \n\nFor Dimension 4: The signal starts around 20481.47 and ends around 189781.21, with an overall amplitude of 111952.01. It shows an upward spike with an amplitude of 5202008.94 between points 223 and 225. \n\nFor Dimension 5: The signal starts around 622762.57 and ends around 518723.40, with an overall amplitude of -104039.17. It shows an upward spike with an amplitude of 7450427.16 between points 539 and 541. \n\nFor Dimension 6: The signal starts around 0.00 and ends around 0.00, with an overall amplitude of 0.00. It shows a continuous upward spike with an amplitude of 0.02 between points 223 and 225. \n\nFor Dimension 7: The signal starts around 0.00 and ends around 0.00, with an overall amplitude of 0.00. It shows a continuous upward spike with an amplitude of 0.00 between points 223 and 225. \n\nFor Dimension 8: The signal starts around 0.05 and ends around 0.28, with an overall amplitude of 0.23. It shows an increasing trend from around 0.05 to 0.28. \n\nFor Dimension 9: The signal starts around 0.50 and ends around 0.84, with an overall amplitude of 0.35. It shows a slow rise from around 0.50 to around 0.84 over the first 500 points, followed by a rapid decline between points 500 and 502 back to around 0.53, then a slow rise again to around 0.84 by point 1000. It also has a shake with an amplitude of about 0.34 between points 133 and 153. \n\nThese time series share some similarities in their overall amplitude and trend, but they also have distinct characteristics, such as the presence of upward spikes and shakes.",
+  "elapsed": 49.54381728172302,
+  "prompt_tokens": 1024,
+  "completion_tokens": 853,
+  "total_tokens": 1877
+}

@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 6224,
+  "task": "ad_explain_dimension",
+  "dataset": "1774656577",
+  "config_id": 4297077,
+  "dtype": "SHAD",
+  "series_length": 1024,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "The analysis of the 10 time series reveals distinct patterns and correlations across dimensions. Starting with the observed trends, Dimension 0 shows an increasing trend from around 1.19 to 1.23 with a notable amplitude of 0.03, while Dimension 1 exhibits a consistent increasing trend from approximately 17168.90 to 255439.34 with an amplitude of 238270.44. Dimension 2 starts at around 7.11 and ends at 6.83, with a downward spike of amplitude 1.65 between points 620-622, and a slow rise followed by rapid decline between points 553-609. Dimension 3 starts at around 1096.91 and ends at 1042.44, with an upward spike of amplitude 1823.71 between points 402-404, and a downward spike of amplitude 0.59 between points 655-657. Dimension 4 has an overall amplitude of 0.13, starting at 0.79 and ending at 0.77, with an upward spike of 0.07 between points 154-156, and a downward spike of 0.06 between points 413-415. Dimension 5 has an overall amplitude of 220.86, starting at 0.00 and ending at 0.00, with an upward spike of 220.86 between points 418-420. Dimension 6 starts at around 1.19 and ends at 1.23, with an amplitude of 0.03, showing a wide upward spike of amplitude 0.51 between points 412-457, and a downward spike of amplitude 0.06 between points 655-657. Dimension 7 has an overall amplitude of 0.00, starting and ending at 0.00, with an upward spike of 0.16 between points 412-414. Dimension 8 has an overall amplitude of 302575.67, starting at 0.00 and ending at 37683.31, with an upward spike of 220.86 between points 418-420, and a slow rise followed by rapid decline between points 450-526. Dimension 9 has an overall amplitude of 216175.61, starting at 706286.93 and ending at 675840.00, with an upward spike of 220.86 between points 418-420, and a slow rise followed by rapid decline between points 450-526. In terms of similarities and divergences, Dimensions 0 and 6 share a similar trend pattern, both showing a slow rise followed by a rapid decline. Dimensions 4 and 5 exhibit similar local characteristics, with both showing upward spikes of similar amplitude. Dimensions 3 and 6 have a wide upward spike, while Dimensions 7 and 8 have a narrow upward spike. The time series also show some correlation in terms of volatility, with Dimensions 3, 4, 6, 7, 8, and 9 having higher variance compared to Dimensions 0, 1, and 2. Additionally, there is a regime change in the correlation structure, with some dimensions showing positive correlation during certain periods and negative correlation during others.",
+  "elapsed": 46.786264419555664,
+  "prompt_tokens": 1036,
+  "completion_tokens": 802,
+  "total_tokens": 1838
+}

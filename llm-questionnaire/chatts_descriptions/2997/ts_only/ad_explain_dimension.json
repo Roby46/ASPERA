@@ -1,0 +1,15 @@
+{
+  "questionnaire_id": 2997,
+  "task": "ad_explain_dimension",
+  "dataset": "1773343804",
+  "config_id": 4304840,
+  "dtype": "SHAD",
+  "series_length": 1036,
+  "representation": "ts_only",
+  "title": "PRIMARY REPRESENTATION (textual description of the raw time series; long series are described segment by segment in chronological order; for multivariate series dimensions are referred to by index)",
+  "description": "Among these time series, Dimension 0, Dimension 2, Dimension 3, Dimension 5, Dimension 6, Dimension 7, Dimension 8 show similar behavior, while Dimension 4 is different. The similar time series start with an increasing trend, then experience a decrease, followed by a final increase; Dimension 4 remains steady. For the similar time series: In Dimension 0, the value starts around 961.48, falls to around 832.74, then rises back to around 1030.53, forming a wide downward spike. In Dimension 2, the value starts at around 0.05 and ends at around 0.29, with a sudden decrease between around 447 and 452. In Dimension 3, the value starts at around 0.01 and ends at around 0.01, with a slow rise starting around point 569, peak at 609, then rapid decline to around 0.01 by 613, forming a slow rise followed by rapid decline. In Dimension 5, the value starts at around 472.62, falls to around 147.81, then rises back to around 472.62, forming a wide downward spike. In Dimension 6, the value starts at around 0.00, falls to around 147.81, then rises back to around 0.00, forming a wide downward spike. In Dimension 7, the value starts at around 0.00, falls to around 147.81, then rises back to around 0.00, forming a wide downward spike. In Dimension 8, the value starts at around 0.00, falls to around 147.81, then rises back to around 0.00, forming a wide downward spike. The different time series: Dimension 4 shows no significant change, remaining steady with an amplitude of 0.00 throughout.",
+  "elapsed": 26.37567377090454,
+  "prompt_tokens": 1072,
+  "completion_tokens": 441,
+  "total_tokens": 1513
+}
