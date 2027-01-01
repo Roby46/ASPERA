@@ -275,10 +275,89 @@ The repository is organized as follows:
 
 Please note that, in order to run the llm, a keys.env file with the API keys is required. 
 
-## Experiments
+## LLM Experiments
 
-### LLM Experiments
+The experiment script runs the LLM-based evaluation on the selected questionnaires. It queries the selected model using the specified time-series representation and evaluates its responses across the four tasks.
 
+### Configuration
 
-### SOTA Experiments
+The following parameters can be modified at the beginning of the script:
 
+| Parameter | Description | Available values |
+|---|---|---|
+| `INPUT_FILE` | JSON file containing the questionnaires. | Path to JSON file |
+| `CONFIG_FILE` | JSON file containing the experiment configurations. | Path to JSON file |
+| `MODEL` | LLM used for the experiments. | `mistral`, `claude`, `gemini`, `grok`, `llama`, `mistral_thinking`, `claude_thinking`, `mistral4` |
+| `TS_REPRESENTATION` | Primary representation of the time series. | `image`, `llm_text`, `chatts_text` |
+| `EXTRA` | Additional modality provided to the model. | `ts_only`, `features`, `spectral_image`, `pamap_image` |
+| `SEED` | Random seed for reproducibility. | Integer |
+
+**TS_REPRESENTATION:**
+- `image`: the time series is provided as a plot.
+- `llm_text`: the time series is described in natural language by an LLM.
+- `chatts_text`: a pre-generated ChatTS description is used.
+
+**EXTRA:**
+- `ts_only`: no additional information.
+- `features`: statistical and time-series features.
+- `spectral_image`: spectral representation.
+- `pamap_image`: matrix profile representation.
+
+### Outputs
+
+All outputs are saved in the `outputs/` directory, located next to the experiment script.
+
+The directory structure is:
+
+```text
+outputs/
+├── results/
+│   └── results_<MODEL>_<TS_REPRESENTATION>_<EXTRA>.csv
+├── description_costs/
+│   └── description_costs_<MODEL>_<TS_REPRESENTATION>_<EXTRA>.csv
+└── rendered/
+    └── <MODEL>_<TS_REPRESENTATION>_<EXTRA>/
+        └── <questionnaire_id>/
+            ├── <task>_raw.png
+            ├── <task>_<extra>.png
+            ├── <task>_raw_response.txt
+            └── <task>_thinking.txt
+```
+
+## Anomaly Detector Experiments
+
+The experiment script runs anomaly detection models on the selected questionnaires. For each questionnaire, it applies the selected detector to the corresponding time series, derives predictions for the four evaluation tasks, and evaluates the results against the ground truth.
+
+### Configuration
+
+The following parameters can be modified at the beginning of the script:
+
+| Parameter | Description | Available values |
+|---|---|---|
+| `MODEL_POOL` | List of anomaly detection models to evaluate. | List of supported model names |
+| `TRAIN_RATIO` | Fraction of the time series used for training by semi-supervised models. | Float between 0 and 1 |
+| `INPUT_FILE` | JSON file containing the questionnaires. | Path to JSON file |
+| `CONFIG_FILE` | JSON file containing the experiment configurations. | Path to JSON file |
+
+**MODEL_POOL:**
+
+The `MODEL_POOL` parameter specifies which anomaly detectors are evaluated. Multiple models can be included in the list to run experiments with different detectors.
+
+Models listed in `SEMISUPERVISE_MODELS` are treated as semi-supervised: they are trained on the first `TRAIN_RATIO` fraction of the time series and then used to score the entire series. All other models are treated as unsupervised.
+
+The `MODEL_NAME_ALIASES` dictionary handles differences between the model names used in the experiments and those expected by the underlying library.
+
+### Outputs
+
+All outputs are saved in the `outputs/` directory, located next to the experiment script.
+
+The directory structure is:
+
+```text
+outputs/
+├── results/
+│   └── results_sota_<MODEL>.csv
+└── anomaly_scores/
+    └── <MODEL>/
+        ├── <questionnaire_id>_<task>.npy
+        └── ...
