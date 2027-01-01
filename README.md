@@ -20,12 +20,11 @@ Our findings show that:
 ## Table of Contents
 
 - [ASTRA: A Unified Protocol](#astra-a-unified-protocol)
+- [Evaluation Metrics]
 - [ASPERA: A TSAD Benchmark](#aspera-a-tsad-benchmark)
 - [Experimental Setup](#experimental-setup)
 - [Results and Findings](#results-and-findings)
 - [Reasoning and Newer Models](#reasoning-and-newer-models)
-- [Limitations](#limitations)
-- [Research Directions](#research-directions)
 - [Repository Structure](#repository-structure)
 - [Experiments](#experiments)
   - [LLM Experiments](#llm-experiments)
@@ -50,6 +49,91 @@ Where are the anomalies located in time?
 ### Cardinality Intra (Q4)
 
 Which dimensions or sensors are affected by a given anomaly?
+
+## Evaluation Metrics
+
+Each query is evaluated through a raw score $`s`$, measuring the agreement between the prediction and the ground truth. Since the four queries have different chance levels, each raw score is corrected with respect to its random baseline $`\mathbb{E}[s \mid \mathrm{random}]`$, i.e., the expected score of a random predictor, to obtain an adjusted score $`\tilde{s}`$:
+
+```math
+\tilde{s} = \frac{s - \mathbb{E}[s \mid \mathrm{random}]}{1 - \mathbb{E}[s \mid \mathrm{random}]}
+```
+
+The adjusted score is 1 for a perfect answer, 0 for an answer matching the expected random performance, and negative for an answer worse than random.
+
+Throughout this section, $`Y \in \{0,1\}^n`$ denotes the ground-truth label sequence of a series of length $`n`$.
+
+### Q1: Presence
+
+Let $`d = \mathbf{1}\left[\sum_{i=0}^{n-1} Y_i > 0\right]`$ be the ground-truth label and $`\hat{d} \in \{0,1\}`$ the prediction. The raw score is the binary accuracy:
+
+```math
+s_{\mathrm{presence}} = \mathbf{1}[\hat{d} = d]
+```
+
+**Random baseline.** A random predictor selects either class with equal probability, hence:
+
+```math
+\mathbb{E}[s_{\mathrm{presence}} \mid \mathrm{random}] = \frac{1}{2}
+```
+
+The adjusted score therefore reduces to $`\tilde{s}_{\mathrm{presence}} = 2\,s_{\mathrm{presence}} - 1`$.
+
+### Q2: Cardinality Inter
+
+Let $`c_{\mathrm{inter}}`$ be the ground-truth number of distinct anomalous segments, $`\hat{c}_{\mathrm{inter}}`$ the predicted one, and $`c_{\max} = 5`$ the maximum number of anomalies per series. The raw score is based on the normalized absolute error:
+
+```math
+s_{\mathrm{inter}} = 1 - \frac{|c_{\mathrm{inter}} - \hat{c}_{\mathrm{inter}}|}{c_{\max} - 1}
+```
+
+**Random baseline.** A random predictor uniformly samples an integer in $`\{1, \dots, c_{\max}\}`$, hence:
+
+```math
+\mathbb{E}[s_{\mathrm{inter}} \mid \mathrm{random}] = \frac{1}{c_{\max}} \sum_{r=1}^{c_{\max}} \left(1 - \frac{|c_{\mathrm{inter}} - r|}{c_{\max} - 1}\right)
+```
+
+### Q3: Localization
+
+Let $`\hat{i}`$ be the predicted index, $`a`$ and $`b`$ the first and last anomalous indices, and $`l = b - a + 1`$ the anomaly length. The distance of the prediction from the anomalous interval is:
+
+```math
+\delta = \max(a - \hat{i},\; 0,\; \hat{i} - b)
+```
+
+Rather than a strict binary evaluation, we assign partial credit to predictions close to the anomaly, using two tolerance parameters $`\alpha = 0.3`$ and $`\beta = 0.7`$, and $`\sigma = (\beta - \alpha)\,l/2 = 0.2\,l`$:
+
+```math
+s_{\mathrm{loc}} =
+\begin{cases}
+1 & \delta \leq \alpha l \\
+\exp\left(-\dfrac{(\delta - \alpha l)^2}{2\sigma^2}\right) & \alpha l < \delta \leq \beta l \\
+0 & \delta > \beta l
+\end{cases}
+```
+
+Predictions within $`0.3\,l`$ of the anomalous interval receive full credit, the score then decays and drops to zero beyond $`0.7\,l`$.
+
+**Random baseline.** A random predictor samples an index uniformly from the series. The expected score is approximated by integrating the scoring function over all positions. The full-credit region has width $`l + 2\alpha l = 1.6\,l`$, while the two Gaussian tails contribute approximately $`0.48\,l`$:
+
+```math
+\mathbb{E}[s_{\mathrm{loc}} \mid \mathrm{random}] \approx \frac{1.6\,l + 2\sigma\sqrt{2\pi}\left[\Phi(2) - \frac{1}{2}\right]}{n} \approx \frac{2.08\,l}{n}
+```
+
+where $`\Phi`$ is the cumulative distribution function of the standard normal distribution. 
+
+### Q4: Cardinality Intra
+
+Let $`\mathcal{D}`$ be the ground-truth set of anomalous dimensions, $`\hat{\mathcal{D}}`$ the predicted one, $`m = 10`$ the number of dimensions, and $`q = |\mathcal{D}|`$. The raw score is the Jaccard similarity:
+
+```math
+s_{\mathrm{intra}} = \frac{|\mathcal{D} \cap \hat{\mathcal{D}}|}{|\mathcal{D} \cup \hat{\mathcal{D}}|}
+```
+
+**Random baseline.** A random predictor independently selects each dimension with probability 0.5. Let $`x`$ be the number of correctly selected anomalous dimensions and $`y`$ the number of wrongly selected normal dimensions. Then:
+
+```math
+\mathbb{E}[s_{\mathrm{intra}} \mid \mathrm{random}] = \sum_{x=0}^{q} \sum_{y=0}^{m-q} \frac{x}{q+y} \binom{q}{x} \binom{m-q}{y} \left(\frac{1}{2}\right)^{m}
+```
 
 ## ASPERA: A TSAD Benchmark
 
@@ -171,41 +255,6 @@ Experiments with newer models show substantial improvements, particularly for Lo
 - Some newer Gemini configurations outperform the best traditional detector.
 - These preliminary results suggest that LLMs are rapidly closing the performance gap with specialized methods.
 
-## Limitations
-
-### Evaluation Scale
-
-The main experiments use ASPERA-500 rather than the full ASPERA-10K benchmark, primarily due to the monetary cost of proprietary LLM APIs.
-
-### Direct Inference Only
-
-The study focuses on single-call inference and does not evaluate more complex agentic solutions.
-
-### LLM Coverage
-
-The main evaluation considers four LLMs. A broader evaluation involving additional models and providers remains a future opportunity.
-
-## Research Directions
-
-### Rethinking Hybrid and Agentic Solutions
-
-Combining LLMs and traditional detectors rather than treating them as competing approaches.
-
-### Efficient LLM Usage
-
-Reducing inference costs through smaller models and more compact input representations.
-
-### TSAD on High-Dimensional Series
-
-Developing better explainability techniques and multidimensional representations to identify anomalous dimensions.
-
-### Time Series Representations for LLMs
-
-Designing representations specifically tailored to TSAD and incorporating additional context.
-
-### Dynamic Threshold Selection
-
-Developing methods that automatically adapt anomaly thresholds to individual time series.
 
 ## Repository Structure
 
