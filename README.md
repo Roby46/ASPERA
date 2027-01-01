@@ -19,8 +19,9 @@ Our findings show that:
 
 ## Table of Contents
 
+## Table of Contents
 - [ASTRA: A Unified Protocol](#astra-a-unified-protocol)
-- [Evaluation Metrics]
+- [Evaluation Metrics](#evaluation-metrics)
 - [ASPERA: A TSAD Benchmark](#aspera-a-tsad-benchmark)
 - [Experimental Setup](#experimental-setup)
 - [Results and Findings](#results-and-findings)
@@ -29,7 +30,7 @@ Our findings show that:
 - [Experiments](#experiments)
   - [LLM Experiments](#llm-experiments)
   - [SOTA Experiments](#sota-experiments)
-
+  
 ## ASTRA: A Unified Protocol
 
 ASTRA (Assessment Suite for Time-series Reasoning and Anomaly Detection) formalizes TSAD as four distinct queries:
