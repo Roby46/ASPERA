@@ -102,7 +102,7 @@ def solve_dimension(model_name, qid, item, cfg, df, window_df):
     selected_dims = cfg["labels"]["sampled_dimensions"]
     k = len({d for d in selected_dims if f"label_{d}" in df.columns and df[f"label_{d}"].sum() > 0})
 
-    X_full = df[selected_dims].ffill().bfill().values.astype(float)
+    X_full = window_df[selected_dims].ffill().bfill().values.astype(float)
     scores = run_AD(model_name, X_full)
     save_scores(model_name, qid, task, scores)
     target_t = int(np.argmax(np.asarray(scores).reshape(-1)))
@@ -120,7 +120,7 @@ def solve_dimension(model_name, qid, item, cfg, df, window_df):
     dimension_scores = aggregate_lime_weights(np.asarray([weights]))
     plot_dimension_check(model_name, qid, dataset_name, X_full, selected_dims, dimension_scores, target_t)
 
-    response = str(np.argsort(dimension_scores)[::-1][:k].tolist())
+    response = np.argsort(dimension_scores)[::-1][:k].tolist()
     return response, check_result(eval_q4_dimension(window_df, cfg, response), response)
 
 # =====================================================

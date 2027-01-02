@@ -1,27 +1,18 @@
-
 import numpy as np
 from dtw import dtw
 from sklearn.metrics import accuracy_score
 
+# Every eval function takes an already parsed prediction, so LLMs and detectors share the same scoring
+# adjusted_score is the raw score corrected for random guessing, where 0 means random and 1 means perfect
 
 def eval_q1_presence(df, pred):
+    if pred is None: return None
 
-    if pred is None:
-        return None
-
-    y = df["Label"].values
-    gt = int(np.sum(y) > 0)
-
+    gt = int(np.sum(df["Label"].values) > 0)
     raw_score = accuracy_score([gt], [pred])
+    adjusted_score = 2 * raw_score - 1  # random guessing has accuracy 0.5
 
-    # random guessing has accuracy 0.5
-    adjusted_score = 2 * raw_score - 1
-
-    return {
-        "raw_score": raw_score,
-        "adjusted_score": adjusted_score,
-        "parsed": "YES" if pred == 1 else "NO",   
-    }
+    return {"raw_score": raw_score, "adjusted_score": adjusted_score, "parsed": "YES" if pred == 1 else "NO"}
 
 
 def count_segments(binary_array):
@@ -39,80 +30,42 @@ def count_segments(binary_array):
 
 
 def eval_q2_cardinality(df, pred):
-    if pred is None:
-        return None
+    if pred is None: return None
 
     try:
         pred = int(pred)
     except (ValueError, TypeError):
-        raise ValueError(
-            f"Invalid cardinality prediction: {pred!r} "
-            f"(type: {type(pred).__name__})"
-        )
+        raise ValueError(f"Invalid cardinality prediction: {pred!r} (type: {type(pred).__name__})")
 
     # valid answers are between 1 and 5
-    if pred < 1:
-        pred = 1
-    elif pred > 5:
-        pred = 5
+    if pred < 1: pred = 1
+    elif pred > 5: pred = 5
 
-    y = df["Label"].values
-    gt = count_segments(y)
-
+    gt = count_segments(df["Label"].values)
     raw_score = 1 - abs(gt - pred) / 4
+    random_baseline = np.mean([1 - abs(gt - r) / 4 for r in range(1, 6)])  # expected score of a uniform random guess
+    adjusted_score = np.clip((raw_score - random_baseline) / (1 - random_baseline), -1, 1)
 
-    # expected score of a uniform random guess
-    random_baseline = np.mean([
-        1 - abs(gt - r) / 4
-        for r in range(1, 6)
-    ])
-
-    adjusted_score = (
-        raw_score - random_baseline
-    ) / (
-        1 - random_baseline
-    )
-
-    adjusted_score = np.clip(adjusted_score, -1, 1)
-
-    return {
-        "raw_score": raw_score,
-        "adjusted_score": adjusted_score,
-        "parsed": pred
-    }
+    return {"raw_score": raw_score, "adjusted_score": adjusted_score, "parsed": pred}
 
 
 def eval_q3_localization(df, pred):
-
-    if pred is None:
-        return None
+    if pred is None: return None
 
     try:
         pred = int(pred)
     except (ValueError, TypeError):
-        raise ValueError(
-            f"Invalid cardinality prediction: {pred!r} "
-            f"(type: {type(pred).__name__})"
-        )
-
-    T = len(df)
+        raise ValueError(f"Invalid prediction: {pred!r} (type: {type(pred).__name__})")
 
     # keep the predicted index inside the window
-    if pred < 0:
-        pred = 0
-    elif pred > T - 1:
-        pred = T - 1
+    T = len(df)
+    if pred < 0: pred = 0
+    elif pred > T - 1: pred = T - 1
 
-    y = df["Label"].values.astype(int)
+    anomaly_idx = np.where(df["Label"].values.astype(int) == 1)[0]
+    if len(anomaly_idx) == 0: return None
 
-    anomaly_idx = np.where(y == 1)[0]
-
-    if len(anomaly_idx) == 0:
-        return None
-
-    start = anomaly_idx[0]
-    end = anomaly_idx[-1]
-
+    start, end = anomaly_idx[0], anomaly_idx[-1]
     l = end - start + 1
 
     # tolerance thresholds, relative to the anomaly length
@@ -121,73 +74,39 @@ def eval_q3_localization(df, pred):
     sigma = (beta - alpha) * l / 2.0
 
     # distance from anomaly interval
-    if pred < start:
-        d = start - pred
-    elif pred > end:
-        d = pred - end
-    else:
-        d = 0
+    if pred < start: d = start - pred
+    elif pred > end: d = pred - end
+    else: d = 0
 
-    # raw score (Gaussian kernel)
-    if d <= alpha * l:
+    # full score close to the anomaly, Gaussian decay further away, then zero
+    if d <= alpha * l: raw_score = 1.0
+    elif d <= beta * l: raw_score = np.exp(-((d - alpha * l) ** 2) / (2 * sigma ** 2))
+    else: raw_score = 0.0
 
-        raw_score = 1.0
-
-    elif d <= beta * l:
-
-        raw_score = np.exp(
-            -((d - alpha * l) ** 2) /
-            (2 * sigma ** 2)
-        )
-
-    else:
-
-        raw_score = 0.0
-
-    # anomaly ratio in the window
-    rho = l / T
-
+    rho = l / T  # anomaly ratio in the window
     random_baseline = 2.08 * rho
+    adjusted_score = np.clip((raw_score - random_baseline) / (1 - random_baseline), -1, 1)
 
-    adjusted_score = (
-        raw_score - random_baseline
-    ) / (
-        1 - random_baseline
-    )
-
-    adjusted_score = np.clip(adjusted_score, -1, 1)
-
-    return {
-        "raw_score": raw_score,
-        "adjusted_score": adjusted_score,
-        "parsed": pred
-    }
+    return {"raw_score": raw_score, "adjusted_score": adjusted_score, "parsed": pred}
 
 
 def dtw_dist(a, b):
     a = np.array(a).reshape(-1, 1)
     b = np.array(b).reshape(-1, 1)
-
     alignment = dtw(a, b, dist_method="euclidean")
     return alignment.distance
 
 
 def eval_q4_dimension(df, cfg, pred):
-
-    if pred is None:
-        return None
-
-    if isinstance(pred, (int, np.integer)):
-        pred = [int(pred)]
-
-    gt_dims = set(cfg["labels"]["sampled_dimensions"])
+    if pred is None: return None
+    if isinstance(pred, (int, np.integer)): pred = [int(pred)]
 
     # keep only the sampled dimensions that are anomalous in this window
+    gt_dims = set(cfg["labels"]["sampled_dimensions"])
     gt = set()
     for d in gt_dims:
         col = f"label_{d}"
-        if col in df.columns and df[col].sum() > 0:
-            gt.add(d)
+        if col in df.columns and df[col].sum() > 0: gt.add(d)
 
     # map original dimension ids to the indices shown to the model
     if "sampled_dimensions" in cfg["labels"]:
@@ -196,68 +115,38 @@ def eval_q4_dimension(df, cfg, pred):
 
         gt_vis = set()
         for d in gt:
-            if d in rev_map:
-                gt_vis.add(rev_map[d])
+            if d in rev_map: gt_vis.add(rev_map[d])
 
         gt = gt_vis
 
     pred = set(pred)
-
     print("pred (VIS space):", pred)
 
     # raw Jaccard
-    if len(gt) == 0 and len(pred) == 0:
-        raw_score = 1.0
+    if len(gt) == 0 and len(pred) == 0: raw_score = 1.0
+    elif len(gt) == 0 or len(pred) == 0: raw_score = 0.0
+    else: raw_score = len(gt & pred) / len(gt | pred)
 
-    elif len(gt) == 0 or len(pred) == 0:
-        raw_score = 0.0
-
-    else:
-        raw_score = len(gt & pred) / len(gt | pred)
-
-    # ----------------------------
-    # Chance correction
-    # ----------------------------
-
-    # expected Jaccard when each of the D dimensions is picked with probability 0.5
+    # Chance correction: expected Jaccard when each of the D dimensions is picked with probability 0.5
     D = 10
     m = len(gt)
-
     random_baseline = 0.0
 
     from math import comb
 
     for x in range(m + 1):
-
         px = comb(m, x) * (0.5 ** m)
-
         for y in range(D - m + 1):
-
             py = comb(D - m, y) * (0.5 ** (D - m))
+            if m + y > 0: random_baseline += (x / (m + y)) * px * py
 
-            if m + y > 0:
-                random_baseline += (
-                    (x / (m + y)) * px * py
-                )
+    adjusted_score = np.clip((raw_score - random_baseline) / (1 - random_baseline), -1, 1)
 
-    adjusted_score = (
-        raw_score - random_baseline
-    ) / (
-        1 - random_baseline
-    )
-
-    adjusted_score = np.clip(adjusted_score, -1, 1)
-
-    return {
-        "raw_score": raw_score,
-        "adjusted_score": adjusted_score,
-        "parsed": sorted(pred)
-    }
+    return {"raw_score": raw_score, "adjusted_score": adjusted_score, "parsed": sorted(pred)}
 
 
 def extract_anomaly_segments(y):
     y = np.asarray(y).astype(int)
-
     segments = []
     start = None
 
@@ -268,7 +157,6 @@ def extract_anomaly_segments(y):
             segments.append((start, i - 1))
             start = None
 
-    if start is not None:
-        segments.append((start, len(y) - 1))
+    if start is not None: segments.append((start, len(y) - 1))
 
     return segments
